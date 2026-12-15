@@ -1,0 +1,105 @@
+---
+name: minecraft-ability-vfx
+description: Use when making visual effects for a Minecraft mod on any loader or version - abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impact effects, status-effect visuals, screen overlays, or anything where you would reach for particles, a custom renderer or a shader. Replaces math-shape particle spam and full-shader effects with hand-drawn sprite animation in Minecraft's own style.
+---
+
+# Hand-made ability and spell effects
+
+## Why AI effects all look the same
+
+Two failure modes, both instantly recognizable:
+
+1. **Particle geometry.** A loop over `0..360` spawning `DustParticleOptions`,
+   `END_ROD`, `ENCHANT`, `WITCH` or `SOUL_FIRE_FLAME` in a perfect ring, helix,
+   sphere or spiral. Hundreds per tick. Every spell is the same ring in a
+   different color.
+2. **Shader everything.** A custom GLSL core shader with fresnel, scrolling noise,
+   bloom, HDR glow, smooth gradients. It looks like a Unity asset pasted into a
+   pixel game, and it breaks or vanishes with Iris/Oculus/Sodium.
+
+Vanilla does neither. Look at what Mojang shipped:
+- **Sweep attack**: one 8-frame sprite-sheet particle.
+- **Explosion**: a 16-frame sprite animation particle, plus smoke.
+- **Evoker fangs**: an entity with a hand-drawn animated texture.
+- **Sonic boom (Warden)**: 16 frames of a ring sprite, a few particles along a line.
+- **Totem of Undying**: a full-screen item animation plus colored totem particles.
+- **Potion swirls, crit, enchanted hit, note, heart, angry villager**: small sprites,
+  few of them, randomized a little.
+- **Beacon beam**: a textured quad with a scrolling texture, not a shader.
+
+## Rules
+
+### Must
+- **Draw the effect.** Every signature ability gets its own particle sprite or
+  sprite sheet (4-8 frames, 8x8 or 16x16 px, small palette, hard pixel edges).
+  Make it with `minecraft-pixel-art`.
+- **Animate by frames.** `TextureSheetParticle` + `SpriteSet` +
+  `setSpriteFromAge(sprites)`, or `.png.mcmeta` animation for block/entity textures.
+  Frame timing beats smooth interpolation.
+- **Use few particles.** A good hit effect is 1 big sprite + 3-8 small ones.
+  A cast is a burst of 6-15. Budget: under ~30 particles per event, under ~5 per
+  tick for sustained auras.
+- **Randomize like nature, not like math.** Random offsets, random lifetimes
+  (e.g. 6-10 ticks), random small velocity, gravity or drag. Shapes come from
+  the sprite drawing, not from spawn coordinates.
+- **Layer the event**: anticipation (1-3 ticks: a small gather or a glint),
+  impact (big sprite, sound, maybe a tiny screen shake or hit flash),
+  aftermath (a few lingering motes or smoke that fall/fade by frames).
+- **Give it a sound.** A layered or pitched vanilla sound, or a custom `.ogg`.
+  An effect without sound reads as fake.
+- **Projectiles are entities with a sprite**, billboarded like snowballs/fireballs
+  (`ThrownItemRenderer`-style or a custom quad), with a small trail of sprite
+  particles. Not a stream of 50 dust particles per tick.
+- **Beams are textured quads** with a scrolling or frame-animated texture, like the
+  beacon beam and guardian beam.
+- **Full-screen effects are textures**, like the pumpkin blur, powder snow frost,
+  nausea and portal overlays: one PNG blitted over the screen with an alpha, maybe
+  2-4 frames. Not a post-processing shader.
+- **Emissive is a light level, not a glow shader.** Return full brightness from the
+  particle (`getLightColor` → `0xF000F0`, i.e. `LightTexture.FULL_BRIGHT`) or use an
+  `eyes`/emissive render type for entity layers, like spider and enderman eyes.
+
+### Must not
+- No `for (angle 0..360)` / `for (i 0..100)` ring/helix/sphere spawns as the main
+  visual. A small ring is fine only if the sprite itself is a ring (one particle).
+- No dust-particle "laser" lines spawned every 0.1 block.
+- No custom GLSL by default. No bloom, fresnel, noise fields, chromatic aberration,
+  HDR, PBR, smooth gradients, or volumetric "energy". See `references/shader-policy.md`
+  for the rare cases where a shader is the right call.
+- No smooth color lerps through HSV rainbows. Pick a 3-5 color ramp and step through
+  it by frames.
+- No reusing the same vanilla particle (END_ROD, ENCHANT, WITCH, DRAGON_BREATH,
+  SOUL_FIRE_FLAME) for every ability in the mod.
+- No camera shake on every hit, no screen tint on every cast.
+
+## Procedure for a new ability effect
+
+1. Describe the effect as frames in one sentence each: "frame 1: 3 sparks gather,
+   frame 2-3: a jagged burst, frame 4-6: burst breaks into 4 shards, shards fall".
+2. Pick a 3-5 color ramp that fits the element (fire: dark red, orange, yellow,
+   near-white; frost: navy, blue, light cyan, white; void: near-black purple,
+   purple, magenta, pale pink). Hue-shift: darks go cooler, lights go warmer.
+3. Draw the sprite sheet with `minecraft-pixel-art` (`pixelgrid.py`), one PNG per
+   frame (`<name>_0.png` ... `<name>_5.png`).
+4. Register the particle type and provider, write `particles/<name>.json`
+   (`references/particle-recipes.md`).
+5. Spawn it server-side with `ServerLevel.sendParticles(type, x, y, z, count, dx, dy, dz, speed)`
+   with a small count and spread, or client-side from a packet for exact control.
+6. Add the sound and, if it is a big ability, one secondary particle type.
+7. Check it in game in daylight and at night, with and without shader packs if the
+   user uses them. Then run `minecraft-ai-tells-audit`.
+
+## When you cannot draw well enough
+
+Say so. Ship a clearly named placeholder sprite (`fireball_burst_0.png` with a
+simple shape) and tell the user which frames need hand drawing in Aseprite or
+LibreSprite. A crude, honest sprite animation still looks more like Minecraft than
+a polished shader.
+
+## Files
+- `references/particle-recipes.md`: registration per loader and version, plus
+  recipes for common ability types (fireball, slash, dash, heal, shield, lightning,
+  void, aura).
+- `references/shader-policy.md`: when a shader is acceptable and how to keep it
+  pixel-art friendly.
+- `examples/before-after.md`: AI versions vs hand-made versions.

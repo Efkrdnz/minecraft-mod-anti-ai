@@ -1,0 +1,68 @@
+---
+name: minecraft-anti-ai-style
+description: Use for ANY Minecraft mod work (Forge, NeoForge, Fabric, Quilt, MCreator; any version) that adds or changes something the player sees or reads - GUIs, HUD overlays, abilities, spells, particles, projectiles, textures, item names, tooltips, chat messages. Sets the house style that keeps the mod from looking AI-generated and routes to the detailed skills.
+---
+
+# Minecraft anti-AI style (read first)
+
+AI-written mods are easy to spot. Not because the code is bad, but because every
+AI makes the same visual and writing choices. This skill is the short list of those
+choices and what a human modder does instead. The other skills in this set go deep:
+
+| Working on | Load |
+|---|---|
+| Screens, menus, HUD overlays, bars, cooldowns | `minecraft-gui-hud` |
+| Abilities, spells, particles, projectiles, beams, screen effects, shaders | `minecraft-ability-vfx` |
+| Any PNG: items, blocks, GUI art, particle sprites, animations | `minecraft-pixel-art` |
+| Names, lang files, tooltips, lore, chat/action bar messages | `minecraft-content-voice` |
+| Reviewing a finished feature or a whole mod | `minecraft-ai-tells-audit` |
+
+## The core rule
+
+**Minecraft is a pixel-art game. Everything the player sees should look like it was
+drawn on a pixel grid by a person, at the same resolution and in the same style as
+vanilla.** If you are about to draw something with `fill()`, `Math.sin()`, a gradient,
+a loop of 360 particles, or a GLSL shader, stop and ask: "Would Mojang have shipped a
+texture here?" The answer is almost always yes.
+
+## The ten tells (never ship these by default)
+
+1. **The "AI panel"**: black or near-black translucent rectangle, 1px bright colored
+   border, a same-colored fill bar inside it. Every AI overlay looks like this.
+2. **UI drawn only with `fill()`/`fillGradient()`** instead of textures, nine-slice
+   sprites, or vanilla widgets.
+3. **Smooth, sub-pixel, sine-wave everything**: pulsing alpha, glowing outlines,
+   eased slide-ins, rotating rings. Vanilla animates in frames, not curves.
+4. **Math-shape particles**: perfect rings, helixes, spirals and spheres made by
+   looping `cos/sin` over hundreds of `DustParticleOptions`/`END_ROD`/`ENCHANT`.
+5. **Shaders for things that should be sprites**: fresnel, bloom, noise-scrolled
+   "energy", hyper-real glow. They clash with the art style and break with Iris/Sodium.
+6. **No custom textures at all**: abilities reuse vanilla particles only; items have
+   placeholder or recolored textures; GUI has no PNG.
+7. **One accent color for everything** (usually orange, cyan or purple) at full
+   saturation, plus pure black and pure white.
+8. **Epic-fantasy names and lore**: "Ethereal Blade of the Void", "Unleash the power
+   of...", gray italic lore on every item, ✦ ⚡ ★ symbols.
+9. **Chat spam feedback**: `§6[ModName]§r Ability activated!`, "Cooldown: 3.2s".
+10. **Centered, symmetric, evenly padded layouts** with round-number sizes
+    (200x150, padding 10) that ignore the 9-slice and slot grid vanilla uses.
+
+## What to do instead (summary)
+
+- Draw a PNG. Use nine-slice GUI sprites, vanilla widgets, and the vanilla GUI palette
+  (see `minecraft-gui-hud`).
+- Make effects out of a few hand-drawn, frame-animated sprite particles, plus one
+  sound and maybe a short screen texture (see `minecraft-ability-vfx`).
+- When you, the AI, must produce the art, write it as an explicit pixel grid with a
+  small palette using `tools/pixelgrid.py`, never generate it with noise or
+  gradients. If it should really be drawn by the user, ship a clearly marked
+  placeholder and say so (see `minecraft-pixel-art`).
+- Keep words plain and short, like vanilla (see `minecraft-content-voice`).
+- Before saying a feature is done, run the audit (`minecraft-ai-tells-audit`).
+
+## How to talk about it with the user
+
+- Say plainly when an asset is a placeholder you made and would look better drawn
+  by hand. Do not pretend a script-generated texture is final art.
+- If the user explicitly asks for a shader, gradient or modern UI, do it. These are
+  defaults, not bans. But mention the trade-off once.

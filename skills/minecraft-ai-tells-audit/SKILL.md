@@ -1,0 +1,41 @@
+---
+name: minecraft-ai-tells-audit
+description: Use before calling any Minecraft mod feature done, when the user asks to review, polish or "make it look less AI", or when inheriting an AI-written mod. Runs a repeatable audit of code, textures and text for the patterns that make mods look AI-generated, then fixes them using the other skills in this set.
+---
+
+# Audit: does this mod look AI-made?
+
+Run this at the end of every visual or text feature, and on request for a whole mod.
+
+## Steps
+
+1. **Scan code and lang files**
+   `bash scripts/find_tells.sh <project-root>`
+   Every hit is a lead. Open it and decide using `checklist.md`.
+2. **Scan textures**
+   `python ../minecraft-pixel-art/scripts/texture_lint.py <project-root>/src/main/resources/assets/<modid>/textures`
+   (In an installed plugin, the script is in the `minecraft-pixel-art` skill folder.)
+3. **Look at it.** If the game can be run (`./gradlew runClient`), take screenshots
+   of the feature at GUI scale 2 and 4, in day and night. If not, render previews
+   of the textures enlarged with nearest-neighbor. Compare side by side with a
+   vanilla element of the same kind (hearts, XP bar, furnace screen, sweep
+   particle). Ask: would this look out of place next to vanilla?
+4. **Walk the checklist** (`checklist.md`) and mark each item pass / fix / waived
+   by the user.
+5. **Fix** with the matching skill: `minecraft-gui-hud`, `minecraft-ability-vfx`,
+   `minecraft-pixel-art`, `minecraft-content-voice`.
+6. **Report** to the user in a short list: what you changed, what is still a
+   placeholder that a human should draw, what you left on purpose and why.
+
+## Scoring (optional, for whole-mod reviews)
+Count fails in `checklist.md`:
+- 0-2: reads as hand-made.
+- 3-6: some AI tells; fix the visible ones first (HUD, main ability, main item).
+- 7+: looks AI-made; plan a pass per area, starting with the HUD and the
+  signature ability, since players see those first.
+
+## Don't
+- Don't "fix" things the user asked for on purpose (a modern UI theme, a shader
+  they want). Mention it once, leave it.
+- Don't replace one generic look with another generic look. The fix for a cyan
+  neon panel is not a purple neon panel.
