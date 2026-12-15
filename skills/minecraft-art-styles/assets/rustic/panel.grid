@@ -1,0 +1,49 @@
+# rustic: oak beam frame over a plank face, iron corner plates and straps with rivets.
+# nine-slice border 8. top/left beams lit (l), bottom/right beams in shadow (no l).
+# plank face: 4 px boards, seam rows every 4, joints staggered, period 16x8 (tiles).
+palette:
+  .  transparent
+  K  #2a170c   # outline, darkest brown
+  d  #4a2c16   # grain, beam shadow, nails
+  m  #7a4e26   # beam base
+  l  #b07a3e   # beam lit edge
+  Q  #8c6232   # plank seam, shadow under beams
+  P  #c49a5e   # plank face
+  q  #dcb57c   # plank end highlight
+  i  #2e3038   # iron dark
+  I  #5c6270   # iron base
+  j  #9ba1ae   # iron light
+  J  #dfe3ea   # rivet highlight
+frame:
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+KjjjjjillllllllIilllllllljjjjjiK
+KjIIIIimmmmmmmmIimmmmmmmmjIIIIiK
+KjIJjIimmddddmmJimmmmmmmmjIJjIiK
+KjIjiIimmmmmmmmIimmdddmmmjIjiIiK
+KjIIIIiddddddddiiddddddddjIIIIiK
+KiiiiiiKKKKKKKKKKKKKKKKKKiiiiiiK
+KlmmmdKQQQQQQQQQQQQQQQQQQKmmmmdK
+KlmmmdKQPPPPQqPPPPPPPPPPPKmmmmdK
+KlmdmdKQPPPPQPdPPPPPPPPPPKmmdmdK
+KlmdmdKQPPPPQPPPPPPPPPPPPKmmdmdK
+KlmdmdKQQQQQQQQQQQQQQQQQQKmmdmdK
+KlmdmdKQPPPPPPPPPPPPQqPPPKmmdmdK
+KlmmmdKQPPPPPPPPPPPPQPPdPKmmmmdK
+KlmmmdKQPPPPPPPPPPPPQPPPPKmmmmdK
+KIIJIIKQQQQQQQQQQQQQQQQQQKIIJIIK
+KiiiiiKQPPPPQqPPPPPPPPPPPKiiiiiK
+KlmmmdKQPPPPQPdPPPPPPPPPPKmmmmdK
+KlmmmdKQPPPPQPPPPPPPPPPPPKmmmmdK
+KldmmdKQQQQQQQQQQQQQQQQQQKmdmmdK
+KldmmdKQPPPPPPPPPPPPQqPPPKmdmmdK
+KldmmdKQPPPPPPPPPPPPQPPdPKmdmmdK
+KlmmmdKQPPPPPPPPPPPPQPPPPKmmmmdK
+KlmmmdKQQQQQQQQQQQQQQQQQQKmmmmdK
+KlmmmdKQQQQQQQQQQQQQQQQQQKmmmmdK
+KjjjjjiKKKKKKKKKKKKKKKKKKjjjjjiK
+KjIIIIimmmmmmmmIimmmmmmmmjIIIIiK
+KjIJjIimmddddmmJimmmmmmmmjIJjIiK
+KjIjiIimmmmmmmmIimmdddmmmjIjiIiK
+KjIIIIimmmmmmmmIimmmmmmmmjIIIIiK
+KiiiiiiddddddddiiddddddddiiiiiiK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK

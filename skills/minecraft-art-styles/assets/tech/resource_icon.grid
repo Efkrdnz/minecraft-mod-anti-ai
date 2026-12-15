@@ -1,0 +1,45 @@
+# tech: battery cell, 9x9 (body 7 wide, terminal in the 9th column, so a row spaced 8 px still reads
+# as separate cells); two cells split at the center column.
+# half = left cell lit; empty = both cells dark. steel terminal stays.
+palette:
+  .  transparent
+  k  #15181d   # casing outline
+  e  #949ead   # terminal light
+  c  #6b7582   # terminal
+  b  #474f5a   # terminal shadow
+  d  #2f7a2a   # lit bottom
+  g  #5fd23a   # lit
+  l  #c8f59a   # lit top
+  w  #f0ffe0   # lit corner
+  n  #1c3320   # dark cell
+  u  #2e4a30   # dark cell top
+frame:  # full
+.........
+.kkkkkkk.
+.kwlklgk.
+.klgkggke
+.kggkggkc
+.kggkggkb
+.kddkddk.
+.kkkkkkk.
+.........
+frame:  # half (left half filled)
+.........
+.kkkkkkk.
+.kwlkuuk.
+.klgknnke
+.kggknnkc
+.kggknnkb
+.kddknnk.
+.kkkkkkk.
+.........
+frame:  # empty
+.........
+.kkkkkkk.
+.kuukuuk.
+.kunknnke
+.knnknnkc
+.knnknnkb
+.knnknnk.
+.kkkkkkk.
+.........

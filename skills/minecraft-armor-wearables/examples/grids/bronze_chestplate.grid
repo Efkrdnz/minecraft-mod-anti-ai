@@ -1,0 +1,25 @@
+# bronze chestplate icon, tier 1. Plate seam at the waist, center ridge, no pauldrons.
+palette:
+  .  transparent
+  o  #3a1e12   # outline, darkest bronze (red-brown, not black)
+  d  #6b3a1c   # shadow
+  m  #a5652a   # base
+  l  #d69a4c   # light
+  h  #f6d38e   # highlight, 1-3 px only
+frame:
+................
+................
+..oooo....oooo..
+.ohllmoooodmmdo.
+.ohlllmdmmmmmdo.
+.olllmmdmmmmmdo.
+.oolmmmdmmmmdoo.
+..olmmmmmmmmdo..
+..oddddddddddo..
+..ohmmmmmmmmdo..
+..olmmmmmmmmdo..
+..olmmmmmmmddo..
+..odmmmmmmdddo..
+..oooooooooooo..
+................
+................

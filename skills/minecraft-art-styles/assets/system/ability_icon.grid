@@ -1,0 +1,28 @@
+# system ability icon, 16x16: hexagon badge with a double chevron (stat up / buff)
+palette:
+  .  transparent
+  n  #0b1226   # outline, deepest navy
+  f  #121d3a   # face
+  F  #17264a   # face scanline (every 4th row)
+  g  #22386a   # grid dot, inner line on the shadow side
+  d  #2f5596   # inner line, main line on the shadow side
+  b  #4f86d0   # main line, lit side
+  l  #8cc4f5   # bracket inner, glint
+  w  #e3f4ff   # bracket, brightest
+frame:
+......nnnn......
+....nnbbbbnn....
+..nnbbffffbbnn..
+.nbbffffffffbbn.
+.nbffffwwffffdn.
+.nbfffwllwfffdn.
+.nbffwlfflwffdn.
+.nbfwlfffflwfdn.
+.nbffffllffffdn.
+.nbffflbblfffdn.
+.nbfflbffblffdn.
+.nbdlbffffblddn.
+..nnddffffddnn..
+....nnddddnn....
+......nnnn......
+................

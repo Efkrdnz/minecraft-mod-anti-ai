@@ -120,7 +120,7 @@ Each recipe: sprites to draw, how to spawn, sound. Keep total particles low.
 |---|---|---|---|
 | **Fireball** | projectile: 16x16 item-style fireball, 4 frames flicker; trail: `ember` 8x8, 4 frames shrinking; impact: `fire_burst` 16x16, 6 frames | projectile entity; 1 ember per tick behind it; impact: 1 burst + 6 embers + vanilla `LARGE_SMOKE` x3 | `BLAZE_SHOOT` pitch 0.8 + `GENERIC_EXPLODE` volume 0.4 |
 | **Sword slash / wave** | `slash` 32x16 arc, 5 frames, drawn like the sweep particle | 1 particle at the hit point, oriented to the look direction (custom render or several fixed angles as separate types) | `PLAYER_ATTACK_SWEEP` pitch 1.2 |
-| **Dash** | `dash_puff` 8x8, 4 frames | 3-5 puffs at the start position, 2 at the end; no trail line | `PHANTOM_FLAP` or `BREEZE_WIND_BURST` (1.21) pitch 1.4 |
+| **Dash** | `dash_puff` 8x8, 4 frames | 3-5 puffs at the start position, 2 at the end; no trail line | `PHANTOM_FLAP` or `BREEZE_WIND_CHARGE_BURST` (1.21, a Holder: `.value()`) pitch 1.4 |
 | **Heal** | `heal_plus` 8x8, 3 frames (small cross), rising | 5-7 at random spots around the body, slow upward velocity, gravity -0.01 | `AMETHYST_BLOCK_CHIME` pitch 1.5 |
 | **Shield / barrier** | hex or rune `shield_pulse` 16x16, 4 frames; or an entity layer texture with 2-frame shimmer | on block: 1-2 pulse sprites at the hit side, not a full sphere of dust | `SHIELD_BLOCK` + `AMETHYST_BLOCK_HIT` |
 | **Lightning / shock** | `spark` 8x8, 3 frames jagged; `bolt` as a textured quad strip with 2-3 alternating textures | 4-6 sparks at the target, quad bolt lives 4-6 ticks swapping texture every 2 ticks | `TRIDENT_THUNDER` volume 0.3, or custom crackle |

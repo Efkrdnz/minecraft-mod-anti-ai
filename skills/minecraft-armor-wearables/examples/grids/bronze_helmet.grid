@@ -1,0 +1,27 @@
+# bronze helmet icon, tier 1 (rustic). Same palette lines as bronze_layer_1.grid.
+# open face, cheek guards, one brow band; light from top-left.
+palette:
+  .  transparent
+  o  #3a1e12   # outline, darkest bronze (red-brown, not black)
+  d  #6b3a1c   # shadow
+  m  #a5652a   # base
+  l  #d69a4c   # light
+  h  #f6d38e   # highlight, 1-3 px only
+  s  #2a1620   # inside of the helmet (cool dark purple-brown)
+frame:
+................
+................
+................
+....oooooooo....
+...ohhlllmmmo...
+..ohlllmmmmmdo..
+..olllmmmmmmdo..
+..ollmmmmmmddo..
+..olmooooooddo..
+..olossssssodo..
+..olo......odo..
+..olo......odo..
+..omo......odo..
+..ooo......ooo..
+................
+................

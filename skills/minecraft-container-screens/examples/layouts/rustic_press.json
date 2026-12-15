@@ -1,0 +1,17 @@
+{
+  "name": "cider_press",
+  "size": [176, 166],
+  "sheet": 256,
+  "panel": {"grid": "../grids/rustic_panel.grid", "frame": 0, "border": 8},
+  "slot": {"grid": "../grids/slots.grid", "frame": 1},
+  "slots": [[44, 35], [134, 17], [134, 53]],
+  "player_inventory": [8, 84],
+  "parts": [
+    {"grid": "../grids/progress_arrow.grid", "frame": 2, "at": [68, 34]},
+    {"grid": "../grids/fluid_tank.grid", "frame": 2, "at": [102, 17]}
+  ],
+  "states": [
+    {"id": "press_progress", "grid": "../grids/progress_arrow.grid", "frame": 3, "uv": [176, 0], "at": [68, 34]},
+    {"id": "tank_overlay", "grid": "../grids/fluid_tank.grid", "frame": 3, "uv": [176, 16], "at": [102, 17]}
+  ]
+}

@@ -1,0 +1,13 @@
+# kiln: imageWidth = 176, imageHeight = 166
+# title at (8, 6), inventory label at (8, imageHeight - 94), color 0x404040, no shadow
+
+## container slots (menu coordinates)
+addSlot(new Slot(container, 0, 35, 17));
+addSlot(new Slot(container, 1, 53, 17));
+addSlot(new Slot(container, 2, 44, 53));
+addSlot(new YourOutputSlot(container, 3, 116, 35));  // big slot, take-only
+// player inventory at (8, 84), hotbar at (8, 142)
+
+## runtime states
+lit_progress: 14x14, screen offset (45, 36), 1.20.1 uv (176, 0) on the 256 sheet, 1.20.2+ sprite '<modid>:container/kiln/lit_progress'
+burn_progress: 24x16, screen offset (79, 34), 1.20.1 uv (176, 14) on the 256 sheet, 1.20.2+ sprite '<modid>:container/kiln/burn_progress'

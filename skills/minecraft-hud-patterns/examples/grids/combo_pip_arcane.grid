@@ -1,0 +1,24 @@
+# Arcane/runic combo or charge pip, 5x5, a row of 3-5 sits under the crosshair or
+# under an ability slot on a 6px pitch. frame 0 lit, frame 1 unlit (carved, dull).
+# Lighting a pip is a sprite swap on the tick it happens, plus one sound.
+palette:
+  .  transparent
+  K  #141a33   # outline, deep blue stone
+  w  #d6fff4   # lit: rune core highlight
+  l  #5ed6c0   # lit: rune glow
+  b  #1f9a8f   # lit: rune shade
+  S  #545c7a   # unlit: lit stone edge
+  s  #3a4058   # unlit: stone face
+  d  #262a3d   # unlit: shade
+frame:   # lit
+..K..
+.KwK.
+KwlbK
+.KbK.
+..K..
+frame:   # unlit
+..K..
+.KSK.
+KSsdK
+.KdK.
+..K..

@@ -1,0 +1,49 @@
+# rustic: 18x18 slot, sunken wooden box with iron rivets in the corners;
+# face is dark plank (seams at rows 5 and 11). ready = lit honey rim for a few ticks.
+palette:
+  .  transparent
+  K  #2a170c   # sunken edge
+  d  #4a2c16   # face
+  m  #5e3a1c   # face seam
+  l  #b07a3e   # lit lower edge
+  j  #9ba1ae   # rivet
+  y  #e09a30   # ready rim
+  h  #f8d878   # ready rim light
+frame:  # normal
+jKKKKKKKKKKKKKKKKj
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kmdddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kmdddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+jllllllllllllllllj
+frame:  # ready flash
+jhhhhhhhhhhhhhhhhj
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hmdddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hmdddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+hddddddddddddddddy
+jyyyyyyyyyyyyyyyyj

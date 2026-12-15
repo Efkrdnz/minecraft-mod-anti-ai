@@ -1,0 +1,63 @@
+# 10x10 side-configuration pip (one per block face on a side panel). Sunken socket,
+# filled pip inside. frames: 0 off, 1 input, 2 output, 3 input+output.
+# Each mode has its own 3-step ramp; the mode is also told in the tooltip
+# ("Input", "Output") so it never depends on color alone.
+palette:
+  .  transparent
+  D  #373737
+  W  #ffffff
+  F  #8b8b8b
+  E  #767676
+  1  #1f3d7a
+  2  #3a6fd0
+  3  #8ab8f5
+  4  #7a3a0e
+  5  #e0781e
+  6  #f8c06a
+  7  #24521c
+  8  #4c9a2c
+  9  #a6d866
+frame:   # off
+DDDDDDDDDF
+DEEEEEEEFW
+DEFFFFFFFW
+DEFFFFFFFW
+DEFFFFFFFW
+DEFFFFFFFW
+DEFFFFFFFW
+DEFFFFFFFW
+DFFFFFFFFW
+FWWWWWWWWW
+frame:   # input
+DDDDDDDDDF
+D1111111FW
+D1332222FW
+D1322222FW
+D1222222FW
+D1222221FW
+D1222221FW
+D1111111FW
+DFFFFFFFFW
+FWWWWWWWWW
+frame:   # output
+DDDDDDDDDF
+D4444444FW
+D4665555FW
+D4655555FW
+D4555555FW
+D4555554FW
+D4555554FW
+D4444444FW
+DFFFFFFFFW
+FWWWWWWWWW
+frame:   # input + output
+DDDDDDDDDF
+D7777777FW
+D7998888FW
+D7988888FW
+D7888888FW
+D7888887FW
+D7888887FW
+D7777777FW
+DFFFFFFFFW
+FWWWWWWWWW

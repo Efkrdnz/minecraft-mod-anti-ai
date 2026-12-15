@@ -62,3 +62,9 @@ description: Use when writing any player-facing text for a Minecraft mod - item,
 Same rules in every language file. In `tr_tr.json`, use natural Turkish game
 terms (for example "Buz Asası", not a word-by-word translation of an English
 epic name), and keep the same short length.
+
+## See also
+
+- `minecraft-books-tooltips`: how the text is laid out in tooltips and guide books.
+- `minecraft-art-styles`: each style's naming flavor.
+- `minecraft-sound-design`: subtitles for sounds.

@@ -1,0 +1,26 @@
+# Advancement tab background, 16x16 tile (repeats across the whole tab).
+# Dark carved stone bricks, two courses offset by 4 px, so the seams don't line up.
+# One small crack so the repeat is less obvious. 4 colors, no noise.
+# In-game: assets/<modid>/textures/gui/advancements/backgrounds/runic.png
+palette:
+  o  #1c1826   # mortar
+  x  #2e2840   # brick shadow
+  X  #3c3454   # brick face
+  z  #4e4568   # brick lit edge
+frame:
+zzzzzzzozzzzzzzo
+zXXXXXxozXXXXXxo
+zXXXXXxozXXXXXxo
+zXXXXXxozXXxXXxo
+zXXXXXxozXXXxXxo
+zXXXXXxozXXXXXxo
+xxxxxxxoxxxxxxxo
+oooooooooooooooo
+zzzozzzzzzzozzzz
+XXxozXXXXXxozXXX
+XXxozXXXXXxozXXX
+XXxozXXXXXxozXXX
+XXxozXXXXXxozXXX
+XXxozXXXXXxozXXX
+xxxoxxxxxxxoxxxx
+oooooooooooooooo

@@ -1,0 +1,44 @@
+# frost resource icon (chill / mana), 9x9 snowflake: full, half (left), empty (dark steel)
+palette:
+  .  transparent
+  N  #16213f   # outline, deep navy
+  s  #3b4a66   # pale steel, shadow
+  t  #6b7b96   # pale steel
+  u  #a3b2c8   # pale steel, lit
+  e  #2b5c9e   # ice outline / deep ice
+  i  #4f8fd0   # ice
+  c  #8cc8ee   # ice light, rime
+  p  #c4e2f5   # packed ice face
+  w  #f4fbff   # snow / glint
+  q  #b4cde4   # snow shadow
+  v  #7d9cc4   # snow outline
+frame:
+....i....
+.i..c..i.
+..c.c.c..
+...cwc...
+icccwccci
+...cwc...
+..c.c.c..
+.i..c..i.
+....i....
+frame:
+....i....
+.i..c..s.
+..c.c.t..
+...cwt...
+icccwttts
+...cwt...
+..c.c.t..
+.i..c..s.
+....i....
+frame:
+....s....
+.s..t..s.
+..t.t.t..
+...tut...
+stttuttts
+...tut...
+..t.t.t..
+.s..t..s.
+....s....

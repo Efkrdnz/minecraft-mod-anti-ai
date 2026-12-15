@@ -1,0 +1,115 @@
+# 12x48 energy gauge, tech/industrial style. Window 8x44 at (2,2) holds 11 cells of
+# 4px. frame 0 = empty (background), frame 1 = full (crop from the BOTTOM, and snap
+# to whole cells: filledPx = cells * 4, cells = floor(11 * energy / max)).
+# Frame is steel (light top-left, shadow bottom-right); the charge is amber, not neon.
+palette:
+  .  transparent
+  K  #1b1d24
+  M  #6b7080
+  H  #a9aebb
+  S  #3e4250
+  k  #14161d
+  e  #262934
+  n  #4e5363
+  x  #6e2a0c
+  b  #d4611c
+  l  #f59a3a
+  h  #ffe0a0
+frame:   # empty
+.KKKKKKKKKK.
+KHHHHHHHHHHK
+KHkkkkkkkkSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeeeSK
+KHkeeeeeenSK
+KHSSSSSSSSSK
+.KKKKKKKKKK.
+frame:   # full
+.KKKKKKKKKK.
+KHHHHHHHHHHK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHlhlllllxSK
+KHlbbbbbbxSK
+KHlbbbbbbxSK
+KHxxxxxxxxSK
+KHSSSSSSSSSK
+.KKKKKKKKKK.

@@ -1,0 +1,32 @@
+# arcane: 'Ward Rune', a closed spellbook: violet cover, gold corner caps, spine bands,
+# a cyan algiz rune engraved (lit pixel + dark pixel below-right), page edges at the bottom.
+palette:
+  .  transparent
+  K  #140a28   # outline
+  s  #2a1650   # spine, cover shadow
+  d  #33195e   # engraved shadow / cover bottom
+  m  #4c2c8a   # cover base
+  l  #7458c0   # cover lit edge
+  g  #7a5420   # gold shadow
+  G  #c9a040   # gold
+  Y  #f4dc84   # gold lit
+  C  #9cf0ff   # rune
+  p  #e6dcc0   # page edges
+  P  #a89a78   # page shadow
+frame:
+................
+..KKKKKKKKKKKK..
+..KsYGllllllGK..
+..KGGmmmmmmmgK..
+..KslmmmCmmmdK..
+..KslmCmCdCmdK..
+..KslmmCCCmddK..
+..KslmmmCddmdK..
+..KslmmmCdmmdK..
+..KslmmmCdmmdK..
+..KslmmmCdmmdK..
+..KsGmmmmdmmgK..
+..KGGGddddggdK..
+..KsppppppPPPK..
+..KKKKKKKKKKKK..
+................

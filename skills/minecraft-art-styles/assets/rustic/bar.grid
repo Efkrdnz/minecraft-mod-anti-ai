@@ -1,0 +1,32 @@
+# rustic: wooden trough with iron end bands; four wooden rungs split it into 5 cells.
+# rungs stay drawn in both frames. fill = honey/lamp oil, light top row, dark bottom row.
+palette:
+  .  transparent
+  K  #2a170c   # outline
+  d  #4a2c16   # empty trough
+  m  #7a4e26   # rung shadow side, trough lip
+  l  #b07a3e   # rung lit side
+  i  #2e3038   # iron dark
+  I  #5c6270   # iron base
+  j  #9ba1ae   # iron light
+  J  #dfe3ea   # rivet
+  n  #5e2e0c   # honey bottom, deep
+  o  #a85e16   # honey shadow
+  y  #e09a30   # honey base
+  h  #f8d878   # honey top row
+frame:  # empty
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KjIiKKKKKKKlmKKKKKKlmKKKKKKlmKKKKKKlmKKKKKKKijIK
+KjIidddddddlmddddddlmddddddlmddddddlmdddddddijIK
+KjJidddddddlmddddddlmddddddlmddddddlmdddddddijJK
+KjIidddddddlmddddddlmddddddlmddddddlmdddddddijIK
+KIiimmmmmmmlmmmmmmmlmmmmmmmlmmmmmmmlmmmmmmmmiIiK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+frame:  # full
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KjIihhhhhhhlmhhhhhhlmhhhhhhlmhhhhhhlmhhhhhhhijIK
+KjIiyyyyyyylmyyyyyylmyyyyyylmyyyyyylmyyyyyyyijIK
+KjJiyyyyyyylmyyyyyylmyyyyyylmyyyyyylmyyyyyyyijJK
+KjIiooooooolmoooooolmoooooolmoooooolmoooooooijIK
+KIiinnnnnnnlmnnnnnnlmnnnnnnlmnnnnnnlmnnnnnnniIiK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

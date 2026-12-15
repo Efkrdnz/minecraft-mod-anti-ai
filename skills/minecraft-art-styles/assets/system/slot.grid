@@ -1,0 +1,50 @@
+# system ability slot, 18x18 (icon at +1,+1): thin frame, 3 px corner brackets, scanline well;
+# frame 1 = ready: brackets go white and the line brightens (a sprite swap, not a pulse)
+palette:
+  .  transparent
+  n  #0b1226   # outline, deepest navy
+  f  #121d3a   # face
+  F  #17264a   # face scanline (every 4th row)
+  g  #22386a   # grid dot, inner line on the shadow side
+  d  #2f5596   # inner line, main line on the shadow side
+  b  #4f86d0   # main line, lit side
+  l  #8cc4f5   # bracket inner, glint
+  w  #e3f4ff   # bracket, brightest
+frame:
+.nnnnnnnnnnnnnnnn.
+nlllddddddddddllln
+nlffffffffffffffln
+nlFFFFFFFFFFFFFFln
+ndffffffffffffffgn
+ndffffffffffffffgn
+ndffffffffffffffgn
+ndFFFFFFFFFFFFFFgn
+ndffffffffffffffgn
+ndffffffffffffffgn
+ndffffffffffffffgn
+ndFFFFFFFFFFFFFFgn
+ndffffffffffffffgn
+ndffffffffffffffgn
+nlffffffffffffffln
+nlFFFFFFFFFFFFFFln
+nlllggggggggggllln
+.nnnnnnnnnnnnnnnn.
+frame:
+.nnnnnnnnnnnnnnnn.
+nwwwbbbbbbbbbbwwwn
+nwffffffffffffffwn
+nwFFFFFFFFFFFFFFwn
+nbffffffffffffffdn
+nbffffffffffffffdn
+nbffffffffffffffdn
+nbFFFFFFFFFFFFFFdn
+nbffffffffffffffdn
+nbffffffffffffffdn
+nbffffffffffffffdn
+nbFFFFFFFFFFFFFFdn
+nbffffffffffffffdn
+nbffffffffffffffdn
+nwffffffffffffffwn
+nwFFFFFFFFFFFFFFwn
+nwwwddddddddddwwwn
+.nnnnnnnnnnnnnnnn.

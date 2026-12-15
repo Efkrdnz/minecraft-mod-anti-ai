@@ -1,0 +1,42 @@
+# 12x15 scroll bar thumb (raised). frame 0 enabled with three grip grooves,
+# frame 1 disabled (no grooves, flatter light edge). Moves in whole pixels.
+palette:
+  .  transparent
+  K  #000000
+  W  #ffffff
+  w  #d5d5d5
+  S  #555555
+  F  #c6c6c6
+  f  #a8a8a8
+frame:   # enabled
+KKKKKKKKKKKK
+KWWWWWWWWWFK
+KWFFFFFFFFSK
+KWFFFFFFFFSK
+KWFFFFFFFFSK
+KWFSSSSSSFSK
+KWFWWWWWWFSK
+KWFSSSSSSFSK
+KWFWWWWWWFSK
+KWFSSSSSSFSK
+KWFWWWWWWFSK
+KWFFFFFFFFSK
+KWFFFFFFFFSK
+KFSSSSSSSSSK
+KKKKKKKKKKKK
+frame:   # disabled
+KKKKKKKKKKKK
+KwwwwwwwwwfK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KwffffffffSK
+KfSSSSSSSSSK
+KKKKKKKKKKKK

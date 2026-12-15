@@ -72,6 +72,19 @@ Vanilla does neither. Look at what Mojang shipped:
   SOUL_FIRE_FLAME) for every ability in the mod.
 - No camera shake on every hit, no screen tint on every cast.
 
+## Pick the effect language from the mod's style
+
+Before drawing anything, find the mod's chosen art style (`minecraft-art-styles`:
+vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial,
+steampunk, system, cozy) and take shapes, frame counts, motion, light and sounds
+from its entry in `references/vfx-by-style.md`. If no style is chosen, ask or use
+`vanilla`. Then build the effect from the matching recipe in
+`references/effect-archetypes.md` (slash, ground slam, projectile, chain
+lightning, beam, blink, shield, heal, aura, debuff mark, summon circle, explosion,
+charge-up, dash, AoE zone decal, hit flash, dissolve, pickup sparkle), with timing
+from `references/motion-and-timing.md`. Start sprites from the drawn examples in
+`examples/particles/` (recolor the ramp to the style, then redraw what does not fit).
+
 ## Procedure for a new ability effect
 
 1. Describe the effect as frames in one sentence each: "frame 1: 3 sparks gather,
@@ -103,3 +116,23 @@ a polished shader.
 - `references/shader-policy.md`: when a shader is acceptable and how to keep it
   pixel-art friendly.
 - `examples/before-after.md`: AI versions vs hand-made versions.
+- `references/vfx-by-style.md`: effect language for each of the 12 art styles:
+  shapes, sizes, frames, motion, ramps, light, signature effects as frame
+  sequences, vanilla sound recipes, and the AI version of that style to avoid.
+- `references/effect-archetypes.md`: 19 effect recipes (anticipation → impact →
+  aftermath, sprites, spawn counts, render approach, sound), plus how to render a
+  flat ground decal, beams/bolts as quads, and screen overlays, with version notes.
+- `references/motion-and-timing.md`: ticks vs frames, easing by frame holds,
+  squash/stretch, cheap hit-stop, screen shake limits, camera rules.
+- `examples/particles/*.grid`: hand-drawn particle sheets to start from
+  (`slash_arc` and `shockwave_ring` 16x16; `spark`, `smoke_puff`, `rune_glyph`,
+  `leaf`, `snowflake`, `soul_wisp` 8x8; 4-5 frames each). Render with
+  `python minecraft-pixel-art/scripts/pixelgrid.py <grid> -o <assets>/textures/particle/<name>`
+  (writes `<name>_0.png ...`) and list the frames in `particles/<name>.json`.
+
+## See also
+
+- `minecraft-vfx-style-kits`: complete effects per style, element and anime ability, with drawn particle sheets.
+- `minecraft-game-feel`: wind-up, hit-stop, knockback, camera and animation timing for the same ability.
+- `minecraft-sound-design`: the sound that goes with each effect.
+- `minecraft-art-styles`: which particle shapes and colors belong to the mod's chosen style.

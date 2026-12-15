@@ -1,0 +1,18 @@
+{
+  "name": "crusher",
+  "size": [176, 166],
+  "sheet": 256,
+  "panel": {"grid": "../grids/tech_panel.grid", "frame": 0, "border": 8},
+  "slot": {"grid": "../grids/slots.grid", "frame": 2},
+  "slots": [[56, 35], [152, 17], [152, 35], [152, 53]],
+  "big_slots": {"grid": "../grids/big_slot.grid", "frame": 1, "at": [[116, 35]]},
+  "player_inventory": [8, 84],
+  "parts": [
+    {"grid": "../grids/energy_gauge.grid", "frame": 0, "at": [10, 17]},
+    {"grid": "../grids/progress_arrow.grid", "frame": 0, "at": [79, 34]}
+  ],
+  "states": [
+    {"id": "energy", "grid": "../grids/energy_gauge.grid", "frame": 1, "uv": [176, 0], "at": [10, 17]},
+    {"id": "progress", "grid": "../grids/progress_arrow.grid", "frame": 1, "uv": [188, 0], "at": [79, 34]}
+  ]
+}

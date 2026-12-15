@@ -1,0 +1,19 @@
+{
+  "name": "book.mymod.guide.mana_altar",
+  "category": "mymod:basics",
+  "icon": "mymod:mana_altar",
+  "sortnum": 1,
+  "advancement": "mymod:shiny_rock",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mymod:mana_altar",
+      "text": "book.mymod.guide.mana_altar.0"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mymod:mana_altar",
+      "text": "book.mymod.guide.mana_altar.1"
+    }
+  ]
+}

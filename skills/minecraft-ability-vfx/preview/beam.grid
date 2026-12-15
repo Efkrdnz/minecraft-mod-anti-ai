@@ -1,0 +1,19 @@
+# beam tile, 16x8, 1 frame. Fire beam for a textured quad: tile it along the beam's
+# length and scroll the U coordinate each tick (beacon / guardian beam style).
+# Dark broken edges, warm core, a few white dashes that read as motion when scrolled.
+palette:
+  .  transparent
+  d  #5a1a0c
+  r  #b8361a
+  o  #ec7a22
+  y  #ffd25a
+  w  #fff6d8
+frame:
+.d..dd...d..ddd.
+drrdrrdrrrdrrrrd
+roorooorrooooroo
+oyyyoyywwyyoyyyo
+yywwyyyyyyywwyyy
+oyyoooyyyoyyoooy
+rrooorrrooorrrrr
+.drd..drrd..ddd.

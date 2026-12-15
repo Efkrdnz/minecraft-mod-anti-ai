@@ -1,0 +1,41 @@
+# arcane: amethyst shard, 9x9. lit facet left, dark facet right, pointed ends.
+# half = left facet lit only; empty = dead gray-violet shard.
+palette:
+  .  transparent
+  k  #2a0f4a   # outline, darkest violet
+  d  #5a2496   # dark facet edge
+  v  #8a44d0   # dark facet
+  l  #c07cf0   # lit facet
+  w  #f0d4ff   # tip glint
+  e  #241c40   # empty shard
+  E  #3d3268   # empty shard rim
+frame:  # full
+....k....
+...kwk...
+..kwlvk..
+.kwllvdk.
+.kllvvdk.
+.kllvddk.
+..klvdk..
+...kdk...
+....k....
+frame:  # half (left half filled)
+....k....
+...kwk...
+..kwlek..
+.kwlleek.
+.kllveek.
+.kllveek.
+..klvek..
+...kdk...
+....k....
+frame:  # empty
+....k....
+...kEk...
+..kEeek..
+.kEeeeek.
+.keeeeek.
+.keeeeek.
+..keeek..
+...kek...
+....k....

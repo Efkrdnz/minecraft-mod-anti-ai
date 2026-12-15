@@ -13,7 +13,7 @@ vanilla `Gui` / `AbstractContainerScreen` of that version does it and copy that.
   assumed size; pass the real size when it differs).
 - Draw a region: `guiGraphics.blit(TEX, x, y, u, v, width, height)` (assumes 256x256)
   or `blit(TEX, x, y, u, v, width, height, texWidth, texHeight)`.
-- Nine-slice (1.20.x):
+- Nine-slice (1.20.1 and older; removed in 1.20.2, use sprite `.mcmeta` instead):
   `guiGraphics.blitNineSliced(TEX, x, y, width, height, sliceSize, uWidth, vHeight, uOffset, vOffset)`
   or the overload with separate `sliceLeft, sliceTop, sliceRight, sliceBottom`.
 - 1.19.x and older: no `GuiGraphics`; use `RenderSystem.setShaderTexture(0, TEX)`
@@ -104,6 +104,9 @@ public static void onRegisterLayers(RegisterGuiLayersEvent e) {
   (1.20.x passes `float tickDelta`). There is no left/right height bookkeeping, so
   read the player's armor/air state yourself to offset your row, or mixin into
   `InGameHud`'s status bar rendering.
+- 1.21.4-1.21.5: `HudLayerRegistrationCallback` (`attachLayerAfter/Before` with
+  `IdentifiedLayer` ids; the bars share one `HOTBAR_AND_BARS` layer). HudRenderCallback
+  is deprecated since Fabric API 0.116.
 - 1.21.6+: `HudElementRegistry.attachElementAfter(VanillaHudElements.FOOD_BAR, id, element)`
   (HudRenderCallback is deprecated).
 

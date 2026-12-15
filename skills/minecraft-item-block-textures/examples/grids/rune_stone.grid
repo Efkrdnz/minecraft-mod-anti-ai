@@ -1,0 +1,65 @@
+# rune_stone, 16x16 animated block, 3 drawn frames played as 0,1,2,1 by the
+# .mcmeta "frames" list (so it breathes without a 4th drawn frame).
+# Only the rune pixels change between frames; the carved stone stays put.
+# The rune's groove shadow (a) sits on its upper-left side, like a cut lit
+# from the top-left. In game, the rune pixels are also the emissive layer
+# (see references/animation-and-emissive.md).
+palette:
+  a  #2c2a33   # groove shadow
+  c  #403d4a   # stone dark / bottom-right bevel
+  e  #55525f   # stone base
+  h  #6e6a78   # stone light / top-left bevel
+  1  #3d6b8a   # rune dim
+  2  #4fa3c7   # rune mid
+  3  #a6eaf2   # rune bright
+frame:
+hhhhhhhhhhhhhhhe
+heeeeeeeeeeeeeec
+heheeeeeeeeeeeec
+hceeea1eeeeeheec
+heeeea11eeeeceec
+heeeea1e1eeeeeec
+heeeea1ee1eeeeec
+heeeea1ee1eeeeec
+heeeea1e1eeeeeec
+heheea11eeeeeeec
+hceeea11eeeeeeec
+heeeea1e1eeeheec
+heeeea1ee1eeceec
+heeeeeeeeeeeeeec
+heeeeeeeeeeeeeec
+eccccccccccccccc
+frame:
+hhhhhhhhhhhhhhhe
+heeeeeeeeeeeeeec
+heheeeeeeeeeeeec
+hceeea2eeeeeheec
+heeeea22eeeeceec
+heeeea2e2eeeeeec
+heeeea2ee2eeeeec
+heeeea2ee2eeeeec
+heeeea2e2eeeeeec
+heheea22eeeeeeec
+hceeea22eeeeeeec
+heeeea2e2eeeheec
+heeeea2ee2eeceec
+heeeeeeeeeeeeeec
+heeeeeeeeeeeeeec
+eccccccccccccccc
+frame:
+hhhhhhhhhhhhhhhe
+heeeeeeeeeeeeeec
+heheeeeeeeeeeeec
+hceeea3eeeeeheec
+heeeea33eeeeceec
+heeeea3e3eeeeeec
+heeeea3ee3eeeeec
+heeeea3ee3eeeeec
+heeeea3e3eeeeeec
+heheea33eeeeeeec
+hceeea33eeeeeeec
+heeeea3e3eeeheec
+heeeea3ee3eeceec
+heeeeeeeeeeeeeec
+heeeeeeeeeeeeeec
+eccccccccccccccc

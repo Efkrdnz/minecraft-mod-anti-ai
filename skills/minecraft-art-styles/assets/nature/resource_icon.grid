@@ -1,0 +1,41 @@
+# nature: a leaf, 9x9, tip top-right, stem bottom-left, lit vein. half = left half green,
+# right half dried; empty = a dried brown leaf.
+palette:
+  .  transparent
+  g  #1f3a14   # outline, stem
+  G  #3c6a22   # shadow side
+  L  #6a9a2e   # lit side
+  W  #b8dc5a   # vein
+  k  #3d2a1a   # dry outline
+  y  #7a6a3a   # dry shadow
+  Y  #a89458   # dry leaf
+frame:  # full
+.....ggg.
+...ggLWg.
+..gLLWGg.
+.gLLWGGg.
+.gLWGGg..
+.gWGGg...
+..ggg....
+.gg......
+g........
+frame:  # half (left half filled)
+.....kkk.
+...ggYYk.
+..gLLYyk.
+.gLLWyyk.
+.gLWGyk..
+.gWGGk...
+..ggg....
+.gg......
+g........
+frame:  # empty
+.....kkk.
+...kkYYk.
+..kYYYyk.
+.kYYYyyk.
+.kYYyyk..
+.kYyyk...
+..kkk....
+.kk......
+k........

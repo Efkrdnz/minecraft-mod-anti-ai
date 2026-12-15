@@ -1,0 +1,63 @@
+{
+  "ability.ember_bolt.cast": {
+    "subtitle": "subtitles.emberkit.ability.ember_bolt.cast",
+    "sounds": [
+      "emberkit:ability/ember_bolt1",
+      "emberkit:ability/ember_bolt2",
+      "emberkit:ability/ember_bolt3",
+      { "name": "emberkit:ability/ember_bolt4", "pitch": 1.08 }
+    ]
+  },
+  "ability.ember_bolt.impact": {
+    "subtitle": "subtitles.emberkit.ability.ember_bolt.impact",
+    "sounds": [
+      "emberkit:ability/ember_impact1",
+      "emberkit:ability/ember_impact2",
+      { "name": "emberkit:ability/ember_impact3", "volume": 0.9 }
+    ]
+  },
+  "ability.ember_dash": {
+    "subtitle": "subtitles.emberkit.ability.ember_dash",
+    "sounds": [
+      "emberkit:ability/ember_dash1",
+      "emberkit:ability/ember_dash2",
+      "emberkit:ability/ember_dash3"
+    ]
+  },
+  "ability.heat_aura.loop": {
+    "subtitle": "subtitles.emberkit.ability.heat_aura",
+    "sounds": [
+      { "name": "emberkit:ability/heat_aura_loop", "stream": true }
+    ]
+  },
+  "ability.heat_aura.start": {
+    "subtitle": "subtitles.emberkit.ability.heat_aura",
+    "sounds": [
+      "emberkit:ability/heat_aura_start1",
+      "emberkit:ability/heat_aura_start2",
+      { "name": "minecraft:item.firecharge.use", "type": "event", "volume": 0.6, "pitch": 1.3 }
+    ]
+  },
+  "block.ember_brazier.crackle": {
+    "subtitle": "subtitles.emberkit.block.ember_brazier.crackle",
+    "sounds": [
+      "emberkit:block/brazier_crackle1",
+      "emberkit:block/brazier_crackle2",
+      "emberkit:block/brazier_crackle3",
+      "emberkit:block/brazier_crackle4",
+      "emberkit:block/brazier_crackle5"
+    ]
+  },
+  "ui.ember_tome.learn": {
+    "subtitle": "subtitles.emberkit.ui.ember_tome.learn",
+    "sounds": [
+      "emberkit:ui/tome_learn1",
+      "emberkit:ui/tome_learn2"
+    ]
+  },
+  "music_disc.cinder_waltz": {
+    "sounds": [
+      { "name": "emberkit:records/cinder_waltz", "stream": true }
+    ]
+  }
+}

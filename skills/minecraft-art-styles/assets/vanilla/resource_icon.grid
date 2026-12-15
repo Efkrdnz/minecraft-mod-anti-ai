@@ -1,0 +1,41 @@
+# vanilla: mana orb, 9x9, sits in a heart-style row spaced 8 px.
+# highlight cluster top-left, shadow crescent bottom-right; empty = dark container.
+palette:
+  .  transparent
+  k  #16195a   # outline, darkest blue (not black)
+  d  #2b4fb8   # shadow
+  b  #3f7fe0   # base
+  l  #74b4ff   # light
+  w  #e0f4ff   # highlight pixel
+  e  #262a44   # empty interior
+  f  #3c4266   # empty rim light
+frame:  # full
+..kkkkk..
+.kblbbbk.
+kblwlbbbk
+kbllbbbbk
+kbbbbbbdk
+kbbbbbddk
+kdbbbdddk
+.kdddddk.
+..kkkkk..
+frame:  # half (left half filled)
+..kkkkk..
+.kblbeek.
+kblwleeek
+kbllbeeek
+kbbbbeeek
+kbbbbeeek
+kdbbbeeek
+.kdddeek.
+..kkkkk..
+frame:  # empty
+..kkkkk..
+.kffeeek.
+kffeeeeek
+kfeeeeeek
+keeeeeeek
+keeeeeeek
+keeeeeeek
+.keeeeek.
+..kkkkk..

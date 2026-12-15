@@ -1,0 +1,87 @@
+# skill-tree node frame, 22x22, vanilla style. 3 frames, render with --strip or as
+# separate sprites: frame 0 locked (sunken, dark), frame 1 available (raised vanilla
+# gray), frame 2 unlocked (raised gold). The 16x16 icon goes on top at +3,+3.
+# Outermost #000000 with cut corners like vanilla containers; 2px bevel, light top-left.
+palette:
+  .  transparent
+  K  #000000   # outermost edge only
+  a  #373737   # locked: top-left of a sunken frame is dark
+  b  #555555   # locked: face
+  c  #8b8b8b   # locked: bottom-right catches light
+  W  #ffffff   # available: highlight (2px, like the container bevel)
+  G  #c6c6c6   # available: face, vanilla inventory gray
+  D  #555555   # available: shadow
+  y  #fff3b0   # unlocked: outer highlight
+  Y  #f5d35a   # unlocked: inner highlight
+  o  #d9a520   # unlocked: face
+  n  #9c6a12   # unlocked: inner shadow
+  N  #5a3a0a   # unlocked: outer shadow, leans brown, not black
+frame:   # locked
+.KKKKKKKKKKKKKKKKKKKK.
+KaaaaaaaaaaaaaaaaaaabK
+KaaaaaaaaaaaaaaaaaabcK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KaabbbbbbbbbbbbbbbbccK
+KabccccccccccccccccccK
+KbcccccccccccccccccccK
+.KKKKKKKKKKKKKKKKKKKK.
+frame:   # available
+.KKKKKKKKKKKKKKKKKKKK.
+KWWWWWWWWWWWWWWWWWWWGK
+KWWWWWWWWWWWWWWWWWWGDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWWGGGGGGGGGGGGGGGGDDK
+KWGDDDDDDDDDDDDDDDDDDK
+KGDDDDDDDDDDDDDDDDDDDK
+.KKKKKKKKKKKKKKKKKKKK.
+frame:   # unlocked
+.KKKKKKKKKKKKKKKKKKKK.
+KyyyyyyyyyyyyyyyyyyyoK
+KyYYYYYYYYYYYYYYYYYoNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyYoooooooooooooooonNK
+KyonnnnnnnnnnnnnnnnnNK
+KoNNNNNNNNNNNNNNNNNNNK
+.KKKKKKKKKKKKKKKKKKKK.

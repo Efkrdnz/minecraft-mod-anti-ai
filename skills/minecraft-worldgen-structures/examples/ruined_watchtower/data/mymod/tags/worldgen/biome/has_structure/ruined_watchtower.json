@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:is_taiga",
+    "minecraft:plains",
+    "minecraft:meadow",
+    "minecraft:windswept_hills",
+    {
+      "id": "#c:is_plateau",
+      "required": false
+    }
+  ]
+}

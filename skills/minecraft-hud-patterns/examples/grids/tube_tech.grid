@@ -1,0 +1,26 @@
+# Tech/industrial thin gauge, 33x5, sits like the XP or jump bar (or stacked above it).
+# Four cells split by steel ribs every 8 px. frame 0 empty, frame 1 full.
+# In game: draw frame 0, then frame 1 cropped to whole cells or whole pixels.
+palette:
+  .  transparent
+  K  #1b1e26   # casing outline, cold dark steel
+  i  #4e5363   # rib between cells
+  s  #12191c   # empty: top inner shadow (sunken)
+  e  #1d2a2e   # empty: face
+  f  #2f4448   # empty: bottom inner, lit
+  w  #d6fff4   # full: highlight, first pixel of each cell
+  l  #5ed6c0   # full: top row
+  b  #1f9a8f   # full: middle row
+  n  #12585b   # full: bottom row
+frame:   # empty
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KsssssssisssssssisssssssisssssssK
+KeeeeeeeieeeeeeeieeeeeeeieeeeeeeK
+KfffffffifffffffifffffffifffffffK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+frame:   # full
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KwllllllilwlllllilwlllllilwlllllK
+KbbbbbbbibbbbbbbibbbbbbbibbbbbbbK
+KnnnnnnninnnnnnninnnnnnninnnnnnnK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

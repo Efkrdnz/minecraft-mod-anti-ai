@@ -1,0 +1,28 @@
+# eldritch: a spine. vertebrae every 6 px (knobs top and bottom, dark joints in the rails),
+# a channel between the rails. empty = void; full = magenta ichor with lit top streaks and clots.
+palette:
+  .  transparent
+  K  #0c0612   # channel shadow, bottom joints
+  o  #241334   # empty channel
+  b  #4a4034   # bone shadow, top joints
+  B  #8a7c5e   # bone
+  n  #c8bc94   # bone light
+  m  #5a1440   # ichor shadow, clots
+  M  #b02a7a   # ichor
+  x  #f05ab0   # ichor lit streak
+frame:  # empty
+..nB....nB....nB....nB....nB....nB....nB....nB..
+.nnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBB.
+nKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB
+Boooooooooooooooooooooooooooooooooooooooooooooob
+boooooooooooooooooooooooooooooooooooooooooooooob
+.BBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbb.
+..Bb....Bb....Bb....Bb....Bb....Bb....Bb....Bb..
+frame:  # full
+..nB....nB....nB....nB....nB....nB....nB....nB..
+.nnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBBBbnnBB.
+nMxxMMMMxxMMMMxxMMMMxxMMMMxxMMMMxxMMMMxxMMMMxxMB
+BMMMMMMmMMMMMMMMMMMmMMMMMMMMMMMmMMMMMMMMMMMmMMMb
+bmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmb
+.BBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbbbKBBbb.
+..Bb....Bb....Bb....Bb....Bb....Bb....Bb....Bb..

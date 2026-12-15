@@ -1,0 +1,28 @@
+# slate_bricks, 16x16 tiling block. Four courses of 3-px bricks plus 1-px mortar,
+# running bond (every other course offset by 4 px). Rows 15->0 and cols 15->0
+# wrap: mortar row 15 meets brick tops at row 0; the brick that crosses the
+# right edge in courses 2 and 4 continues at col 0. Variation that breaks the
+# repeat: highlight pixel (x) on only some brick corners, two small chips.
+palette:
+  k  #2a2c36   # mortar, darkest, cool
+  d  #474a58   # brick shadow row / right column
+  b  #5d6172   # brick body
+  l  #777b8a   # brick top row / left column
+  x  #9296a0   # corner highlight, a few bricks only
+frame:
+xllllldklllllldk
+lbbbbbdklbbddbdk
+dddddddkdddddddk
+kkkkkkkkkkkkkkkk
+lldkxllllldkxlll
+bbdklbbbbbdklbbb
+dddkdddddddkdddd
+kkkkkkkkkkkkkkkk
+lllllldkxllllldk
+lbddbbdklbbbbbdk
+dddddddkdddddddk
+kkkkkkkkkkkkkkkk
+lldklllllldkxlll
+bbdklbbbbbdklbdb
+dddkdddddddkdddd
+kkkkkkkkkkkkkkkk

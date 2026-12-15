@@ -1,0 +1,53 @@
+# cozy ability slot, 18x18 (icon at +1,+1): rounded pink cushion with a stitched ring inside;
+# frame 1 = ready: the cushion turns butter-yellow and the stitches mint
+palette:
+  .  transparent
+  k  #6b3f3a   # outline, warm cocoa brown
+  P  #b5576f   # pink cloth shadow
+  p  #e88aa0   # pink cloth
+  q  #f7b8c6   # pink cloth, lit
+  s  #fff4e6   # stitch thread / highlight
+  c  #f3dfc0   # cream paper
+  C  #e4c9a2   # cream shadow
+  m  #7fc4a0   # mint button
+  M  #4f9478   # mint shadow, button holes
+  y  #ffe08a   # butter
+  Y  #e6b955   # butter shadow
+frame:
+..kkkkkkkkkkkkkk..
+.kqqqqqqqqqqqqqqk.
+kqcppccppccppcccPk
+kqccccccccccccccPk
+kqpccccccccccccpPk
+kqpccccccccccccpPk
+kqccccccccccccccPk
+kqccccccccccccccPk
+kqpccccccccccccpPk
+kqpccccccccccccpPk
+kqccccccccccccccPk
+kqccccccccccccccPk
+kqpccccccccccccpPk
+kqpccccccccccccpPk
+kqccccccccccccccPk
+kqcppccppccppcccPk
+.kPPPPPPPPPPPPPPk.
+..kkkkkkkkkkkkkk..
+frame:
+..kkkkkkkkkkkkkk..
+.kyyyyyyyyyyyyyyk.
+kycmmccmmccmmcccYk
+kyccccccccccccccYk
+kymccccccccccccmYk
+kymccccccccccccmYk
+kyccccccccccccccYk
+kyccccccccccccccYk
+kymccccccccccccmYk
+kymccccccccccccmYk
+kyccccccccccccccYk
+kyccccccccccccccYk
+kymccccccccccccmYk
+kymccccccccccccmYk
+kyccccccccccccccYk
+kycmmccmmccmmcccYk
+.kYYYYYYYYYYYYYYk.
+..kkkkkkkkkkkkkk..

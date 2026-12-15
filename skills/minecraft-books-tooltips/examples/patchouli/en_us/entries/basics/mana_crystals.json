@@ -1,0 +1,17 @@
+{
+  "name": "book.mymod.guide.mana_crystals",
+  "category": "mymod:basics",
+  "icon": "mymod:mana_crystal",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mymod:mana_crystal",
+      "text": "book.mymod.guide.mana_crystals.0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "book.mymod.guide.mana_crystals.1"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# cobalt chestplate icon, tier 2. Adds pauldrons and a brass belt buckle (set motif).
+palette:
+  .  transparent
+  o  #0e1230   # outline, darkest cobalt (navy-purple)
+  d  #23306a   # shadow
+  m  #3d5fb0   # base
+  l  #7aa6e6   # light
+  h  #d4ecff   # highlight
+  a  #e0b040   # brass accent (set motif), light
+  A  #8a5a14   # brass accent, dark
+frame:
+................
+.oooo......oooo.
+ohhlmo....odmmdo
+ohllmoooooodmmdo
+oddddlmmmmmddddo
+.ooolmmmmmmmdoo.
+..olmmmmmmmmdo..
+..ohmmmmmmmmdo..
+..oddddaAddddo..
+..olmmmmmmmmdo..
+..olmmmmmmmmdo..
+..olmmmmmmmddo..
+..odmmmmmmdddo..
+..oooooooooooo..
+................
+................

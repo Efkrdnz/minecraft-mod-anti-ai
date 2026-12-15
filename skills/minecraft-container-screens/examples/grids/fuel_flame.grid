@@ -1,0 +1,44 @@
+# 14x14 fuel flame. frame 0 = unlit (part of the background: same silhouette, sunken
+# gray), frame 1 = lit (drawn on top, cropped from the TOP so it burns down:
+# k = burnLeft * 13 / burnTotal; blit rows (13-k)..13). Hand-placed, warm ramp,
+# darks lean red-brown, one small white-yellow core. Not symmetric on purpose.
+palette:
+  .  transparent
+  D  #373737   # unlit edge
+  g  #8b8b8b   # unlit face
+  G  #9c9c9c   # unlit core, one step lighter so the shape still reads
+  d  #5a1a0c
+  r  #b8361a
+  o  #ec7a22
+  y  #ffd25a
+  w  #fff6d8
+frame:   # unlit
+......D.......
+......DD......
+.....DDD......
+.....DgD...D..
+....DDgg..DD..
+....DggG.DgD..
+...DDggGgDgg..
+..DDDggGggGg..
+..DggGGGGGGgD.
+.DDggGGGGGGgD.
+.DggGGGGGGGgD.
+.DggGGGGGGggD.
+..DggGGGGGgD..
+...DDDDDDDD...
+frame:   # lit
+......d.......
+......rd......
+.....drd......
+.....rod...d..
+....droo..dr..
+....royo.dor..
+...droyordoo..
+..drroyyoryo..
+..royyyyyyyor.
+.droyywyyyyor.
+.royywwyyyyor.
+.royywwwyyyor.
+..royywwyyyr..
+...drrrrrrd...

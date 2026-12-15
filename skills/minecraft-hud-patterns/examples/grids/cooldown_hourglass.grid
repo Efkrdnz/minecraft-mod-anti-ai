@@ -1,0 +1,57 @@
+# Vanilla-faithful cooldown hourglass, 7x8, drawn in the top-right corner of an
+# 18x18 ability slot (or beside a slot) instead of a "3.2s" text. 5 frames:
+# 100%, 75%, 50%, 25% remaining, then ready. Pick the frame from the remaining
+# fraction: frame = 4 - Mth.ceil(ratio * 4) (ratio 1 -> 0). No timer of its own.
+palette:
+  .  transparent
+  o  #7a4e0e   # cap shade
+  O  #d9a520   # cap
+  K  #373737   # glass edge (vanilla dark gray)
+  g  #c6c6c6   # empty glass (vanilla face gray)
+  t  #e3c48a   # sand, lit
+  T  #a87a3c   # sand, shade
+frame:   # 100%
+oOOOOOo
+.KtttK.
+.KtTTK.
+..KgK..
+..KgK..
+.KgggK.
+.KgggK.
+oOOOOOo
+frame:   # 75%
+oOOOOOo
+.KgggK.
+.KtTTK.
+..KtK..
+..KtK..
+.KgggK.
+.KgtgK.
+oOOOOOo
+frame:   # 50%
+oOOOOOo
+.KgggK.
+.KgTgK.
+..KtK..
+..KtK..
+.KgggK.
+.KtTTK.
+oOOOOOo
+frame:   # 25%
+oOOOOOo
+.KgggK.
+.KgggK.
+..KgK..
+..KtK..
+.KgtgK.
+.KtTTK.
+oOOOOOo
+frame:   # ready
+oOOOOOo
+.KgggK.
+.KgggK.
+..KgK..
+..KgK..
+.KtttK.
+.KtTTK.
+oOOOOOo

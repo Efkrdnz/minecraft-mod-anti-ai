@@ -1,0 +1,50 @@
+# eldritch: obsidian slab with shard spikes breaking the outer edge, a bone jaw of teeth
+# (long/short, period 8) biting into the void face, a watching eye in each top corner,
+# a curled tendril in each bottom corner. face: near-black violet with one dark vein. nine-slice 8.
+palette:
+  .  transparent
+  K  #0c0612   # outline, near-black violet
+  f  #160d20   # void face
+  v  #3a1236   # vein in the void
+  o  #241334   # obsidian dark
+  O  #36204a   # obsidian
+  P  #54307a   # obsidian facet
+  b  #4a4034   # bone shadow
+  B  #8a7c5e   # bone
+  n  #c8bc94   # bone light
+  N  #ece2c0   # sclera, tooth highlight
+  m  #5a1440   # lid, tendril shadow
+  M  #b02a7a   # tendril
+frame:
+.....K......KK.......K....K.....
+.KKKKPKKKKKKPPKKKKKKKPKKKKPKKKK.
+.KOmmmmOOOOPOOOOOOOOOOPOOmmmmOK.
+.KmNMMNmOOPOOOOOOOOOOPOOmNMMNmK.
+.KmNMKNmoooooOoooooooooomNKMNmK.
+.KOmmmmBnBBbnBBbnBBbnBBbBmmmmOK.
+.KoOOBffnBbfnbffnBbfnbffffBooOK.
+.KOoObfffBfffffffBffffffffbooOK.
+.KOOonnfffffffvffffffffffnnooOK.
+.KOOoBBBffffffvfffffffffBBBooOK.
+.KOOoBbffffffffvfffffffffbBooOK.
+KPPOobfffffffffvffffffffffbooOK.
+KPOPonnfffffffffvffffffffnnoOOK.
+.KOOoBbfffffffffvvfffffffbBooOK.
+.KOOoBffffffffffvfvfffffffBooOPK
+.KOOobfffffffffvffffvfffffbooOK.
+.KOOonnffffffffvfffffffffnnooOK.
+.KOOoBBBffffffvfffffffffBBBooOK.
+.KOOoBbfffffffvffffffffffbBooOK.
+.KPOobfffffffvffffffffffffbooOK.
+KPOOonnffffffvfffffffffffnnoOOK.
+.KOOoBbffffffvfffffffffffbBooOOK
+.KOOoBffffffffvfffffffffffBooOPK
+.KOOobffffffffvfffffffffffbooOK.
+.KOOObfffBfffffffBffffffffbooOK.
+.KOOOBffnBbfnbffnBbfnbffffBooOK.
+.KoOOnBBnBBbnBBbnBBbnBBbBBnooOK.
+.KOmmmmOooooooooooooooooOmmmmoK.
+.KmMMMMmooooOOoooooooooomMMMMmK.
+.KOmomoOoooooooooooOOoooOomomoK.
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+...K..........K.....KK......K...

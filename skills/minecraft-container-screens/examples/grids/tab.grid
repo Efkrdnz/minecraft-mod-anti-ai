@@ -1,0 +1,78 @@
+# 28x32 top tab. frame 0 = unselected (darker face, drawn BEFORE the panel so the
+# panel covers its bottom 4 px), frame 1 = selected (panel face color, drawn AFTER the
+# panel at y-28 so it covers the panel's top edge and the two read as one piece).
+# Put a 16x16 item icon in it (renderItem / renderFakeItem), not a text label.
+palette:
+  .  transparent
+  K  #000000
+  W  #ffffff
+  S  #555555
+  F  #c6c6c6
+  u  #a3a3a3
+  w  #dbdbdb
+frame:   # unselected
+.KKKKKKKKKKKKKKKKKKKKKKKKKK.
+KwwwwwwwwwwwwwwwwwwwwwwwwuuK
+KwwwwwwwwwwwwwwwwwwwwwwwwuwK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KwwuuuuuuuuuuuuuuuuuuuuuuSSK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKK
+frame:   # selected
+.KKKKKKKKKKKKKKKKKKKKKKKKKK.
+KWWWWWWWWWWWWWWWWWWWWWWWWFFK
+KWWWWWWWWWWWWWWWWWWWWWWWWFWK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK
+KWWFFFFFFFFFFFFFFFFFFFFFFSSK

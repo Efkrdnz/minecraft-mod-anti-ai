@@ -1,0 +1,49 @@
+# nature/organic machine panel, 32x32 nine-slice source (border 8).
+# Face: pale living wood with a few vertical grain streaks (tiles at 16px).
+# Frame: 3px bark band with furrows every 8px, light catches on the top/left rim.
+# Corners: a small leaf cluster, three greens, darks leaning blue-green.
+# Labels on this face: #3B2A14, no shadow.
+palette:
+  .  transparent
+  K  #1f140b
+  t  #9a7a52
+  B  #6b4a2c
+  b  #4a3420
+  p  #c9b78a
+  q  #a8945f
+  L  #1d3a1a
+  l  #7cae3a
+  m  #3f7a2a
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KttLLttttttttttttttttttttttLLttK
+KtLlLlbbbbbKbbbbbbbKbbbbbblLlLBK
+KLlllmLqqqqqqqqqqqqqqqqqqLmlllLK
+KLlmmmpppppppppppppqppppppmmmlLK
+KtLmmppppppppppppppqpppppppmmLBK
+KtbmpppppppppppppppqppppppppmbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqpppppppqpppppppppppppppqBbBK
+KtbqpppppppqpppppppppppppppqBbBK
+KtKqpppppppqpppppppppppppppqBKbK
+KtbqpppppppqpppppppppppppppqBbBK
+KtbqpppqpppqpppppppppppqpppqBbBK
+KtbqpppqpppppppppppppppqppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqpppppppppppppppqppppppppBbBK
+KtKqpppppppppppppppqppppppppBKbK
+KtbqpppppppppppppppqppppppppBbBK
+KtbqpppppppppppppppqppppppppBbBK
+KtbqpppppppppppppppqppppppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbqppppppppppppppppppppppppBbBK
+KtbmpppppppqpppppppppppppppqmbBK
+KtLmmppppppqpppppppppppppppmmLBK
+KLlmmmpppppqppppppppppppppmmmlLK
+KLlllmLBBBBBBBBBBBBBBBBBBLmlllLK
+KtLlLlbbbbbKbbbbbbbKbbbbbblLlLBK
+KtBLLBBBBBBbBBBBBBBbBBBBBBBLLBBK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

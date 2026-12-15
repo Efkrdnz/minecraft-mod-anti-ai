@@ -1,0 +1,42 @@
+# eldritch: an eye, 9x9, almond lids, bone-white sclera shaded bottom-right, magenta iris,
+# dark pupil. half = left half open; empty = shut into a dark socket.
+palette:
+  .  transparent
+  K  #0c0612   # pupil
+  o  #241334   # socket
+  O  #36204a   # socket rim
+  m  #5a1440   # lid
+  n  #b8a884   # sclera shadow
+  N  #ece2c0   # sclera
+  x  #b02a7a   # iris
+  X  #f05ab0   # iris lit
+frame:  # full
+.........
+...mmm...
+.mmNNNmm.
+mNNNxNNnm
+mNNXKxNnm
+mnNNxNnnm
+.mmnnnmm.
+...mmm...
+.........
+frame:  # half (left half filled)
+.........
+...mmm...
+.mmNNOmm.
+mNNNxOOom
+mNNXKooom
+mnNNxooom
+.mmnnomm.
+...mmm...
+.........
+frame:  # empty
+.........
+...mmm...
+.mmOOOmm.
+mOOooooom
+mOoooooom
+mooooooom
+.mmooomm.
+...mmm...
+.........

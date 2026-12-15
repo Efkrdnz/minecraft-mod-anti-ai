@@ -1,0 +1,47 @@
+# tech: riveted steel plate. 45-degree chamfered corners with a slotted screw in each,
+# vent slits along the top, a screw every 16 px on the sides, hazard stripes along the bottom.
+# face = 16x16 steel plates (lit top/left edge, dark seam, 4 rivets). nine-slice border 8.
+palette:
+  .  transparent
+  K  #15181d   # outline, cool near-black
+  a  #2b3139   # deep shadow, hazard dark, screw slot
+  b  #474f5a   # steel shadow, plate seam
+  c  #6b7582   # steel base
+  e  #949ead   # steel light
+  h  #c9d0da   # steel highlight
+  P  #828b98   # plate face
+  q  #a9b2bf   # plate lit edge
+  y  #e8b828   # hazard yellow
+frame:
+...KKKKKKKKKKKKKKKKKKKKKKKKKK...
+..KhhhhhhhhhhhhhhhhhhhhhhhhhhK..
+.KheeeeeeeeeeeeeeeeeeeeeeeeeebK.
+KheheccccaaacccccaaacccccchecbaK
+KheeabccceeeccccceeecccccceabbaK
+KhecbbbbbbbbbbbbbbbbbbbbbbcbbbaK
+KheccbKKKKKKKKKKKKKKKKKKKKeccbaK
+KheccbKccccccccccccccccccKeccbaK
+KheccbKcqqqqqqqqqqqqqqqbqKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPhPPPPPPPPPPhPbPKeccbaK
+KheccbKcqPPbPPPPPPPPPPbbPKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KhhecbKcqPPPPPPPPPPPPPPbPKhecbaK
+KheabbKcqPPPPPPPPPPPPPPbPKeabbaK
+KhcbbbKcqPPPPPPPPPPPPPPbPKcbbbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPPPPPPPPPPPPPPbPKeccbaK
+KheccbKcqPhPPPPPPPPPPhPbPKeccbaK
+KheccbKcqPPbPPPPPPPPPPbbPKeccbaK
+KheccbKcbbbbbbbbbbbbbbbbbKeccbaK
+KheccbKcPPPPPPPPPPPPPPPPPKeccbaK
+KheccbKKKKKKKKKKKKKKKKKKKKeccbaK
+KheheceeeeeeeeeeeeeeeeeeeehecbaK
+KheeabyaayyaayyaayyaayyaayeabbaK
+KhecbbaayyaayyaayyaayyaayycbbbaK
+.KhyyaayyaayyaayyaayyaayyaayyaK.
+..KaaaaaaaaaaaaaaaaaaaaaaaaaaK..
+...KKKKKKKKKKKKKKKKKKKKKKKKKK...

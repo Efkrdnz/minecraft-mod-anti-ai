@@ -1,0 +1,144 @@
+# 18x18 slot frames, one frame per art style. Item area is the 16x16 at +1,+1, so a
+# menu Slot at (x, y) gets its frame drawn at (x-1, y-1). All slots are sunken: dark
+# top/left, light bottom/right. Faces are mid-tones so items stay readable.
+# frames: 0 vanilla, 1 rustic (carved into wood), 2 tech (steel socket),
+#         3 arcane (cut stone), 4 nature (woven/bark), 5 eldritch (bone and void)
+palette:
+  .  transparent
+  D  #373737
+  W  #ffffff
+  F  #8b8b8b
+  a  #2a170a
+  b  #3b2412
+  c  #c99a5b
+  d  #6a4524
+  e  #1b1d24
+  f  #2c2f3a
+  g  #a9aebb
+  h  #5a5f6e
+  i  #120a1e
+  j  #1c1626
+  k  #7a6a92
+  l  #3a3048
+  m  #1a2e12
+  n  #24401a
+  o  #8fbf52
+  p  #3f6a28
+  q  #0d0b12
+  r  #17131d
+  s  #8a8170
+  t  #2a2431
+frame:   # vanilla
+DDDDDDDDDDDDDDDDDF
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFW
+FWWWWWWWWWWWWWWWWW
+frame:   # rustic
+.aaaaaaaaaaaaaaaa.
+abbbbbbbbbbbbbbbda
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+abddddddddddddddca
+adccccccccccccccca
+.aaaaaaaaaaaaaaaa.
+frame:   # tech
+.eeeeeeeeeeeeeeee.
+efffffffffffffffhe
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+efhhhhhhhhhhhhhhge
+ehggggggggggggggge
+.eeeeeeeeeeeeeeee.
+frame:   # arcane
+.iiiiiiiiiiiiiiii.
+ijjjjjjjjjjjjjjjli
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ijllllllllllllllki
+ilkkkkkkkkkkkkkkki
+.iiiiiiiiiiiiiiii.
+frame:   # nature
+.mmmmmmmmmmmmmmmm.
+mnnnnnnnnnnnnnnnpm
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mnppppppppppppppom
+mpooooooooooooooom
+.mmmmmmmmmmmmmmmm.
+frame:   # eldritch
+.qqqqqqqqqqqqqqqq.
+qrrrrrrrrrrrrrrrtq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qrttttttttttttttsq
+qtsssssssssssssssq
+.qqqqqqqqqqqqqqqq.

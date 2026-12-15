@@ -1,0 +1,31 @@
+# tech: LED gauge. steel end caps with slotted screws, recessed window, nine 3x3 LED cells.
+# unlit cells dark green, lit cells green with a 1 px lit corner and darker bottom row. no glow.
+palette:
+  .  transparent
+  K  #15181d   # outline
+  a  #2b3139   # window shadow, cell gaps, screw slot
+  b  #474f5a   # steel shadow
+  c  #6b7582   # steel base, window lower lip
+  e  #949ead   # steel light
+  h  #c9d0da   # steel highlight
+  n  #1c3320   # unlit LED
+  u  #2e4a30   # unlit LED corner
+  d  #2f7a2a   # lit LED bottom row
+  g  #5fd23a   # lit LED
+  l  #c8f59a   # lit LED corner
+frame:  # empty
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KheeeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaheeeK
+KhecbaunnaunnaunnaunnaunnaunnaunnaunnaunnaaehecK
+KeabbannnannnannnannnannnannnannnannnannnaaeeabK
+KcbbbannnannnannnannnannnannnannnannnannnaaecbbK
+KbbbbccccccccccccccccccccccccccccccccccccccbbbbK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+frame:  # full
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KheeeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaheeeK
+KhecbalggalggalggalggalggalggalggalggalggaaehecK
+KeabbagggagggagggagggagggagggagggagggagggaaeeabK
+KcbbbadddadddadddadddadddadddadddadddadddaaecbbK
+KbbbbccccccccccccccccccccccccccccccccccccccbbbbK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

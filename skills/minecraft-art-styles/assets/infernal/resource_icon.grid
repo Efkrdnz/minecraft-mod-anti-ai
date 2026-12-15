@@ -1,0 +1,45 @@
+# infernal resource icon (heat / fury), 9x9: full, half (left), empty (cooled blackstone)
+palette:
+  .  transparent
+  K  #1a0e12   # outline, dark purple-brown
+  j  #24161c   # mortar, face shadow
+  d  #33222a   # face brick, frame shadow side
+  b  #4a3540   # blackstone base
+  l  #6a5258   # blackstone light
+  h  #937872   # highlight, leans warm grey
+  m  #7a1e0e   # magma deep (crack edge)
+  r  #cf3f12   # magma
+  o  #f88a24   # magma bright
+  y  #ffd860   # hot core
+  w  #fff2c0   # one white-hot pixel
+  n  #4a0f08   # flame outline, dark red-brown
+frame:
+....n....
+...nrn...
+..nron.n.
+.nroyrnrn
+.nroyyorn
+nroyywyrn
+nroyyyorn
+.nrooorn.
+..nnnnn..
+frame:
+....n....
+...nrK...
+..nroK.K.
+.nroydKdK
+.nroyjddK
+nroyyjjdK
+nroyyjddK
+.nrooddK.
+..nnnKK..
+frame:
+....K....
+...KbK...
+..KbdK.K.
+.KbdjdKdK
+.KbdjjddK
+KbdjjjjdK
+KbdjjjddK
+.KbddddK.
+..KKKKK..

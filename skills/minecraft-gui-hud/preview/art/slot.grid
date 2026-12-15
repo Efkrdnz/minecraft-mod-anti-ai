@@ -1,0 +1,47 @@
+# 18x18 ability slot, vanilla slot bevel (sunken): dark top-left, white bottom-right
+# frame 0 normal, frame 1 "ready" flash in the gold ramp
+palette:
+  s  #373737
+  w  #ffffff
+  f  #8b8b8b
+  G  #9c6a12
+  Y  #fff3b0
+  g  #d9a520
+frame:
+sssssssssssssssssf
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+sffffffffffffffffw
+fwwwwwwwwwwwwwwwww
+frame:
+GGGGGGGGGGGGGGGGGg
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+GggggggggggggggggY
+gYYYYYYYYYYYYYYYYY

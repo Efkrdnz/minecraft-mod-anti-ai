@@ -1,0 +1,67 @@
+# 26x26 output slot (result of a machine). The item still sits at a 16x16 area in the
+# middle: menu Slot at (x, y) -> frame at (x-5, y-5). Two dark rows top/left make it
+# read deeper than input slots. frames: 0 vanilla, 1 tech
+palette:
+  .  transparent
+  D  #373737
+  W  #ffffff
+  F  #8b8b8b
+  E  #5e5e5e
+  e  #1b1d24
+  g  #a9aebb
+  h  #5a5f6e
+  f  #2c2f3a
+frame:   # vanilla
+DDDDDDDDDDDDDDDDDDDDDDDDDF
+DEEEEEEEEEEEEEEEEEEEEEEEFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DEFFFFFFFFFFFFFFFFFFFFFFFW
+DFFFFFFFFFFFFFFFFFFFFFFFFW
+FWWWWWWWWWWWWWWWWWWWWWWWWW
+frame:   # tech
+eeeeeeeeeeeeeeeeeeeeeeeeeh
+efffffffffffffffffffffffhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+efhhhhhhhhhhhhhhhhhhhhhhhg
+ehhhhhhhhhhhhhhhhhhhhhhhhg
+hggggggggggggggggggggggggg

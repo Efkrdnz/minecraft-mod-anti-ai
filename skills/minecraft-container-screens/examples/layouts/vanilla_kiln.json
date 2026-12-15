@@ -1,0 +1,18 @@
+{
+  "name": "kiln",
+  "size": [176, 166],
+  "sheet": 256,
+  "panel": {"grid": "../grids/vanilla_panel.grid", "frame": 0, "border": 8},
+  "slot": {"grid": "../grids/slots.grid", "frame": 0},
+  "slots": [[35, 17], [53, 17], [44, 53]],
+  "big_slots": {"grid": "../grids/big_slot.grid", "frame": 0, "at": [[116, 35]]},
+  "player_inventory": [8, 84],
+  "parts": [
+    {"grid": "../grids/fuel_flame.grid", "frame": 0, "at": [45, 36]},
+    {"grid": "../grids/progress_arrow.grid", "frame": 0, "at": [79, 34]}
+  ],
+  "states": [
+    {"id": "lit_progress", "grid": "../grids/fuel_flame.grid", "frame": 1, "uv": [176, 0], "at": [45, 36]},
+    {"id": "burn_progress", "grid": "../grids/progress_arrow.grid", "frame": 1, "uv": [176, 14], "at": [79, 34]}
+  ]
+}

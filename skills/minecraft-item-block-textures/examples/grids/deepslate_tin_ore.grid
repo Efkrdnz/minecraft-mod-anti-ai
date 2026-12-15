@@ -1,0 +1,29 @@
+# deepslate_tin_ore, 16x16 block. Same ore cluster layout and ramp as tin_ore,
+# base swapped for a deepslate-style one: darker, cooler, horizontal layer streaks
+# (a light streak sits on top of each dark streak, like a ledge catching light).
+palette:
+  a  #2b2b33   # deepslate darkest
+  c  #3c3c44
+  e  #4f4f56   # deepslate base
+  h  #66666a   # deepslate light streak
+  T  #4a5468
+  t  #7d8aa0
+  s  #b4bfcc
+  w  #e6ecef
+frame:
+eeeeehhheeeeeeee
+ccceeeeeeeeeccce
+eeeewseeeeeeeeee
+hhewssteehhhheee
+eeccttTeeeeeccee
+eeeeeeeeeeeeeeee
+eeeeehhhhewseeeh
+ceeeeecccwsstecc
+eeeeeeeeeettTeee
+eeehhheeeeeeehhh
+eewsccceeeeeeacc
+ewssteeeeeeeeeee
+hhttTeeeeehhheee
+eeacceeeeeeewsce
+eeeeeeeeeeeetTee
+eeeeeeeeceeeeeee

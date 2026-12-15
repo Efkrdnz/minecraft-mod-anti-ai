@@ -1,0 +1,54 @@
+# steampunk ability slot, 18x18 (icon at +1,+1): brass bezel, iron well, four brass rivets;
+# frame 1 = ready: the bezel's indicator glass lights verdigris green
+palette:
+  .  transparent
+  K  #2a1a0c   # brass outline, dark brown
+  b  #6b4418   # brass shadow
+  r  #a9722a   # brass
+  y  #dcaa4c   # brass light
+  Y  #f6dc94   # brass highlight
+  c  #7a3a1e   # copper shadow
+  C  #c06a3a   # copper
+  v  #3e7a6a   # verdigris (oxidized copper) dark
+  V  #6cb49c   # verdigris light
+  p  #3a3633   # iron plate seam / shadow
+  P  #4e4844   # iron plate
+  q  #625a54   # iron plate, lit edge
+frame:
+.KKKKKKKKKKKKKKKK.
+KYYYYYYYYYYYYYYYyK
+KYyppppppppppppybK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYppppppppppppppbK
+KYyppppppppppppybK
+KrbbbbbbbbbbbbbbbK
+.KKKKKKKKKKKKKKKK.
+frame:
+.KKKKKKKKKKKKKKKK.
+KVVVVVVVVVVVVVVVVK
+KVYPPPPPPPPPPPPYvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVPPPPPPPPPPPPPPvK
+KVYPPPPPPPPPPPPYvK
+KVvvvvvvvvvvvvvvvK
+.KKKKKKKKKKKKKKKK.

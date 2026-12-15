@@ -1,0 +1,44 @@
+# rustic: hand lantern, 9x9. lit glass = full, left pane lit = half, dark glass = empty.
+# iron cap and base stay the same in all three frames.
+palette:
+  .  transparent
+  k  #22232c   # outline, dark iron
+  i  #3e414c   # iron shadow
+  I  #6a7080   # iron base
+  j  #a7adb9   # iron light
+  o  #b8641a   # glass edge, warm shadow
+  y  #e8a230   # flame glow
+  h  #fbd96e   # flame light
+  w  #fff6d2   # wick core
+  e  #3b3030   # dark glass
+  E  #5a4a42   # dark glass shine
+frame:  # full
+...kkk...
+..k...k..
+.kjIIIik.
+.koyhyok.
+.kyhwhyk.
+.kyhwhyk.
+.koyyyok.
+.kjIIIik.
+..kkkkk..
+frame:  # half (left half filled)
+...kkk...
+..k...k..
+.kjIIIik.
+.koyheek.
+.kyhweek.
+.kyhweek.
+.koyyeek.
+.kjIIIik.
+..kkkkk..
+frame:  # empty
+...kkk...
+..k...k..
+.kjIIIik.
+.kEEeeek.
+.kEeeeek.
+.keeeeek.
+.keeeeek.
+.kjIIIik.
+..kkkkk..

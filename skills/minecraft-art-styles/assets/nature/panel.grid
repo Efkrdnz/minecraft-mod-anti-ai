@@ -1,0 +1,48 @@
+# nature: frame of bark-covered branches with a vine winding along them (wave, period 8),
+# a leaf poking out every 16 px, moss tufts hanging onto the face, grass at the bottom.
+# corners: one leaf each, tips breaking the outer outline. face: pale sage with tiny sprouts.
+palette:
+  .  transparent
+  K  #1e170c   # outline, near-black brown
+  d  #3d2a1a   # bark grooves, shadow
+  m  #5e4128   # bark
+  l  #84603a   # bark lit (top/left branches)
+  g  #1f3a14   # leaf outline
+  G  #3c6a22   # vine, leaf shadow side
+  L  #6a9a2e   # leaf lit side, moss
+  W  #a8cc4a   # leaf vein highlight
+  f  #aab873   # face, pale sage
+  F  #8a9a58   # face shadow, sprouts
+frame:
+ggKKKKKKKKKKKKKKKKKKKKKKKKKKKKgg
+gLggllllllllmllllllLWlllllllggLg
+KgLLggmmmmmGLGmmmmmGLGmmmmggLLgK
+KgGWLLgmmmGmddGmmmGmmmGmmgLLWGgK
+KlgGWLgGGGmmmmmGGGmddmmGGgLWGgdK
+KlggGWgdddddddddLddddddddgWGggdK
+KlmmggGKKKKKKKKKGKKKKKKKKGggmmdK
+KlmmGdKFFLFFFFFFGFFFLLFFFKmmmGdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmGmdKFfffffffffffffffffKmmGmdK
+KlGmmdKLfffFfFfffffffffffKmGmmdK
+KlGdmdKFffffFffffffffffffKmGmddK
+KlGdmdKFfffffffffffffffffKmGmddK
+KlmGmdKFfffffffffffffffffKmmGmdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmGmdKLfffffffffffFfFfffKmmGmdK
+KWGmmdKFffffffffffffFffffKmGmmdK
+KlGmddKFfffffffffffffffffKmGdmdK
+KlGmddKFfffffffffffffffffKmGdmdK
+KlmGmdKFfffffffffffffffffKmmGmdK
+KlmmGdKFfffffffffffffffffKmmmGdK
+KlmmGdKffffLffffffffLffffKmmmGdK
+KlmmggLKKKKGKKKKKKKKGKKKKLggmmdK
+KlggLWgmmmmGLGmmmmmGLGmmmgWLggdK
+KlgLWGgmmmGmddGmmmGmmmGmmgGWLgdK
+KgLWGGgGGGmmmmmGGGmddmmGGgGGWLgK
+KgGGggddddddddddddddddddddggGGgK
+gGggddddddddddddddddddddddddggGg
+ggKKKKKKKKKKKKKKKKKKKKKKKKKKKKgg

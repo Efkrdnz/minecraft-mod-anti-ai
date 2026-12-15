@@ -1,0 +1,35 @@
+# Bog lurker head, 8x8x8 cube, Box UV unwrap at texOffs(0, 0) -> 32x16 area.
+# Layout (texels):  cols 8-15 top | 16-23 bottom          (rows 0-7)
+#                   cols 0-7 right | 8-15 FRONT | 16-23 left | 24-31 back  (rows 8-15)
+# The face goes on the FRONT strip. Light from top-left: front/top lighter,
+# back and bottom darker. Ramps hue-shifted: skin darks lean blue-green,
+# lights lean yellow-green; mud is a separate brown ramp. 10 colors.
+palette:
+  .  transparent
+  a  #1e2618   # skin darkest (outline-ish, not black)
+  b  #2f3b22   # skin shadow
+  c  #4a5a2c   # skin base (spawn egg base color)
+  d  #6b7a3a   # skin light
+  h  #94a04f   # skin highlight, top-left edges only
+  m  #2b1d14   # peat mud dark
+  n  #4a3221   # peat mud
+  e  #c9b84a   # sickly yellow eyes (accent, 2 px)
+  l  #3d6b2a   # lily pad shadow
+  L  #5f8f34   # lily pad
+frame:
+........cddcccbcbbbbbbbb........
+........dhllLdcbbbaabbbb........
+........dlLLLlcbbbabbbbb........
+........clLLlLlcbbbbbaab........
+........cllLLlcbbbbbbbab........
+........dcllllcbbmmbbbbb........
+........cddccbcbbbmbbbbb........
+........dhddccbbbbbbbbbb........
+dccdcccdhdddddccdcccdccbcccbcccb
+cccccdccdccdcccbccdcccbbccbccbbb
+cbcccccccaaccaacccccbccbcbbcccbb
+ccccbccccbeccebccccccbcbccccbbbb
+cbbcccnccccddccbcnccbbcbcbcccbbb
+bnnbcnnccnmmmmnbcnnccbnbbnbbcbnb
+bmnnbnmbnnmmmmnbnmnbbnmbbmnbbnmb
+bmmbbmmbmnnnnnnmmmbbmmmbbmmbbmmb

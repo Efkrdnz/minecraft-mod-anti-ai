@@ -1,0 +1,12 @@
+# cider_press: imageWidth = 176, imageHeight = 166
+# title at (8, 6), inventory label at (8, imageHeight - 94), color 0x404040, no shadow
+
+## container slots (menu coordinates)
+addSlot(new Slot(container, 0, 44, 35));
+addSlot(new Slot(container, 1, 134, 17));
+addSlot(new Slot(container, 2, 134, 53));
+// player inventory at (8, 84), hotbar at (8, 142)
+
+## runtime states
+press_progress: 24x16, screen offset (68, 34), 1.20.1 uv (176, 0) on the 256 sheet, 1.20.2+ sprite '<modid>:container/cider_press/press_progress'
+tank_overlay: 18x50, screen offset (102, 17), 1.20.1 uv (176, 16) on the 256 sheet, 1.20.2+ sprite '<modid>:container/cider_press/tank_overlay'

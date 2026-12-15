@@ -1,0 +1,14 @@
+# crusher: imageWidth = 176, imageHeight = 166
+# title at (8, 6), inventory label at (8, imageHeight - 94), color 0x404040, no shadow
+
+## container slots (menu coordinates)
+addSlot(new Slot(container, 0, 56, 35));
+addSlot(new Slot(container, 1, 152, 17));
+addSlot(new Slot(container, 2, 152, 35));
+addSlot(new Slot(container, 3, 152, 53));
+addSlot(new YourOutputSlot(container, 4, 116, 35));  // big slot, take-only
+// player inventory at (8, 84), hotbar at (8, 142)
+
+## runtime states
+energy: 12x48, screen offset (10, 17), 1.20.1 uv (176, 0) on the 256 sheet, 1.20.2+ sprite '<modid>:container/crusher/energy'
+progress: 24x16, screen offset (79, 34), 1.20.1 uv (188, 0) on the 256 sheet, 1.20.2+ sprite '<modid>:container/crusher/progress'

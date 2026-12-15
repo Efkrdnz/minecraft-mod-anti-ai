@@ -1,0 +1,45 @@
+# steampunk resource icon (steam / pressure), 9x9 cog: full brass, half (left), empty (cold iron)
+palette:
+  .  transparent
+  K  #2a1a0c   # brass outline, dark brown
+  b  #6b4418   # brass shadow
+  r  #a9722a   # brass
+  y  #dcaa4c   # brass light
+  Y  #f6dc94   # brass highlight
+  c  #7a3a1e   # copper shadow
+  C  #c06a3a   # copper
+  v  #3e7a6a   # verdigris (oxidized copper) dark
+  V  #6cb49c   # verdigris light
+  p  #3a3633   # iron plate seam / shadow
+  P  #4e4844   # iron plate
+  q  #625a54   # iron plate, lit edge
+frame:
+..K.K.K..
+.KYKYKrK.
+KYyyyyrrK
+.KyyKyrK.
+KYyKpKrbK
+.KyrKrbK.
+KyrrrrbbK
+.KrKbKbK.
+..K.K.K..
+frame:
+..K.K.K..
+.KYKYKPK.
+KYyyyPPPK
+.KyyKPPK.
+KYyKpKPpK
+.KyrKPpK.
+KyrrrPppK
+.KrKbKpK.
+..K.K.K..
+frame:
+..K.K.K..
+.KqKqKPK.
+KqPPPPPPK
+.KPPKPPK.
+KqPKpKPpK
+.KPPKPpK.
+KPPPPPppK
+.KPKpKpK.
+..K.K.K..

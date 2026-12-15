@@ -1,0 +1,49 @@
+# arcane: 18x18 slot, gold rim (lit top-left, shadow bottom-right) on velvet with two
+# damask diamonds in opposite corners. ready = rim turns to the cyan gem colors.
+palette:
+  .  transparent
+  K  #110b22   # rim corner
+  f  #1a173a   # face
+  F  #2c2858   # damask
+  g  #7a5420   # gold shadow
+  Y  #f4dc84   # gold lit
+  n  #1c5c80   # cyan shadow
+  C  #b8f4ff   # cyan lit
+frame:  # normal
+KYYYYYYYYYYYYYYYYK
+Yffffffffffffffffg
+YffFfffffffffffffg
+YfFfFffffffffffffg
+YffFfffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+Yffffffffffffffffg
+YfffffffffffffFffg
+YffffffffffffFfFfg
+YfffffffffffffFffg
+Yffffffffffffffffg
+KggggggggggggggggK
+frame:  # ready flash
+KCCCCCCCCCCCCCCCCK
+Cffffffffffffffffn
+CffFfffffffffffffn
+CfFfFffffffffffffn
+CffFfffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+Cffffffffffffffffn
+CfffffffffffffFffn
+CffffffffffffFfFfn
+CfffffffffffffFffn
+Cffffffffffffffffn
+KnnnnnnnnnnnnnnnnK

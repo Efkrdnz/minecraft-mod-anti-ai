@@ -1,0 +1,50 @@
+# mana orb 9x9, frames: 0 full, 1 half, 2 empty, 3 full_blink
+# frost ramp, darks lean blue/purple, highlight top-left
+palette:
+  .  transparent
+  K  #0d1426   # outline, darkest navy
+  d  #23498a
+  b  #4a8fd4
+  l  #9fd2f2
+  w  #f2fbff
+  e  #1b2440   # empty socket
+frame:
+..KKKKK..
+.KlllbbK.
+KllwlbbbK
+KllbbbbdK
+KlbbbbbdK
+KbbbbbddK
+KbbbbdddK
+.KdddddK.
+..KKKKK..
+frame:
+..KKKKK..
+.KllleeK.
+KllwleeeK
+KllbbeeeK
+KlbbbeeeK
+KbbbbeeeK
+KbbbbeeeK
+.KdddeeK.
+..KKKKK..
+frame:
+..KKKKK..
+.KeeeeeK.
+KeeeeeeeK
+KeeeeeeeK
+KeeeeeeeK
+KeeeeeeeK
+KeeeeeeeK
+.KeeeeeK.
+..KKKKK..
+frame:
+..KKKKK..
+.KwwwllK.
+KwwwwlllK
+KwwllllbK
+KwlllllbK
+KlllllbbK
+KllllbbbK
+.KbbbbbK.
+..KKKKK..

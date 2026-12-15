@@ -1,0 +1,30 @@
+# infernal gauge, 48x7, frame 0 empty / frame 1 full (crop left->right)
+# lava: bright top row, red body, dark crust at the bottom; basalt ribs split it into segments
+palette:
+  .  transparent
+  K  #1a0e12   # outline, dark purple-brown
+  j  #24161c   # mortar, face shadow
+  d  #33222a   # face brick, frame shadow side
+  b  #4a3540   # blackstone base
+  l  #6a5258   # blackstone light
+  h  #937872   # highlight, leans warm grey
+  m  #7a1e0e   # magma deep (crack edge)
+  r  #cf3f12   # magma
+  o  #f88a24   # magma bright
+  y  #ffd860   # hot core
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KhhllllllllllllllllllllllllllllllllllllllllllddK
+KlKjjjjjjjjbjjjjjjjbjjjjjjjbjjjjjjjbjjjjjjjjjKdK
+KbKddddddddbdddddddbdddddddbdddddddbdddddddddKdK
+KbKddddddddbdddddddbdddddddbdddddddbdddddddddKdK
+KddddddddddddddddddddddddddddddddddddddddddddddK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KhhllllllllllllllllllllllllllllllllllllllllllddK
+KlKooyyoooobooooyyobyyooooobooyyoooboooooyyooKdK
+KbKrrooorrrbrrroorrboorrrrobrrooorrbrrrrrooorKdK
+KbKmmrrmddmbmrrmmmmbrrmmddmbmmmrrmmbmddmmrrmmKdK
+KddddddddddddddddddddddddddddddddddddddddddddddK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

@@ -1,0 +1,12 @@
+{
+  "book.mymod.guide.name": "Field Guide",
+  "book.mymod.guide.landing": "Notes on mana crystals, altars and the staves you can make from them.$(br2)Start with $(l:basics/mana_crystals)Mana Crystals$(/l).",
+  "book.mymod.guide.basics": "Basics",
+  "book.mymod.guide.basics.desc": "Finding crystals and putting them to work.",
+  "book.mymod.guide.mana_crystals": "Mana Crystals",
+  "book.mymod.guide.mana_crystals.0": "Found below Y 0, usually next to amethyst geodes. Mine them with an iron pickaxe or better.",
+  "book.mymod.guide.mana_crystals.1": "A crystal holds a little mana. Put it in an $(l:basics/mana_altar)altar$(/l) to use it, or craft four into a block to store it.$(br2)Crystals dim when empty. Leave them in sunlight and they slowly fill again.",
+  "book.mymod.guide.mana_altar": "Mana Altar",
+  "book.mymod.guide.mana_altar.0": "Place it on stone and right-click it with a $(item)mana crystal$() to charge it. A charged altar refills nearby staves.",
+  "book.mymod.guide.mana_altar.1": "Any stone works for the base."
+}

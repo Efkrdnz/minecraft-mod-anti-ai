@@ -1,0 +1,32 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "mymod:ruined_watchtower/base_a",
+        "processors": "mymod:ruined_watchtower/weathering",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "mymod:ruined_watchtower/base_b_collapsed",
+        "processors": "mymod:ruined_watchtower/weathering",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "mymod:ruined_watchtower/base_c_overgrown",
+        "processors": "mymod:ruined_watchtower/weathering",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -39,3 +39,8 @@ Count fails in `checklist.md`:
   they want). Mention it once, leave it.
 - Don't replace one generic look with another generic look. The fix for a cyan
   neon panel is not a purple neon panel.
+
+## See also
+
+- Each finding points to the skill that fixes it. For HUD, screens, books, effects, feel, sound, textures, mobs, armor and world generation, also check `minecraft-hud-patterns`, `minecraft-container-screens`, `minecraft-books-tooltips`, `minecraft-vfx-style-kits`, `minecraft-game-feel`, `minecraft-sound-design`, `minecraft-item-block-textures`, `minecraft-entity-design`, `minecraft-armor-wearables` and `minecraft-worldgen-structures`; most of them end with their own "tells" list.
+- `minecraft-art-styles`: check that every asset follows the one style the mod chose.

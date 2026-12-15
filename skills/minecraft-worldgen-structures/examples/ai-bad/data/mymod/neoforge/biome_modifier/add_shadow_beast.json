@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": {
+    "type": "mymod:shadow_beast",
+    "weight": 100,
+    "minCount": 2,
+    "maxCount": 6
+  }
+}

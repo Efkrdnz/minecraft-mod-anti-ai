@@ -1,0 +1,19 @@
+# ability charge pip, 3x3, drawn in a row under an 18x18 ability slot (4px pitch).
+# Too small for its own outline: draw it on a strip/slot frame you control, never
+# straight over the world. frame 0 on (gold ramp), frame 1 off (vanilla slot grays).
+palette:
+  .  transparent
+  y  #fff3b0   # on: lit corner
+  o  #d9a520   # on: base
+  n  #7a4e0e   # on: shade, leans brown
+  g  #8b8b8b   # off: lit corner
+  d  #555555   # off: base
+  k  #373737   # off: shade
+frame:   # on
+.y.
+yon
+.n.
+frame:   # off
+.g.
+gdk
+.k.

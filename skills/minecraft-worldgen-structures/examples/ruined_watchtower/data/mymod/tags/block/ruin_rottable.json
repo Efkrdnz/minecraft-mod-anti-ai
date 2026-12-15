@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:stone_brick_stairs",
+    "minecraft:stone_brick_slab",
+    "minecraft:spruce_planks",
+    "minecraft:spruce_stairs",
+    "minecraft:spruce_slab",
+    "minecraft:spruce_trapdoor"
+  ]
+}

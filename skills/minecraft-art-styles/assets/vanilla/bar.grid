@@ -1,0 +1,30 @@
+# vanilla: XP-bar-like gauge, 48x7. Sunken trough (dark top-left, light bottom-right),
+# notches every 8 px. Fill = blue mana: light top row, dark cool bottom row,
+# one highlight pixel at the start of each segment.
+palette:
+  .  transparent
+  k  #202020   # outline (dark gray, not pure black)
+  D  #373737   # trough shadow and notches
+  G  #555555   # trough floor
+  L  #8b8b8b   # trough lower lip
+  n  #1b2a6b   # fill bottom row, cool navy
+  d  #2b4fb8   # fill shadow and notches
+  b  #3f7fe0   # fill base
+  l  #74b4ff   # fill top row
+  w  #d2ecff   # one highlight pixel per segment
+frame:  # empty
+.kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.
+kDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDk
+kDGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGLk
+kDGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGLk
+kDGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGGGDGGGGGLk
+kGLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLk
+.kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.
+frame:  # full
+.kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.
+kwlllllldwlllllldwlllllldwlllllldwlllllldwlllllk
+kbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbk
+kbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbbdbbbbbbk
+kdddddddndddddddndddddddndddddddndddddddnddddddk
+knnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnk
+.kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.

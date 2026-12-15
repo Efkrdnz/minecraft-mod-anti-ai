@@ -1,0 +1,29 @@
+# cobalt helmet icon, tier 2. Same base shape as bronze, plus coverage:
+# brass crest (the set motif), nose guard, brass cheek rivets.
+palette:
+  .  transparent
+  o  #0e1230   # outline, darkest cobalt (navy-purple)
+  d  #23306a   # shadow
+  m  #3d5fb0   # base
+  l  #7aa6e6   # light
+  h  #d4ecff   # highlight
+  a  #e0b040   # brass accent (set motif), light
+  A  #8a5a14   # brass accent, dark
+  s  #120a1c   # inside of the helmet
+frame:
+................
+................
+......oooo......
+....oooaAooo....
+...ohhlaAmmmo...
+..ohlllaAmmmdo..
+..olllmaAmmmdo..
+..ollmmaAmmddo..
+..olmooaAooddo..
+..olossmdssodo..
+..olo.omdo.odo..
+..olo..oo..odo..
+..oao......oAo..
+..ooo......ooo..
+................
+................

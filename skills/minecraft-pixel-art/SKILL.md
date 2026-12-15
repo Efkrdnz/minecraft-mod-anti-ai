@@ -87,3 +87,10 @@ one accent pixel.
 - `scripts/pixelgrid.py`: ASCII grid + palette → PNG frames, strips, `.mcmeta`, previews.
 - `scripts/texture_lint.py`: flags generated-looking textures.
 - `examples/ember.grid`: a 4-frame 8x8 particle drawn this way.
+
+## See also
+
+- `minecraft-art-styles`: style ramps and ready asset grids to start from.
+- `minecraft-item-block-textures`: material recipes for items, blocks, ores and tiling.
+- `minecraft-entity-design`: mob models, entity textures and UV layout.
+- `minecraft-armor-wearables`: armor layers, trims and Curios/Trinkets items.

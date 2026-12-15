@@ -1,0 +1,51 @@
+# rustic wood-and-iron machine panel, 32x32 nine-slice source (border 8).
+# Face: horizontal planks, 4px boards, staggered joints, one short grain stroke per
+# board (tiles at 16px). Frame: dark-brown outline (not black), 1px light/dark wood
+# bevel. Corners: forged iron brackets with one rivet each, lit from the top-left.
+# Labels on this face: #3F2A14, no shadow, or put the title on a parchment strip.
+palette:
+  .  transparent
+  K  #2a170a
+  h  #c99a5b
+  d  #4a2c14
+  l  #b07c3f
+  b  #8a5a2b
+  s  #5c3a1e
+  g  #74491f
+  i  #2c2f3a
+  m  #6b7080
+  n  #a9aebb
+  r  #e2e5ec
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KnnnnnnnhhhhhhhhhhhhhhhhnnnnnnnK
+KnrmmmmilllllllllllllsllnmmmmriK
+KnmmiiiibbbbbbbbbbbbbsbbniiimmiK
+KnmibsbbbbgggbbbbbbbbsbbbbggnmiK
+KnmissssssssssssssssssssssssnmiK
+KnmilllllllllsllllllllllllllnmiK
+KniibbbbbbbbbsbbbbbbbbbbbbbbniiK
+KhgggbbbbbbbbsbbbbgggbbbbbbbbsdK
+KhssssssssssssssssssssssssssssdK
+KhlllslllllllllllllllslllllllldK
+KhbbbsbbbbbbbbbbbbbbbsbbbbbbbbdK
+KhbbbsbbbbgggbbbbbbbbsbbbbgggbdK
+KhssssssssssssssssssssssssssssdK
+KhlllllllllllslllllllllllllllsdK
+KhbbbbbbbbbbbsbbbbbbbbbbbbbbbsdK
+KhgggbbbbbbbbsbbbbgggbbbbbbbbsdK
+KhssssssssssssssssssssssssssssdK
+KhlllslllllllllllllllslllllllldK
+KhbbbsbbbbbbbbbbbbbbbsbbbbbbbbdK
+KhbbbsbbbbgggbbbbbbbbsbbbbgggbdK
+KhssssssssssssssssssssssssssssdK
+KhlllllllllllslllllllllllllllsdK
+KhbbbbbbbbbbbsbbbbbbbbbbbbbbbsdK
+KnnngbbbbbbbbsbbbbgggbbbbbbbnnnK
+KnmissssssssssssssssssssssssnmiK
+KnmilslllllllllllllllsllllllnmiK
+KnmibsbbbbbbbbbbbbbbbsbbbbbbnmiK
+KnmmnnnnbbgggbbbbbbbbsbbnnnnmmiK
+KnrmmmmissssssssssssssssnmmmmriK
+KniiiiiiddddddddddddddddniiiiiiK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

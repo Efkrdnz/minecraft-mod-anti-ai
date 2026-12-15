@@ -1,0 +1,35 @@
+# Rustic wood-and-iron segmented gauge cell, 7x9, 8px pitch (1px gap), 10 per row.
+# Reads like a small iron-banded cask filled with lamp oil. frame 0 full, frame 1 empty.
+# Rivets on the bands are the corner ornament; the bands stay in both frames so an
+# empty row still reads as "10 casks", not as blank space.
+palette:
+  .  transparent
+  I  #2c2f3a   # iron outline
+  i  #4e5363   # iron band
+  h  #8a8f9e   # rivet / lit iron
+  a  #9c6a12   # oil shadow (leans brown)
+  A  #d9a520   # oil base
+  y  #f5d35a   # oil light
+  Y  #fff3b0   # oil highlight, 1 px
+  e  #3b2412   # empty: dark wood inside
+  E  #5c3a1e   # empty: lit bottom-right of the socket
+frame:   # full
+.IIIII.
+IhiiihI
+IYyyAaI
+IyAAAaI
+IAAAAaI
+IAAAaaI
+IaaaaaI
+IhiiihI
+.IIIII.
+frame:   # empty
+.IIIII.
+IhiiihI
+IeeeeEI
+IeeeeEI
+IeeeeEI
+IeeeeEI
+IEEEEEI
+IhiiihI
+.IIIII.

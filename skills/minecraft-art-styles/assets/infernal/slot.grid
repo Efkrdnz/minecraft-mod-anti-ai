@@ -1,0 +1,51 @@
+# infernal ability slot, 18x18 (icon area 16x16 at +1,+1); frame 1 = ready: the cracks run hot
+palette:
+  .  transparent
+  K  #1a0e12   # outline, dark purple-brown
+  j  #24161c   # mortar, face shadow
+  d  #33222a   # face brick, frame shadow side
+  b  #4a3540   # blackstone base
+  l  #6a5258   # blackstone light
+  h  #937872   # highlight, leans warm grey
+  m  #7a1e0e   # magma deep (crack edge)
+  r  #cf3f12   # magma
+  o  #f88a24   # magma bright
+  y  #ffd860   # hot core
+frame:
+.KKKKKKKKKKmKKKKK.
+KlbjjjjjjjjjjjjbbK
+KbdddddddddddddddK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+Kjddddddddddddddlm
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KjddddddddddddddlK
+KbddddddddddddddbK
+KbbllllllllllllbdK
+.KKKKmKKKKKKKKKKK.
+frame:
+.KKKKKKKKKKoKKKKK.
+KyrmmmmmmmmmmmmrrK
+KrdddddddddddddddK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+Kmddddddddddddddoo
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KmddddddddddddddoK
+KrddddddddddddddrK
+KrroooooooooooormK
+.KKKKoKKKKKKKKKKK.

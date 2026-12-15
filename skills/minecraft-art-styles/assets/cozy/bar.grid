@@ -1,0 +1,29 @@
+# cozy gauge, 48x7: rounded pill, cocoa outline; empty = soft cream groove,
+# full = strawberry-milk pink with a dashed shine along the top. frame 0 empty / frame 1 full
+palette:
+  .  transparent
+  k  #6b3f3a   # outline, warm cocoa brown
+  P  #b5576f   # pink cloth shadow
+  p  #e88aa0   # pink cloth
+  q  #f7b8c6   # pink cloth, lit
+  s  #fff4e6   # stitch thread / highlight
+  c  #f3dfc0   # cream paper
+  C  #e4c9a2   # cream shadow
+  m  #7fc4a0   # mint button
+  M  #4f9478   # mint shadow, button holes
+frame:
+..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..
+.kCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCk.
+kcccccccccccccccccccccccccccccccccccccccccccccck
+kcccccccccccccccccccccccccccccccccccccccccccccck
+kcccccccccccccccccccccccccccccccccccccccccccccck
+.kssssssssssssssssssssssssssssssssssssssssssssk.
+..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..
+frame:
+..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..
+.kssqqqqssqqqqssqqqqssqqqqssqqqqssqqqqssqqqqssk.
+kqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqk
+kppppppppppppppppppppppppppppppppppppppppppppppk
+kppppppppppppppppppppppppppppppppppppppppppppppk
+.kPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPk.
+..kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk..

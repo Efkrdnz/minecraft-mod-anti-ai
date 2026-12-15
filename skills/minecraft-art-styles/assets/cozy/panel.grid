@@ -1,0 +1,47 @@
+# cozy panel, 32x32, nine-slice border 8 (edges repeat every 4 px, center 16x16 tiles)
+# a quilted pink cloth border with a cream running stitch, rounded corners (3-2-1 pixel steps)
+# held by mint buttons, cream paper face with sparse pink polka dots. Outline is cocoa, never black.
+palette:
+  .  transparent
+  k  #6b3f3a   # outline, warm cocoa brown
+  P  #b5576f   # pink cloth shadow
+  p  #e88aa0   # pink cloth
+  q  #f7b8c6   # pink cloth, lit
+  s  #fff4e6   # stitch thread / highlight
+  c  #f3dfc0   # cream paper
+  C  #e4c9a2   # cream shadow
+  m  #7fc4a0   # mint button
+  M  #4f9478   # mint shadow, button holes
+frame:
+...kkkkkkkkkkkkkkkkkkkkkkkkkk...
+.kkqqqqqqqqqqqqqqqqqqqqqqqqqqkk.
+.kqkkkppppppppppppppppppppkkkpk.
+kqksmmkpssppssppssppssppsksmmkPk
+kqkMmMkppppppppppppppppppkMmMkPk
+kqkmmmkPPPPPPPPPPPPPPPPPPkmmmkPk
+kqpkkkkkkkkkkkkkkkkkkkkkkkkkkpPk
+kqpppPkCCCCCCCCCCCCCCCCCCkqpppPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpppPkCcccqqcccccccccccckqpppPk
+kqpspPkCcccqqcccccccccccckqpspPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpppPkCcccccccccccqqcccckqpppPk
+kqpspPkCcccccccccccqqcccckqpspPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpppPkCccccccccccccccccckqpppPk
+kqpspPkCccccccccccccccccckqpspPk
+kqpkkkkkkkkkkkkkkkkkkkkkkkkkkpPk
+kqksmmkqqqqqqqqqqqqqqqqqqksmmkPk
+kqkMmMkppppppppppppppppppkMmMkPk
+kpkmmmkpssppssppssppssppskmmmkPk
+.kPkkkppppppppppppppppppppkkkPk.
+.kkPPPPPPPPPPPPPPPPPPPPPPPPPPkk.
+...kkkkkkkkkkkkkkkkkkkkkkkkkk...

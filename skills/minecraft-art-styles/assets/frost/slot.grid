@@ -1,0 +1,53 @@
+# frost ability slot, 18x18 (icon at +1,+1): steel well with a rime crystal in the top-left;
+# frame 1 = ready: the rim frosts over
+palette:
+  .  transparent
+  N  #16213f   # outline, deep navy
+  s  #3b4a66   # pale steel, shadow
+  t  #6b7b96   # pale steel
+  u  #a3b2c8   # pale steel, lit
+  e  #2b5c9e   # ice outline / deep ice
+  i  #4f8fd0   # ice
+  c  #8cc8ee   # ice light, rime
+  p  #c4e2f5   # packed ice face
+  w  #f4fbff   # snow / glint
+  q  #b4cde4   # snow shadow
+  v  #7d9cc4   # snow outline
+frame:
+.NNNNNNNNNNNNNNNN.
+NwcNNNNNNNNNNNNNNN
+NcssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNssssssssssssssuN
+NNuuuuuuuuuuuuuuwN
+.NNNNNNNNNNNNNNNN.
+frame:
+.NNNNNNNNNNNNNNNN.
+NwwiiiiiiiiiiiiiiN
+NwsssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NisssssssssssssscN
+NiccccccccccccccwN
+.NNNNNNNNNNNNNNNN.

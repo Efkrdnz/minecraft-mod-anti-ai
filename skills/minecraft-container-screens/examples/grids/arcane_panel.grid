@@ -1,0 +1,47 @@
+# arcane/runic machine panel, 32x32 nine-slice source (border 8).
+# Face: cut stone bricks 8x4 in cool desaturated purple-gray, mortar lines in the
+# darkest stone shade (tiles at 16px). One carved rune per corner, violet, each a
+# different glyph, with a 1px cut shadow under it, one bright pixel per rune.
+# The face is dark: labels in #D8CCE8 without shadow. Violet is the accent only.
+palette:
+  .  transparent
+  K  #120a1e
+  j  #1c1626
+  1  #2e2639
+  2  #463b55
+  3  #6c5d80
+  a  #8a4fc4
+  A  #d9b8ff
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+K333333333333333333333333333331K
+K3a111a1j2111111j2111111j21a11jK
+K3KajaKjjjjjjjjjjjjjjjjjjjaAajjK
+K32KAK222222j2222222j2222aKaKajK
+K31aKa111111j2111111j2111K1ajKjK
+K3aKjKa11111j2111111j211111aj2jK
+K3KjjjKjjjjjjjjjjjjjjjjjjjjKjjjK
+K3222222j2222222j2222222j22222jK
+K3111111j2111111j2111111j21111jK
+K3111111j2111111j2111111j21111jK
+K3jjjjjjjjjjjjjjjjjjjjjjjjjjjjjK
+K322j2222222j2222222j2222222j2jK
+K311j2111111j2111111j2111111j2jK
+K311j2111111j2111111j2111111j2jK
+K3jjjjjjjjjjjjjjjjjjjjjjjjjjjjjK
+K3222222j2222222j2222222j22222jK
+K3111111j2111111j2111111j21111jK
+K3111111j2111111j2111111j21111jK
+K3jjjjjjjjjjjjjjjjjjjjjjjjjjjjjK
+K322j2222222j2222222j2222222j2jK
+K311j2111111j2111111j2111111j2jK
+K311j2111111j2111111j2111111j2jK
+K3jjjjjjjjjjjjjjjjjjjjjjjjjjjjjK
+K3222222j2222222j2222222j22222jK
+K3aa1aa1j2111111j2111111ja1a1ajK
+K3aK1Ka1j2111111j2111111jKaaaKjK
+K3KjAjKjjjjjjjjjjjjjjjjjjjKAKjjK
+K3a2K2a22222j2222222j22222aKa2jK
+K3aajaa11111j2111111j2111aK1KajK
+K1KKjKKjjjjjjjjjjjjjjjjjjKjjjKjK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

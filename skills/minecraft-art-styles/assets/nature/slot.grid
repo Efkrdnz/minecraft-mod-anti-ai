@@ -1,0 +1,49 @@
+# nature: 18x18 slot, sunken twig rim on dark soil with two grass blades at the bottom corners.
+# ready = rim turns green and four small blossoms open in the corners.
+palette:
+  .  transparent
+  K  #1e170c   # twig rim, shadow side
+  d  #3d2a1a   # soil face
+  l  #84603a   # twig rim, lit side
+  G  #3c6a22   # grass
+  L  #6a9a2e   # ready rim
+  W  #a8cc4a   # ready rim lit
+  p  #f0b8d0   # blossom
+frame:  # normal
+KKKKKKKKKKKKKKKKKG
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+Kddddddddddddddddl
+KdddGdddddddddGddl
+KddGdddddddddddGdl
+Glllllllllllllllll
+frame:  # ready flash
+pLLLLLLLLLLLLLLLLp
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LddddddddddddddddW
+LdddGdddddddddGddW
+LddGdddddddddddGdW
+pWWWWWWWWWWWWWWWWp

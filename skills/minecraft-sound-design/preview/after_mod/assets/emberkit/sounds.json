@@ -1,0 +1,11 @@
+{
+  "ability.ember_bolt.cast": {
+    "subtitle": "subtitles.emberkit.ability.ember_bolt.cast",
+    "sounds": [
+      "emberkit:ability/ember_bolt1",
+      "emberkit:ability/ember_bolt2",
+      "emberkit:ability/ember_bolt3",
+      "emberkit:ability/ember_bolt4"
+    ]
+  }
+}

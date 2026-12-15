@@ -1,0 +1,50 @@
+# steampunk panel, 32x32, nine-slice border 8 (edges repeat every 16 px, center 16x16 tiles)
+# a round brass pipe runs around the panel; copper flanges (one with verdigris) on each edge,
+# bolted brass junction boxes at the corners, riveted iron plates for the face. Light top-left.
+palette:
+  .  transparent
+  K  #2a1a0c   # brass outline, dark brown
+  b  #6b4418   # brass shadow
+  r  #a9722a   # brass
+  y  #dcaa4c   # brass light
+  Y  #f6dc94   # brass highlight
+  c  #7a3a1e   # copper shadow
+  C  #c06a3a   # copper
+  v  #3e7a6a   # verdigris (oxidized copper) dark
+  V  #6cb49c   # verdigris light
+  p  #3a3633   # iron plate seam / shadow
+  P  #4e4844   # iron plate
+  q  #625a54   # iron plate, lit edge
+frame:
+.KKKKKK..........KKKK....KKKKKK.
+KYYYYyKKKKKKKKKKKKCcKKKKKKYYYYyK
+KYyKKrKYYYYYYYYYYKCcKYYYYKYyKKrK
+KYKYyKKyyyyyyyyyyKVcKyyyyKYKYyKK
+KyKybKKrrrrrrrrrrKCcKrrrrKyKybKK
+KrrKKbKbbbbbbbbbbKCcKbbbbKrrKKbK
+KKKKKKKKKKKKKKKKKKccKKKKKKKKKKKK
+.KYyrbKppppppppppKKKKppppKYyrbK.
+.KYyrbKpqqqqqqqqqqqqqqqpqKYyrbK.
+.KYyrbKpqyrPPPPPPPPPyrPpqKYyrbK.
+.KYyrbKpqrKPPPPPPPPPrKPpKKKKKKKK
+.KYyrbKpqPPPPPPPPPPPPPPpKCCCCVCK
+.KYyrbKpqPPPPPPPPPPPPPPpKccccccK
+.KYyrbKpqPPPPPPPPPPPPPPpKKKKKKKK
+.KYyrbKpqPPPPPPPPPPPPPPpqKYyrbK.
+.KYyrbKpqPPPPPPPPPPPPPPpqKYyrbK.
+.KYyrbKpqPPPPPPPPPPPPPPpqKYyrbK.
+KKKKKKKKqPPPPPPPPPPPPPPpqKYyrbK.
+KCCVCCCKqPPPPPPPPPPPPPPpqKYyrbK.
+KccccccKqPPPPPPPPPPPPPPpqKYyrbK.
+KKKKKKKKqyrPPPPPPPPPyrPpqKYyrbK.
+.KYyrbKpqrKPPPPPPPPPrKPpqKYyrbK.
+.KYyrbKpqPPPPPPPPPPPPPPpqKYyrbK.
+.KYyrbKpppppppppppppppppqKYyrbK.
+.KYyrbKpqqqqqqqqqqKKKKqqqKYyrbK.
+KKKKKKKKKKKKKKKKKKKCcKKKKKKKKKKK
+KYYYYyKYYYYYYYYYYYKCcKYYYKYYYYyK
+KYyKKrKyyyyyyyyyyyKVcKyyyKYyKKrK
+KYKYyKKrrrrrrrrrrrKCcKrrrKYKYyKK
+KyKybKKbbbbbbbbbbbKCcKbbbKyKybKK
+KrrKKbKKKKKKKKKKKKKccKKKKKrrKKbK
+.KKKKKK...........KKKK...KKKKKK.

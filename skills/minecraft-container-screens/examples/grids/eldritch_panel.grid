@@ -1,0 +1,49 @@
+# dark/eldritch machine panel, 32x32 nine-slice source (border 8).
+# Face: dark cool slate with two hand-drawn cracks per 16px tile (a lit lip above
+# each crack), NOT a flat black fill. Frame: very dark violet outline, dull bevel.
+# Corners: bone knuckles; one of the four hides a single sickly-green pixel.
+# Labels on this face: #B8AE96 (bone), no shadow.
+palette:
+  .  transparent
+  K  #0d0b12
+  u  #3a3346
+  U  #08070c
+  f  #1e1a25
+  c  #0f0d14
+  h  #2d2737
+  o  #8a8170
+  O  #c8bea4
+  x  #7fbf4a
+frame:
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.
+KuoOouuuuuuuuuuuuuuuuuuuuuuoOofK
+KoOOOoffffffffffffffffffffoOOOoK
+KOOOOOffffffffffffhhffffffOOOOOK
+KoOOOoffffffffffffcccfffffoOOOoK
+KuoooccffffffffffffffccffffoooUK
+KufffffcfffffffffffffffcffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KufffffffchffffffffffffffchfffUK
+KuffffffffccffffffffffffffccffUK
+KuffffffffffcccfffffffffffffccUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuhhffffffffffffffhhffffffffffUK
+KucccfffffffffffffcccfffffffffUK
+KufffccffffffffffffffccfffffffUK
+KufffffcfffffffffffffffcffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuffffffffffffffffffffffffffffUK
+KuoOoffffchffffffffffffffchoOoUK
+KoOOOoffffccffffffffffffffoOOOoK
+KOOOOOffffffcccfffffffffffOOxOOK
+KoOOOoffffffffffffffffffffoOOOoK
+KfoooUUUUUUUUUUUUUUUUUUUUUUoooUK
+.KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK.

@@ -1,0 +1,28 @@
+# system gauge, 48x7: bracketed ends, 10 segments of 3 px with 1 px gaps (reads as a count);
+# full segment = light top, blue body, dark foot. frame 0 empty / frame 1 full
+palette:
+  .  transparent
+  n  #0b1226   # outline, deepest navy
+  f  #121d3a   # face
+  F  #17264a   # face scanline (every 4th row)
+  g  #22386a   # grid dot, inner line on the shadow side
+  d  #2f5596   # inner line, main line on the shadow side
+  b  #4f86d0   # main line, lit side
+  l  #8cc4f5   # bracket inner, glint
+  w  #e3f4ff   # bracket, brightest
+frame:
+.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.
+nwwwddddddddddddddddddddddddddddddddddddddddwwwn
+nwnngggngggngggngggngggngggngggngggngggngggnnnwn
+nwnnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnnnwn
+nwnnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnFFFnnnwn
+nwwwggggggggggggggggggggggggggggggggggggggggwwwn
+.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.
+frame:
+.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.
+nwwwddddddddddddddddddddddddddddddddddddddddwwwn
+nwnnlllnlllnlllnlllnlllnlllnlllnlllnlllnlllnnnwn
+nwnnbbbnbbbnbbbnbbbnbbbnbbbnbbbnbbbnbbbnbbbnnnwn
+nwnndddndddndddndddndddndddndddndddndddndddnnnwn
+nwwwggggggggggggggggggggggggggggggggggggggggwwwn
+.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.

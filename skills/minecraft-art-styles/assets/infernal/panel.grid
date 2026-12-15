@@ -1,0 +1,47 @@
+# infernal panel, 32x32, nine-slice border 8 (edges repeat every 16 px, center 16x16 tiles)
+# blackstone bricks with magma showing in the seams, chipped cornerstones with a lava crack.
+# light from top-left; outline is the darkest blackstone, never #000000
+palette:
+  .  transparent
+  K  #1a0e12   # outline, dark purple-brown
+  j  #24161c   # mortar, face shadow
+  d  #33222a   # face brick, frame shadow side
+  b  #4a3540   # blackstone base
+  l  #6a5258   # blackstone light
+  h  #937872   # highlight, leans warm grey
+  m  #7a1e0e   # magma deep (crack edge)
+  r  #cf3f12   # magma
+  o  #f88a24   # magma bright
+frame:
+..KKKKKKKKKKKKKKKKKKKKKKKKKKKK..
+.KhhhlKhllllKhhllllllKhlhKhhhlK.
+KhlbbmKbbbbbmlbbbbbbbKlbbKhlmbdK
+KhbbrbKbbbbbrbbbbbbbbmbbbKlbrbdK
+KhbobbKbbbbbmbbbbbbbbKbbbKlbbodK
+KlmbbdKdddddKddddddddKdddKbddmdK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+KhbbbdKjjjjjjjjjjjjjjjjjjKlbbddK
+KhbbbdKjjbbddddddjbbddddlKlbbddK
+KhbbbdKjjbdddddddjbdddddlKlbbddK
+KhbbbdKjjddddddddjddddddlKKmomKK
+KhbbbdKjjjjjjjmjjjjjjjjjlKhhlldK
+KhbbbdKjddddjbbdddddjbbdlKlbbddK
+KKmrmKKjddddjbddddddjbddlKlbbddK
+KhhlllKjddddjdddddddjdddlKlbbddK
+KhbbbdKjjjjjjjjjjjjjjjjjlKlbbddK
+KhbbbdKjjbbddddddjbbddddlKlbbddK
+KhbbbdKjjbdddddddjbdddddlKlbbddK
+KhbbbdKjjddddddddjddddddlKKKmKKK
+KhbbbdKjjjjjjjjjjjjjjjjjlKhhlldK
+KhbbbdKjddddjbbdddddjbbdlKlbbddK
+KKKmKKKjddddjbddddddjbddlKlbbddK
+KhhlllKjddddjdddddddjdddlKlbbddK
+KhbbbdKjjjjjjjjjjjjjjjjjlKlbbddK
+KhbbbdKjlllllllllllllllllKlbbddK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+KhhhlbKllKhhllllllKhlllllKhhlbdK
+KhbbmbKbbKlbbbbbbbmlbbbbbKhbbmdK
+KlbrbdKbbmbbbbbbbbobbbbbbKlbrbdK
+KbobbdKddKddddddddrddddddKbobddK
+.KmdddKddKddddddddKddddddKmdddK.
+..KKKKKKKKKKKKKKKKKKKKKKKKKKKK..

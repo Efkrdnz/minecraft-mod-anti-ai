@@ -11,10 +11,21 @@ choices and what a human modder does instead. The other skills in this set go de
 
 | Working on | Load |
 |---|---|
-| Screens, menus, HUD overlays, bars, cooldowns | `minecraft-gui-hud` |
-| Abilities, spells, particles, projectiles, beams, screen effects, shaders | `minecraft-ability-vfx` |
-| Any PNG: items, blocks, GUI art, particle sprites, animations | `minecraft-pixel-art` |
-| Names, lang files, tooltips, lore, chat/action bar messages | `minecraft-content-voice` |
+| Choosing the mod's look (palette, frames, gauges, particle shapes) | `minecraft-art-styles` (do this first) |
+| Screens, menus, nine-slice, GUI palette, HUD registration per loader | `minecraft-gui-hud` |
+| HUD elements: resource orbs and cells, cooldown slots, wheels, in-world markers | `minecraft-hud-patterns` |
+| Chests, machines and other slot screens | `minecraft-container-screens` |
+| Tooltips, guide books, scrolls, codex and advancement screens | `minecraft-books-tooltips` |
+| Abilities, spells, particles, projectiles, beams, shaders (the rules) | `minecraft-ability-vfx` |
+| A finished effect in a given style, element or anime look | `minecraft-vfx-style-kits` |
+| Timing, hit-stop, knockback, camera, animation of an action | `minecraft-game-feel` |
+| Any sound, sounds.json, subtitles | `minecraft-sound-design` |
+| Any PNG: how to draw it as a pixel grid, and the lint | `minecraft-pixel-art` |
+| Items, blocks, ores, tools, tiling | `minecraft-item-block-textures` |
+| Mobs, bosses, models, entity textures, animations | `minecraft-entity-design` |
+| Armor, trims, Curios/Trinkets/Accessories items | `minecraft-armor-wearables` |
+| Structures, ores, features, biomes, dimensions, loot | `minecraft-worldgen-structures` |
+| Names, lang files, lore, chat/action bar messages | `minecraft-content-voice` |
 | Reviewing a finished feature or a whole mod | `minecraft-ai-tells-audit` |
 
 ## The core rule
@@ -49,12 +60,13 @@ texture here?" The answer is almost always yes.
 
 ## What to do instead (summary)
 
+- Pick one style from `minecraft-art-styles` and keep every asset in it.
 - Draw a PNG. Use nine-slice GUI sprites, vanilla widgets, and the vanilla GUI palette
   (see `minecraft-gui-hud`).
 - Make effects out of a few hand-drawn, frame-animated sprite particles, plus one
   sound and maybe a short screen texture (see `minecraft-ability-vfx`).
 - When you, the AI, must produce the art, write it as an explicit pixel grid with a
-  small palette using `tools/pixelgrid.py`, never generate it with noise or
+  small palette using `pixelgrid.py` from `minecraft-pixel-art`, never generate it with noise or
   gradients. If it should really be drawn by the user, ship a clearly marked
   placeholder and say so (see `minecraft-pixel-art`).
 - Keep words plain and short, like vanilla (see `minecraft-content-voice`).

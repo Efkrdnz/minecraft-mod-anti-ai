@@ -1,0 +1,28 @@
+# nature: no box at all: a vine stalk with leaves alternating up and down every 6 px.
+# empty = the same vine dried brown; full = green. cropping the fill reads as the vine greening.
+palette:
+  .  transparent
+  k  #3d2a1a   # dry outline
+  m  #6a5434   # dry stalk
+  y  #7a6a3a   # dry leaf shadow
+  Y  #a89458   # dry leaf
+  g  #1f3a14   # outline
+  G  #3c6a22   # stalk, leaf shadow
+  L  #6a9a2e   # leaf lit, stalk node
+  W  #a8cc4a   # leaf vein
+frame:  # empty
+......kk..........kk..........kk..........kk....
+.....kYYk........kYYk........kYYk........kYYk...
+.kkkkYykkkkkkkkkkYykkkkkkkkkkYykkkkkkkkkkYykkkk.
+kmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmk
+.kkkkkkkkkkyYkkkkkkkkkkyYkkkkkkkkkkyYkkkkkkkkkk.
+...........kyyk........kyyk........kyyk.........
+............kk..........kk..........kk..........
+frame:  # full
+......gg..........gg..........gg..........gg....
+.....gLWg........gLWg........gLWg........gLWg...
+.ggggLGggggggggggLGggggggggggLGggggggggggLGgggg.
+gLGGGGGLGGGGGLGGGGGLGGGGGLGGGGGLGGGGGLGGGGGLGGGg
+.ggggggggggGLggggggggggGLggggggggggGLgggggggggg.
+...........gGGg........gGGg........gGGg.........
+............gg..........gg..........gg..........

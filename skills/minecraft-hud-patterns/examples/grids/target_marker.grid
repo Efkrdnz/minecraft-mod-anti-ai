@@ -1,0 +1,26 @@
+# In-world marker over a marked mob, 7x7, drawn as a camera-facing quad about
+# 0.5 blocks above the name tag position. 2 frames: up and down by 1 px, swapped
+# every 10 ticks (a bob made of frames, not a sine offset).
+palette:
+  .  transparent
+  K  #3a0a1e   # outline, darkest crimson
+  n  #74122e   # shadow
+  r  #b81f3c   # base
+  l  #ec4f5e   # light
+  h  #ffc2c2   # highlight, 1 px
+frame:   # up
+KKKKKKK
+KhllrnK
+.KlrnK.
+..KrK..
+...K...
+.......
+.......
+frame:   # down
+.......
+KKKKKKK
+KhllrnK
+.KlrnK.
+..KrK..
+...K...
+.......

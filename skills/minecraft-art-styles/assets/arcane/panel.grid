@@ -1,0 +1,50 @@
+# arcane: carved indigo stone moulding with a gold inlay line; the line meets a cut
+# cyan gem set in gold at each corner, and a small gold lozenge with a cyan dot every 16 px.
+# face is dark velvet with a sparse hollow-diamond damask (period 16, tiles). nine-slice 8.
+palette:
+  .  transparent
+  K  #110b22   # outline, deepest indigo
+  s  #251d4a   # stone shadow, joints
+  S  #3b2f70   # stone base
+  L  #5b4ba0   # stone lit rim (top/left only)
+  f  #1a173a   # face, spellbook velvet
+  F  #2c2858   # damask motif on face
+  g  #7a5420   # gold inlay shadow
+  G  #c9a040   # gold inlay
+  Y  #f4dc84   # gold lit
+  n  #1c5c80   # gem shadow
+  c  #3ab8d0   # gem
+  C  #b8f4ff   # gem highlight
+frame:
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+KLLYLLLLLLLLLLLsLLLLLLLLLLLYLLLK
+KLYCGSSSSSSSSSSsSSSSYSSSSSYCGSsK
+KYcccGGGGGGGGGGGGGGGcGGGGYcccGsK
+KLGnggggggggggggggggGgggggGngSsK
+KLSGgSSSSSSSSSSsSSSSSSSSSSSGgSsK
+KLSGgSssssssssssssssssssssSGgSsK
+KLSGgSsKKKKKKKKKKKKKKKKKKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffFfffffffffffKSSGgSsK
+KLSGgSsKfffFfFffffffFfffKSSGgSsK
+KLSGgSsKffffFfffffffffffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KssGgssKffffffffffffffffKssGgssK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKffffffffffffFfffKSSGgSsK
+KLYcGSsKffffFfffffffffffKSYcGSsK
+KLSGgSsKfffffffffffFfFffKSSGgSsK
+KLSGgSsKffffffffffffFfffKSSGgSsK
+KLSGgSsKffffffffffffffffKSSGgSsK
+KLSGgSsKKKKKKKKKKKKKKKKKKSSGgSsK
+KLSYgSSSSSSSSSSsSSSSSSSSSSSYgSsK
+KLYCGSSSSSSSSSSsSSSSYSSSSSYCGSsK
+KYcccGGGGGGGGGGGGGGGcGGGGYcccGsK
+KLGnggggggggggggggggGgggggGngSsK
+KLSGSSSSSSSSSSSsSSSSSSSSSSSGSSsK
+KLsssssssssssssssssssssssssssssK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK

@@ -59,7 +59,7 @@ g.drawString(font, "§bDash §7- §f" + String.format("%.1f", cd / 20f) + "s", 5
 - Draw it in an 18x18 slot frame sprite left of the offhand slot.
 - While cooling down, draw a darkening overlay that shrinks from top to bottom in
   whole pixels: `int h = Mth.ceil(16 * cd / (float) maxCd); g.fill(x, y + 16 - h, x + 16, y + 16, 0x7F000000);`
-  (this matches the vanilla item cooldown look; `fill` is fine here because it is
+  (same shape as the vanilla item cooldown, which uses white `0x7FFFFFFF`; `fill` is fine here because it is
   a darkening overlay on top of a sprite, not the art itself).
 - When ready, flash the slot frame to a `slot_ready` sprite for 4 ticks.
 

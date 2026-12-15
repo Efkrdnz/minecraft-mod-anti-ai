@@ -1,0 +1,45 @@
+# Dark/eldritch icon-row orb, 9x9, drawn on an 8px pitch, 10 per row like hearts.
+# frame 0 full (an eye opens in the middle), frame 1 half (left half, eye shut),
+# frame 2 empty (sunken socket: dark top-left, lighter bottom-right).
+# Ramp leans purple in the shadows; the one accent is a sickly green eye.
+palette:
+  .  transparent
+  K  #120a1e   # outline, darkest purple (not #000000)
+  d  #2b1245   # shadow
+  m  #4f2380   # base
+  l  #8a4fc4   # light (top-left)
+  w  #e0c2ff   # highlight, 2 px
+  g  #b6e35a   # eye accent
+  s  #21173a   # empty: inner top-left
+  e  #2e2347   # empty: face
+  f  #4a3d66   # empty: bottom-right catches light
+frame:   # full
+..KKKKK..
+.KlwlmmK.
+KlwmmmmdK
+KlmmgmmdK
+KmmgKgmdK
+KmmmgmddK
+KdmmmmddK
+.KdddddK.
+..KKKKK..
+frame:   # half
+..KKKKK..
+.KlwlssK.
+KlwmmeefK
+KlmmmeefK
+KmmmmeefK
+KmmmmeefK
+KdmmmeffK
+.KdddffK.
+..KKKKK..
+frame:   # empty
+..KKKKK..
+.KsssssK.
+KsseeeefK
+KseeeeefK
+KseeeeefK
+KseeeeefK
+KseeeeffK
+.KfffffK.
+..KKKKK..

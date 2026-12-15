@@ -1,0 +1,31 @@
+# frost gauge, 48x7, frame 0 empty / frame 1 full: steel tube with chamfered ends,
+# ice fill split by diagonal fracture lines (not ribs), white glint after each fracture
+palette:
+  .  transparent
+  N  #16213f   # outline, deep navy
+  s  #3b4a66   # pale steel, shadow
+  t  #6b7b96   # pale steel
+  u  #a3b2c8   # pale steel, lit
+  e  #2b5c9e   # ice outline / deep ice
+  i  #4f8fd0   # ice
+  c  #8cc8ee   # ice light, rime
+  p  #c4e2f5   # packed ice face
+  w  #f4fbff   # snow / glint
+  q  #b4cde4   # snow shadow
+  v  #7d9cc4   # snow outline
+frame:
+..NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN..
+.NuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuutN.
+NuNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNsN
+NtNssssssssssssssssssssssssssssssssssssssssssNsN
+NtNsssttssssssssssssttsssssssssssttssssssssssNsN
+.NssssssssssssssssssssssssssssssssssssssssssssN.
+..NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN..
+frame:
+..NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN..
+.NuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuutN.
+NuNwwccccciwwccccciwwccccciwwccccciwwccccciwwNsN
+NtNccccccicccccccicccccccicccccccicccccccicccNsN
+NtNiiiiieiiiiiiieiiiiiiieiiiiiiieiiiiiiieiiiiNsN
+.NssssssssssssssssssssssssssssssssssssssssssssN.
+..NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN..

@@ -1,0 +1,49 @@
+# eldritch: 18x18 slot, sunken obsidian ring with bone-white corner teeth, void face with a vein.
+# ready = the ring turns to wet magenta for a few ticks.
+palette:
+  .  transparent
+  K  #0c0612   # sunken edge
+  f  #160d20   # face
+  v  #3a1236   # vein
+  P  #54307a   # lit edge
+  N  #ece2c0   # corner tooth
+  m  #5a1440   # ready shadow edge
+  x  #f05ab0   # ready lit edge
+frame:  # normal
+NKKKKKKKKKKKKKKKKN
+KfffffvffffffffffP
+KfffffvffffffffffP
+KffffffvfffffffffP
+KffffffvfffffffffP
+KfffffffvffffffffP
+KfffffffvffffffffP
+KffffffffvfffffffP
+KfffffffffvffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+KffffffffffffffffP
+NPPPPPPPPPPPPPPPPN
+frame:  # ready flash
+NxxxxxxxxxxxxxxxxN
+xfffffvffffffffffm
+xfffffvffffffffffm
+xffffffvfffffffffm
+xffffffvfffffffffm
+xfffffffvffffffffm
+xfffffffvffffffffm
+xffffffffvfffffffm
+xfffffffffvffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+xffffffffffffffffm
+NmmmmmmmmmmmmmmmmN

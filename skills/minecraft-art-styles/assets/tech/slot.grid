@@ -1,0 +1,47 @@
+# tech: 18x18 slot with clipped corners: sunken steel ring (dark top-left, light bottom-right),
+# dark steel face with corner bolts. ready = hazard-striped ring for a few ticks.
+palette:
+  .  transparent
+  K  #15181d   # hazard dark
+  a  #2b3139   # sunken edge, corner bolt holes
+  b  #474f5a   # face
+  h  #c9d0da   # lit edge
+  y  #e8b828   # hazard yellow
+frame:  # normal
+.aaaaaaaaaaaaaaaa.
+aabbbbbbbbbbbbbbah
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+abbbbbbbbbbbbbbbbh
+aabbbbbbbbbbbbbbah
+.hhhhhhhhhhhhhhhh.
+frame:  # ready flash
+.yKKyyKKyyKKyyKKy.
+yabbbbbbbbbbbbbbaK
+KbbbbbbbbbbbbbbbbK
+Kbbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbbK
+KbbbbbbbbbbbbbbbbK
+Kbbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbbK
+KbbbbbbbbbbbbbbbbK
+Kbbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbby
+ybbbbbbbbbbbbbbbbK
+KbbbbbbbbbbbbbbbbK
+Kbbbbbbbbbbbbbbbby
+yabbbbbbbbbbbbbbay
+.KKyyKKyyKKyyKKyy.

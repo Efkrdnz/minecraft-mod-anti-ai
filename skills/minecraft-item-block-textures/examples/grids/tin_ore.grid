@@ -1,0 +1,30 @@
+# tin_ore, 16x16 block. Ore clusters on a hand-drawn stone base in vanilla stone's habits
+# (mid gray with soft lumps: light pixel top-left of a lump, dark pixel bottom-right).
+# Ore: 4 clusters of 4-7 px, each lit top-left (w) and shaded bottom-right (T),
+# with at least 1 px of stone between clusters and the edge.
+palette:
+  d  #5f5f66   # stone dark, leans blue
+  m  #74747a
+  b  #8a8a8c   # stone base
+  l  #a19f9b   # stone light, leans warm
+  T  #4a5468   # tin darkest, cool
+  t  #7d8aa0
+  s  #b4bfcc
+  w  #e6ecef   # tin highlight
+frame:
+bbbbbbbbbbbbmbbb
+bllbbbbbbbbbbbbb
+lbbmwsbbbllbbbbm
+bmmwsstblbbmbbbb
+bbbbttTbbmmdbbbb
+bbbbbllbbbbbbbbb
+bbbblbbmbbwsbllb
+mbbbbmmdbwsstbbm
+bbbbbbbbbbttTmmd
+bbllbbbbbbbbbbbb
+blwsmbbbbllbbbbb
+bwsstbbblbbmbbbb
+bbttTbbbbmmdbbbl
+bbbbbbbbbbbbwsbb
+bblbbbbbllbbtTbb
+bbbmbbblbbmbbbbb

@@ -1,0 +1,34 @@
+# steampunk ability icon, 16x16: pressure gauge on a copper pipe stub, needle near the red mark
+palette:
+  .  transparent
+  K  #2a1a0c   # brass outline, dark brown
+  b  #6b4418   # brass shadow
+  r  #a9722a   # brass
+  y  #dcaa4c   # brass light
+  Y  #f6dc94   # brass highlight
+  c  #7a3a1e   # copper shadow
+  C  #c06a3a   # copper
+  v  #3e7a6a   # verdigris (oxidized copper) dark
+  V  #6cb49c   # verdigris light
+  p  #3a3633   # iron plate seam / shadow
+  P  #4e4844   # iron plate
+  q  #625a54   # iron plate, lit edge
+  f  #efe3c2   # dial face
+  n  #b8322a   # needle / red mark
+frame:
+.....KKKKK......
+...KKYYYyyKK....
+..KYfffpfffrK...
+.KYfpffffffnrK..
+.KYfffffffnfrK..
+.KYffffffnffrK..
+.KYfffffnfffrK..
+.KYpfffKfffprK..
+.KyfffnfffffrK..
+.KyfffffffffbK..
+..KyfffffffbK...
+...KKrbbbbKK....
+.....KKKKK......
+......KCcK......
+.....KCCccK.....
+.....KKKKKK.....

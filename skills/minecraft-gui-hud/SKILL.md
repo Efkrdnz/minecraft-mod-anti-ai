@@ -104,9 +104,43 @@ Vanilla has a layout, and good mods fit into it:
 5. Check at GUI scale 2, 3 and 4 and in "Auto"; nothing may blur or shimmer.
 6. Run `minecraft-ai-tells-audit` on the result.
 
+## Pattern catalog
+
+Do not default to one bar. Pick the pattern that fits the resource or screen,
+then give it the look of the mod's style. **The look comes from
+`minecraft-art-styles`** (vanilla, rustic, arcane, tech, nature, eldritch,
+infernal, frost, celestial, steampunk, system, cozy); the patterns below only fix
+shape, placement and behaviour.
+
+- `references/hud-patterns.md` (16): icon row with half states and overflow row,
+  segmented gauge, tube/vial with drawn glass, XP-slot/dual bar, crosshair
+  indicator, ability slots with cooldown and charge pips, digit-sprite combo
+  counter, radial wheel, boss/target bar, status-effect icons, toasts, in-world
+  markers and damage numbers, item bar/decorations/tooltip images, edge vignette,
+  compass strip, hotbar-attached charge meter.
+- `references/screen-patterns.md` (11): container menu, tabbed screen, skill tree,
+  book/scroll/codex, quest journal list, crafting station with progress, config
+  screen, map panel, dialogue box, shop/trade, modal confirm.
+- `references/layout-recipes.md`: grid units, HUD row alignment
+  (`leftHeight`/`rightHeight`), GUI scale testing, text sizing, and which sprites to
+  redraw when applying a style to a pattern.
+- `examples/grids/`: vanilla-style source grids for a segmented gauge cell, charge
+  pip, skill-tree node and radial wheel sector.
+
 ## Files
 - `references/vanilla-gui-palette.md`: exact vanilla colors, bevels, sizes.
 - `references/loader-apis.md`: nine-slice, sprites and HUD registration per
   loader and version.
 - `examples/before-after.md`: the AI version and the hand-made version of a
   mana bar, a cooldown, an ability selection screen.
+- `references/hud-patterns.md`, `references/screen-patterns.md`,
+  `references/layout-recipes.md`: the pattern catalog above.
+- `examples/grids/*.grid`: pattern sprites (render with
+  `minecraft-pixel-art/scripts/pixelgrid.py`).
+
+## See also
+
+- `minecraft-art-styles`: pick the look (palette, frame, gauge form) before drawing any panel.
+- `minecraft-hud-patterns`: the full library of HUD element shapes (orb rows, cells, wheels, in-world markers) and where to place them.
+- `minecraft-container-screens`: chests, machines and other slot screens (18 px grid, progress arrows, fluid gauges).
+- `minecraft-books-tooltips`: tooltips, guide books, codex and scroll screens.

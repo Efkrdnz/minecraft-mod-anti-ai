@@ -1,0 +1,30 @@
+# arcane: a chain of six diamond-cut amethysts set in gold, between two cut-gem caps.
+# empty = dark sockets (shadow top-left); full = lit gems (glint top-left, dark bottom-right).
+palette:
+  .  transparent
+  K  #110b22   # outline
+  f  #2a2150   # empty socket, lit side
+  g  #7a5420   # gold shadow
+  G  #c9a040   # gold setting
+  Y  #f4dc84   # gold lit
+  c  #3ab8d0   # cap gem
+  d  #3a1a6e   # gem dark edge
+  v  #6a2fb0   # gem shadow
+  l  #a45ae0   # gem lit
+  w  #e2b8ff   # gem glint
+frame:  # empty
+...KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK...
+..KYKGGGGGGKGGGGKGGGGKGGGGKGGGGKGGGGKGGGGGGKYK..
+.KYGGKGGGGKKKGGKKKGGKKKGGKKKGGKKKGGKKKGGGGKYGGK.
+KYGcggKggKKKffKKKffKKKffKKKffKKKffKKKffggKYGcggK
+.KGggKggggKffggKffggKffggKffggKffggKffggggKGggK.
+..KgKggggggfggggfggggfggggfggggfggggfggggggKgK..
+...KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK...
+frame:  # full
+...KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK...
+..KYKGGGGGGwGGGGwGGGGwGGGGwGGGGwGGGGwGGGGGGKYK..
+.KYGGKGGGGwllGGwllGGwllGGwllGGwllGGwllGGGGKYGGK.
+KYGcggKggwllvdwllvdwllvdwllvdwllvdwllvdggKYGcggK
+.KGggKgggglvdgglvdgglvdgglvdgglvdgglvdggggKGggK.
+..KgKggggggdggggdggggdggggdggggdggggdggggggKgK..
+...KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK...

@@ -1,0 +1,24 @@
+{
+  "fireball": {
+    "sounds": ["badmod:ability/epic_whoosh"]
+  },
+  "ability.dash_step": {
+    "subtitle": "subtitles.badmod.dash_step",
+    "sounds": [
+      {"name": "badmod:ability/click1", "pitch": 0.9},
+      {"name": "badmod:ability/click1", "pitch": 1.1}
+    ]
+  },
+  "ability.shield": {
+    "subtitle": "subtitles.badmod.shield",
+    "sounds": [{"name": "badmod:ability/shield", "volume": 3.0}]
+  },
+  "ability.aura": {
+    "subtitle": "subtitles.badmod.aura",
+    "sounds": ["badmod:ability/aura_loop", "badmod:ability/aura_loop2"]
+  },
+  "Ability.Ultimate": {
+    "subtitle": "subtitles.badmod.ultimate",
+    "sounds": [{"name": "badmod:ability.ult", "type": "event"}, {"name": "minecraft:entity.ender_dragon.growl", "type": "event", "pitch": 3.0}]
+  }
+}

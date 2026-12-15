@@ -1,0 +1,47 @@
+# system window, 32x32, nine-slice border 8 (edges repeat every 2/16 px, center 16x16 tiles)
+# the "status window" genre done as pixel art: chamfered corners with drawn 2px L-brackets,
+# a lit outer line (top/left) vs a darker one (bottom/right), a dotted inner line,
+# a two-tone face with a scanline every 4th row and a faint 8 px grid dot. No glow, no flat fill.
+palette:
+  .  transparent
+  n  #0b1226   # outline, deepest navy
+  f  #121d3a   # face
+  F  #17264a   # face scanline (every 4th row)
+  g  #22386a   # grid dot, inner line on the shadow side
+  d  #2f5596   # inner line, main line on the shadow side
+  b  #4f86d0   # main line, lit side
+  l  #8cc4f5   # bracket inner, glint
+  w  #e3f4ff   # bracket, brightest
+frame:
+..nnnnnnnnnnnnnnnnnnnnnnnnnnnn..
+.nwwwwwbbbbbbbbbbbllbbbbbwwwwwn.
+nwlllllnnnnnnnnnnnnnnnnnnlllllwn
+nwlddfdfdfdfdfdfdfdfdfdfdfdfglwn
+nwldffffffffffffffffffffffffglwn
+nwlfffffffffffffffffffffffffflwn
+nwldffffffffffffffffffffffffglwn
+nbnfFFFgFFFFFFFgFFFFFFFgFFFFfndn
+nbndffffffffffffffffffffffffgndn
+nbnffffffffffffffffffffffffffndn
+nbndffffffffffffffffffffffffgndn
+nbnfFFFFFFFFFFFFFFFFFFFFFFFFfndn
+nbndffffffffffffffffffffffffgndn
+nbnffffffffffffffffffffffffffndn
+nbndffffffffffffffffffffffffgndn
+nbnfFFFgFFFFFFFgFFFFFFFgFFFFfndn
+nbndffffffffffffffffffffffffgndn
+nbnffffffffffffffffffffffffffndn
+nbndffffffffffffffffffffffffgndn
+nbnfFFFFFFFFFFFFFFFFFFFFFFFFfndn
+nbndffffffffffffffffffffffffgndn
+nbnffffffffffffffffffffffffffndn
+nbndffffffffffffffffffffffffgndn
+nbnfFFFgFFFFFFFgFFFFFFFgFFFFfndn
+nbndffffffffffffffffffffffffgndn
+nwlfffffffffffffffffffffffffflwn
+nwldffffffffffffffffffffffffglwn
+nwlfFFFFFFFFFFFFFFFFFFFFFFFFflwn
+nwldgfgfgfgfgfgfgfgfgfgfgfgfglwn
+nwlllllnnnnnnnnnnnnnnnnnnlllllwn
+.nwwwwwddddddddddddddddddwwwwwn.
+..nnnnnnnnnnnnnnnnnnnnnnnnnnnn..

@@ -1,0 +1,50 @@
+# Nature/organic vertical vial, 9x16, for one resource that drains and refills slowly
+# (sap, essence, water). Sits beside the hotbar or at the end of a stack, never alone
+# in a corner. frame 0 empty, frame 1 full. Fill rises from the bottom: draw frame 0,
+# then crop frame 1 from the bottom up in whole pixels (keep the cork from frame 0).
+palette:
+  .  transparent
+  C  #8a5a2b   # cork, lit side
+  c  #5c3a1e   # cork, shade
+  G  #1a2e12   # glass outline, dark green (not black)
+  w  #d9ecd0   # glass glint, left side
+  g  #2e5220   # sap shadow
+  s  #4a7d2c   # sap base
+  S  #7cae3a   # sap light
+  h  #c3e07a   # bubble highlight
+  e  #1f2a1c   # empty glass inside
+  E  #33452c   # empty glass, lit bottom-right
+frame:   # empty
+...CCc...
+...Ccc...
+..GGGGG..
+...GeG...
+..GeeEG..
+.GeeeeEG.
+GweeeeEEG
+GweeeeeEG
+GweeeeeEG
+GeeeeeeEG
+GeeeeeeEG
+GeeeeeeEG
+GeeeeeEEG
+.GEEEEEG.
+..GEEEG..
+...GGG...
+frame:   # full
+...CCc...
+...Ccc...
+..GGGGG..
+...GSG...
+..GSSsG..
+.GSSsssG.
+GwSsssggG
+GwSssssgG
+GwsshssgG
+GSssssggG
+GssssssgG
+GsshsssgG
+GsssssggG
+.GgsssgG.
+..GgggG..
+...GGG...

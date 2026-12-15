@@ -1,0 +1,34 @@
+# mockup-only stand-ins (NOT shipped, not vanilla textures): heart, food, frames 0 and 1
+palette:
+  .  transparent
+  K  #3a0a1e
+  d  #74122e
+  r  #d0263f
+  l  #ec4f5e
+  w  #ffc2c2
+  B  #3b2412
+  m  #8a4a22
+  n  #c0703a
+  o  #e9a060
+  W  #f0ead8
+  V  #a8a090
+frame:
+.KKK.KKK.
+KlwrKrrrK
+KlrrrrrdK
+KrrrrrrdK
+.KrrrrdK.
+..KrrdK..
+...KdK...
+....K....
+.........
+frame:
+....BBB..
+...BnooB.
+..BmnnoB.
+..BmmnB..
+..BBmmB..
+.BVBBB...
+BWVB.....
+BWB......
+.B.......
