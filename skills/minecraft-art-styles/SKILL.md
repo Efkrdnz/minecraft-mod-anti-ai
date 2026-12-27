@@ -1,6 +1,6 @@
 ---
 name: minecraft-art-styles
-description: Use at the start of any Minecraft mod's visual work, or when the user asks for a theme, look, art direction or "style" for GUIs, HUD, icons, items, particles or effects (any loader or version). Picks one of 12 named, hand-made pixel-art styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) that fits the mod's theme, and gives its palette, frame construction, gauge, icon, particle, sound and naming rules plus ready drawn assets, so a mod gets a coherent look instead of the one generic AI look.
+description: "Pick a Minecraft mod's theme, look or art direction before drawing GUIs, HUD, icons, items or particles. 12 hand-made pixel styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes and assets."
 ---
 
 # Art styles: pick one look and follow it everywhere
@@ -82,3 +82,7 @@ silhouette), not only in color.
 - `scripts/render_gallery.py`: renders the assets, checks them with
   `texture_lint.py`, writes `gallery.png`.
 - `preview/before_after.png`: one recolored AI panel vs the 12 styles.
+
+## See also
+
+- `../minecraft-anti-ai-style/references/top-terms.md`: the 50 terms that change the most, for writing the style brief.

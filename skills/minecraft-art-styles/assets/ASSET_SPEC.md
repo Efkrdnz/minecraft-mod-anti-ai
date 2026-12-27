@@ -1,6 +1,6 @@
 # Asset spec for every style folder `assets/<id>/`
 
-Every style ships the same 6 `.grid` files (format: `minecraft-pixel-art/scripts/pixelgrid.py`)
+Every style ships the same 6 `.grid` files (format: `../minecraft-pixel-art/scripts/pixelgrid.py`)
 so `scripts/render_gallery.py` can compose them. Sizes are fixed:
 
 | File | Size | Frames | What |

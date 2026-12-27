@@ -1,6 +1,6 @@
 # Examples
 
-Hand-written pixel grids for `minecraft-pixel-art/scripts/pixelgrid.py`. Each file's
+Hand-written pixel grids for `../minecraft-pixel-art/scripts/pixelgrid.py`. Each file's
 header says where the sprite goes, its size and pitch, and what each frame is for.
 `png/` holds each grid rendered as a vertical strip (`<name>.png`, frames top to
 bottom) and a 12x preview (`<name>_preview.png`, frames side by side).

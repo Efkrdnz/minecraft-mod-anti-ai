@@ -1,6 +1,6 @@
 ---
 name: minecraft-sound-design
-description: Use when adding or changing any sound in a Minecraft mod on any loader or version (Forge, NeoForge, Fabric, MCreator; 1.20.1, 1.21.x) - sounds.json, SoundEvent registration, ability and spell sounds, block and item sounds, mob sounds, UI clicks, ambient loops, biome ambience, music discs, subtitles, or picking/recording/synthesizing audio files. Replaces cinematic trailer whooshes, stock "epic" impacts, single-variant sounds, stereo files and missing subtitles with short, varied, mono, vanilla-loud sounds that fit Minecraft.
+description: "Any sound in a Minecraft mod: sounds.json, SoundEvent registration, ability, spell, block, item, mob and UI sounds, ambient loops, biome ambience, music discs, subtitles, picking, recording or synthesizing audio. Short, varied, mono, vanilla-loud."
 ---
 
 # Sounds that fit Minecraft
@@ -130,3 +130,7 @@ leading silence and loudness. Exit code 1 when there is an error.
 - [ ] Sounds belong to the mod's art style family (`references/style-sound-kits.md`).
 - [ ] Every non-vanilla file has a known source and license in `CREDITS`.
 - [ ] `scripts/sound_lint.py` passes with no errors.
+
+## See also
+
+- `minecraft-terms-sound`: exact words for the material, shape, variation, range and mix of a sound.

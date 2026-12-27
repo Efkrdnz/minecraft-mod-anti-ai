@@ -86,7 +86,7 @@ which side gets the extra pixel and keep it that way.
 
 ## Applying a style to any pattern
 
-A style folder (`minecraft-art-styles/styles/<id>.md` + `assets/<id>/`) gives ramps,
+A style folder (`../minecraft-art-styles/styles/<id>.md` + `assets/<id>/`) gives ramps,
 frame construction, gauge language and six source grids: `panel` (32x32, nine-slice,
 border 8), `bar` (48x7 empty/full), `resource_icon` (9x9 full/half/empty), `slot`
 (18x18 normal/ready), `ability_icon` (16x16), `particle` (8x8). Styles: vanilla,

@@ -43,7 +43,7 @@ tiny, because the world keeps running for everyone else.
 | ground slam, heavy charged hit | 2-3 |
 | anything | never > 3 |
 
-How (details in `minecraft-ability-vfx` → `references/motion-and-timing.md`):
+How (details in `../minecraft-ability-vfx/references/motion-and-timing.md`):
 - **Server**: store the knockback vector, zero the target's motion now, apply it
   after N ticks if the target is still alive and in range.
 - **Caster's client** (from a hit-confirm packet): pause your own ability

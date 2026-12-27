@@ -1,6 +1,6 @@
 ---
 name: minecraft-books-tooltips
-description: Use when a Minecraft mod (Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1, or any other loader/version) needs text the player reads in a screen - item tooltips and shift-for-more lines, Patchouli (or Modonomicon, GuideME, Lavender) guide books, custom book / scroll / journal / codex screens, entry and category icons, page illustrations, unlock progression, advancement trees, JEI / EMI / REI info pages, and skill-tree or ability-menu screens for RPG and anime mods. Replaces wall-of-text tooltips, emoji, rainbow formatting codes, "Unleash the power" copy and flat modern UI cards with vanilla-sized, hand-drawn, plainly written pages.
+description: "Minecraft mod text screens: item tooltips, shift-for-more lines, Patchouli, Modonomicon, GuideME or Lavender guide books, scroll, journal and codex screens, advancement trees, JEI/EMI/REI info pages, skill-tree and ability menus for RPG and anime mods."
 ---
 
 # Books, guides, tooltips and skill trees that don't read as AI
@@ -52,7 +52,7 @@ the short ones here), `minecraft-ai-tells-audit` (review pass).
 ## What hand-made mods do instead
 
 - **Tooltips**: one short gray line that says what the player can't see. Stats as
-  vanilla attribute lines. Details behind Shift, in dark gray, two lines at most.
+  vanilla attribute lines. Details behind Shift, in gray too, two lines at most.
   Plain words, lang keys only, no symbols. See `references/tooltips.md`.
 - **Books**: a drawn cover and page frame (nine-slice or a fixed 2-page texture),
   black or dark-brown ink in the vanilla font, one idea per page, short entries,
@@ -66,7 +66,7 @@ the short ones here), `minecraft-ai-tells-audit` (review pass).
 - **Advancements**: a small tree that follows the mod's progression, mod items as
   icons, task / goal / challenge frames used for what they mean, short playful
   titles, one-sentence descriptions. See `references/advancements-and-recipe-viewers.md`.
-- **Skill trees**: nodes are drawn frames (see `minecraft-gui-hud/examples/grids/skill_node.grid`),
+- **Skill trees**: nodes are drawn frames (see `../minecraft-gui-hud/examples/grids/skill_node.grid`),
   links are 1-3px lines like the advancement screen, node info lives in a tooltip,
   states are sprite swaps. See `references/skill-tree-screens.md`.
 
@@ -138,3 +138,7 @@ the short ones here), `minecraft-ai-tells-audit` (review pass).
 - `examples/books_tooltips_preview.png`: the rendered examples, enlarged 12x.
 - `examples/before_after/before_after_mockup.png`: tooltip and guide book without
   and with this skill (a mockup at GUI scale 3, redrawn by `make_mockup.py`).
+
+## See also
+
+- `minecraft-terms-gui-hud`: exact words for tooltips, hints and text screens.

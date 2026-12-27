@@ -1,6 +1,6 @@
 ---
 name: minecraft-hud-patterns
-description: Use when a Minecraft mod (Forge, NeoForge, Fabric, MCreator; 1.20.1, 1.21.x and others) needs any HUD or overlay element - a resource display (mana, stamina, rage, heat, souls, sap), cooldown or ability slot, charge or combo counter, radial ability wheel, crosshair-side indicator, marker above a mob or block, or status icons - and you are about to reach for "one bar in a box". Gives a library of hand-made patterns (icon rows, segmented gauges, thin bars, vials, sweep/hourglass cooldowns, pips, wheels, in-world markers), what AI mods get wrong with each, variants per art style, placement next to vanilla HUD, GUI-scale rules, and when to show or hide.
+description: "Library of Minecraft HUD elements: mana, stamina, rage, heat or soul displays, cooldown and ability slots, charge and combo counters, radial wheels, crosshair indicators, markers above mobs or blocks, status icons, placement beside vanilla HUD, GUI scale."
 ---
 
 # HUD patterns: many shapes, not one bar
@@ -80,7 +80,7 @@ overlay *and* charge pips under it). Two unrelated values never share one box.
 2. Pick the pattern from the table; pick the art style (`minecraft-art-styles`)
    and look up its variant in `references/style-variants.md`.
 3. Decide placement and visibility (`references/placement-scale-visibility.md`).
-4. Draw every frame as a `.grid` with `minecraft-pixel-art/scripts/pixelgrid.py`;
+4. Draw every frame as a `.grid` with `../minecraft-pixel-art/scripts/pixelgrid.py`;
    start from a file in `examples/grids/` if one fits. Lint the PNGs.
 5. Register and draw it the loader way (`references/loader-code.md`).
 6. Test: GUI scale 1-4 and Auto, 854x480 window, F1, creative, spectator,
@@ -125,3 +125,7 @@ Render one: `python ../minecraft-pixel-art/scripts/pixelgrid.py examples/grids/v
 - [ ] Art follows one style from `minecraft-art-styles`; outline is a dark ramp
       color, not `#000000` (vanilla-faithful panels excepted).
 - [ ] PNGs pass `texture_lint.py`; placeholders are named as placeholders to the user.
+
+## See also
+
+- `minecraft-terms-gui-hud`: exact words with pixels and ticks for a HUD prompt.

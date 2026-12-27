@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft VFX Terms"
+  short_description: "Precise words for particles, beams, auras and impacts"
+  default_prompt: "Use $minecraft-terms-vfx to turn my effect idea into a precise prompt with timing, shapes, particle counts and lighting, then build it."

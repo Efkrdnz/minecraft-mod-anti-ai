@@ -100,7 +100,7 @@ def main():
     img = Image.new("RGBA", (W, H), BG)
     d = ImageDraw.Draw(img)
     d.text((48, 34), "minecraft-mod-anti-ai", fill=(240, 240, 240), font=font(FONT, 48))
-    d.text((50, 98), "Claude Code skills that stop AI-made Minecraft mods from looking AI-made",
+    d.text((50, 98), "Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made",
            fill=(170, 175, 185), font=font(FONT_R, 24))
     # before
     bx1 = 40 + cw + 40
@@ -108,7 +108,7 @@ def main():
     d.text((60, top - 30), "BEFORE: every AI mod", fill=(255, 140, 60), font=font(FONT, 20))
     img.alpha_composite(ai_card((255, 140, 30, 255)), (60, top + 10))
     d.text((60, top + ch + 26), "box + border + flat fill", fill=(150, 150, 160), font=font(FONT_R, 18))
-    d.text((60, H - 112), "17 skills", fill=(240, 240, 240), font=font(FONT, 30))
+    d.text((60, H - 112), "27 skills", fill=(240, 240, 240), font=font(FONT, 30))
     d.text((60, H - 74), "12 art styles", fill=(240, 240, 240), font=font(FONT, 22))
     d.text((60, H - 44), "Forge · NeoForge · Fabric · MCreator", fill=(150, 150, 160), font=font(FONT_R, 16))
     # arrow

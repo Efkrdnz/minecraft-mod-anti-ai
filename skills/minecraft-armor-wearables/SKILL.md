@@ -1,6 +1,6 @@
 ---
 name: minecraft-armor-wearables
-description: Use when a Minecraft mod adds or restyles anything the player wears - armor sets (layer_1/layer_2 textures, 3D GeckoLib or Blockbench armor), armor trims, dyeable armor, helmets, hats, capes, backpacks, rings, amulets, belts and other Curios / Trinkets / Accessories items, plus their inventory icons and tier progression - on Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1 or nearby versions. Stops the photo-real, gradient-shaded, spiky AI armor look and keeps worn texture, icon and set identity consistent.
+description: "Minecraft mod armor and anything worn: armor sets and layer textures, 3D GeckoLib or Blockbench armor, trims, dyeable armor, helmets, hats, capes, backpacks, rings, amulets, belts, Curios, Trinkets and Accessories items, their icons and tiers."
 ---
 
 # Armor and wearables, the hand-made way
@@ -81,12 +81,12 @@ Armor is seen at 1x on a 2-block-tall player, often 10-30 blocks away. Plan for 
    - Wearable that is not armor (ring, amulet, cape, backpack): Curios
      (Forge/NeoForge), Trinkets or Accessories (Fabric), with a renderer that follows
      the body part.
-3. **Draw the textures as pixel grids** with `minecraft-pixel-art/scripts/pixelgrid.py`.
+3. **Draw the textures as pixel grids** with `../minecraft-pixel-art/scripts/pixelgrid.py`.
    Paint faces in the order front → sides → top → back, then the leg/boot rows.
    Use `references/armor-layer-uv.md` for which pixels land where.
 4. **Draw the icons with the same palette lines** copied from the layer grid.
 5. **Preview** both enlarged, then **lint**:
-   `python minecraft-pixel-art/scripts/texture_lint.py <assets>/textures`.
+   `python ../minecraft-pixel-art/scripts/texture_lint.py <assets>/textures`.
 6. **Check in-game** in F5, with and without a trim, on two skins.
 7. **Be honest**: say which textures are AI-drawn placeholders that would gain from
    a pass in Aseprite / Blockbench.
@@ -169,3 +169,7 @@ and do/don't in `references/style-variants.md`; base palettes and frames come fr
 - `examples/preview/armor_before_after.png`: before/after mockup (typical AI armor vs
   this skill's set) drawn at game pixel scale, made by `examples/preview/make_preview.py`.
   The textures in `examples/preview/before/` are bad on purpose and fail the lint.
+
+## See also
+
+- `minecraft-terms-textures` and `minecraft-terms-models-rendering`: exact words for armor textures, UV and overlays.

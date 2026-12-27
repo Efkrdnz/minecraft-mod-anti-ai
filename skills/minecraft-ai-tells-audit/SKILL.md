@@ -1,6 +1,6 @@
 ---
 name: minecraft-ai-tells-audit
-description: Use before calling any Minecraft mod feature done, when the user asks to review, polish or "make it look less AI", or when inheriting an AI-written mod. Runs a repeatable audit of code, textures and text for the patterns that make mods look AI-generated, then fixes them using the other skills in this set.
+description: "Review pass for a Minecraft mod before calling a feature done, when asked to review, polish or make it look less AI, or when inheriting an AI-written mod. Checks code, textures and text for AI-look patterns, then fixes them."
 ---
 
 # Audit: does this mod look AI-made?
@@ -10,11 +10,11 @@ Run this at the end of every visual or text feature, and on request for a whole 
 ## Steps
 
 1. **Scan code and lang files**
-   `bash scripts/find_tells.sh <project-root>`
+   `python scripts/find_tells.py <project-root>`
    Every hit is a lead. Open it and decide using `checklist.md`.
 2. **Scan textures**
    `python ../minecraft-pixel-art/scripts/texture_lint.py <project-root>/src/main/resources/assets/<modid>/textures`
-   (In an installed plugin, the script is in the `minecraft-pixel-art` skill folder.)
+   (The script belongs to the `minecraft-pixel-art` skill, in the folder next to this one.)
 3. **Look at it.** If the game can be run (`./gradlew runClient`), take screenshots
    of the feature at GUI scale 2 and 4, in day and night. If not, render previews
    of the textures enlarged with nearest-neighbor. Compare side by side with a
@@ -44,3 +44,4 @@ Count fails in `checklist.md`:
 
 - Each finding points to the skill that fixes it. For HUD, screens, books, effects, feel, sound, textures, mobs, armor and world generation, also check `minecraft-hud-patterns`, `minecraft-container-screens`, `minecraft-books-tooltips`, `minecraft-vfx-style-kits`, `minecraft-game-feel`, `minecraft-sound-design`, `minecraft-item-block-textures`, `minecraft-entity-design`, `minecraft-armor-wearables` and `minecraft-worldgen-structures`; most of them end with their own "tells" list.
 - `minecraft-art-styles`: check that every asset follows the one style the mod chose.
+- The fault tables in `minecraft-terms-textures`, `minecraft-terms-vfx` and the other `minecraft-terms-` skills give each finding its proper name.

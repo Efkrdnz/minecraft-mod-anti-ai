@@ -1,6 +1,6 @@
 ---
 name: minecraft-content-voice
-description: Use when writing any player-facing text for a Minecraft mod - item, block, entity, effect and ability names, en_us.json / tr_tr.json lang entries, tooltips, lore, advancements, chat, action bar and title messages, config comments, mod descriptions for CurseForge/Modrinth. Keeps the wording plain and vanilla-like instead of the overblown, emoji-heavy style that marks text as AI-written.
+description: "Player-facing text for a Minecraft mod: item, block, mob, effect and ability names, en_us.json and tr_tr.json lang entries, tooltips, lore, advancements, chat, action bar and title messages, config comments, CurseForge and Modrinth pages. Plain vanilla wording."
 ---
 
 # Player-facing text that doesn't read as AI
@@ -68,3 +68,4 @@ epic name), and keep the same short length.
 - `minecraft-books-tooltips`: how the text is laid out in tooltips and guide books.
 - `minecraft-art-styles`: each style's naming flavor.
 - `minecraft-sound-design`: subtitles for sounds.
+- `minecraft-terms-systems-code`: words for planning items and progression. They never go into player-facing text.

@@ -98,7 +98,7 @@ public static void onTooltip(ItemTooltipEvent e) {
 - Page arrows: 1.20.1 uses `textures/gui/book.png` regions; 1.20.2+ uses the
   `widget/page_forward`, `widget/page_forward_highlighted`, `widget/page_backward`,
   `widget/page_backward_highlighted` sprites. Register your own arrow sprites
-  the same way (see `minecraft-gui-hud/references/loader-apis.md`).
+  the same way (see `../minecraft-gui-hud/references/loader-apis.md`).
 - Open from an item: client side, `Minecraft.getInstance().setScreen(new GuideScreen(...))`
   inside `use(...)` guarded by `level.isClientSide`, through a client-only class.
 - Unlock state: keep it server-side (attachment / capability / persistent data)

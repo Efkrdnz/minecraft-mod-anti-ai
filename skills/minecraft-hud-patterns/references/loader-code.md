@@ -2,7 +2,7 @@
 
 Mojang mappings unless noted (Forge, NeoForge, Fabric with `officialMojangMappings()`);
 Yarn names are given for Fabric where they differ. Basic sprite drawing,
-nine-slice and partial crops are in `minecraft-gui-hud/references/loader-apis.md`.
+nine-slice and partial crops are in `../minecraft-gui-hud/references/loader-apis.md`.
 **Check exact signatures in your workspace** (go to definition on `GuiGraphics`,
 `Gui`, `VertexConsumer`); small things moved between 1.20.1 and 1.21.1.
 

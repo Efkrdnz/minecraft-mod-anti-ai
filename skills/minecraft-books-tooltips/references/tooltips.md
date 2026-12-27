@@ -26,14 +26,14 @@ None of it is wrong in code. All of it says "generated".
 ```
 Shadow Blade                                (name, rarity color only if it earns it)
 Raises fallen mobs as shadows               (gray, one line)
-Hold Shift for details                      (dark gray, only if there are details)
+Hold Shift for details                      (gray, only if there are details)
 
 When in Main Hand:                          (vanilla attribute block, automatic)
  15 Attack Damage
  1.8 Attack Speed
 ```
 
-With Shift held, the hint line is replaced by up to two dark-gray lines:
+With Shift held, the hint line is replaced by up to two gray lines:
 ```
 Right-click a defeated mob to raise it
 Shadows fade at sunrise
@@ -44,7 +44,7 @@ Shadows fade at sunrise
 ### Length
 - **Default: 0 or 1 description line.** Plenty of good mod items have none.
 - **Shift: at most 2 more lines.** If it needs more, it belongs in the guide book
-  (and the tooltip can say `Read more in the Field Guide` in dark gray, once).
+  (and the tooltip can say `Read more in the Field Guide` in gray, once).
 - **Line width: about 30-40 characters.** Split long text into two lang keys
   (`.desc.0`, `.desc.1`) at a natural break, or wrap with `Font#split` at a fixed
   pixel width (about 150-200 px). Never let one line run half the screen wide.
@@ -69,8 +69,9 @@ Shadows fade at sunrise
   gray.
 
 ### Color
-- Description lines: `ChatFormatting.GRAY`. Shift hint and Shift lines:
-  `ChatFormatting.DARK_GRAY` (or GRAY for the details, DARK_GRAY for the hint).
+- Description lines: `ChatFormatting.GRAY`. Shift hint and Shift lines too.
+  Keep `DARK_GRAY` for text nobody has to read, such as debug ids: on the dark tooltip
+  background it has a contrast of only about 2.7 to 1, gray has about 8.7 to 1.
 - At most **one** accent per tooltip, used for one meaning everywhere in the mod
   (for example BLUE for a mana cost, like vanilla's blue attribute lines; RED for
   a drawback, like vanilla's negative effects).
@@ -95,7 +96,7 @@ Shadows fade at sunrise
   component (below), not a Unicode character.
 
 ### Shift-for-more
-- Hint line: `Hold Shift for details` in dark gray. Translate "Shift" through a
+- Hint line: `Hold Shift for details` in gray. Translate "Shift" through a
   lang key or the key name so it reads right in every language.
 - Only show the hint when there are details. A hint on every item is noise.
 - `Screen.hasShiftDown()` is client-only. Call it from client code: the tooltip
@@ -159,12 +160,12 @@ public final class Tooltips {
         if (!lang.has(key + ".desc.shift.0")) return;
         if (Screen.hasShiftDown()) {
             for (int i = 0; lang.has(key + ".desc.shift." + i) && i < 2; i++) {
-                lines.add(Component.translatable(key + ".desc.shift." + i).withStyle(ChatFormatting.DARK_GRAY));
+                lines.add(Component.translatable(key + ".desc.shift." + i).withStyle(ChatFormatting.GRAY));
             }
         } else {
             lines.add(Component.translatable("tooltip.mymod.hold_shift",
-                    Component.translatable("tooltip.mymod.key.shift").withStyle(ChatFormatting.GRAY))
-                .withStyle(ChatFormatting.DARK_GRAY));
+                    Component.translatable("tooltip.mymod.key.shift").withStyle(ChatFormatting.WHITE))
+                .withStyle(ChatFormatting.GRAY));
         }
     }
 }

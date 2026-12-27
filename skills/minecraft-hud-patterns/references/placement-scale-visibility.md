@@ -75,10 +75,11 @@ corner (effects + toasts).
 - **No `partialTick` in HUD positions.** Interpolating a slide-in by partial ticks
   puts sprites between pixels and they shimmer. Move in whole pixels per tick.
 - Text: `drawString` at integer positions. Do not scale text down to fit; shorten it.
-- **Small screens**: at GUI scale 4 in an 854x480 window, the scaled screen is
-  213x120. The hotbar alone is 182 wide; the stacks reach up to ~60px. Check that
-  side elements do not run off-screen at `sw` around 213-320, and drop optional
-  elements (or move them) when `sw < 240`.
+- **Small screens**: vanilla lowers the GUI scale until the scaled screen is at least
+  320x240, so an 854x480 window never goes past scale 2 (427x240), and 1080p at scale 4
+  is 480x270. Design for 320x240. The hotbar is 182 wide, which leaves 69 px on each
+  side at that size; the stacks reach up to ~60px. Move or drop optional side elements
+  when they do not fit there.
 - **Auto scale** picks the biggest scale that fits; it changes when the window
   resizes. Test by dragging the window smaller.
 - **Odd widths**: `guiWidth` can be odd. A symmetric element should be centered with

@@ -1,6 +1,6 @@
 ---
 name: minecraft-entity-design
-description: Use when adding or changing a mob, creature, boss, mount, pet or any custom living entity in a Minecraft mod (Forge, NeoForge, Fabric, MCreator; any version) - its Blockbench model, entity texture and UV, proportions, hitbox, idle/walk/attack animations (vanilla keyframes or GeckoLib), emissive eyes, boss bar, boss phases and attack telegraphs, spawn egg colors, hurt and death feedback, or renderer and model layer registration. Keeps entities blocky, vanilla-scaled and readable instead of the realistic, mixed-resolution, glowing-eyed AI look.
+description: "Minecraft mobs, creatures, bosses, mounts and pets: Blockbench model, texture and UV, proportions, hitbox, keyframe or GeckoLib animations, emissive eyes, boss bar, phases, attack telegraphs, spawn egg, hurt and death feedback, renderer registration."
 ---
 
 # Mobs and bosses that look hand-made
@@ -74,7 +74,7 @@ Ask a model for "a swamp monster" and you usually get one of these:
 7. **Sounds**: ambient, hurt, death, step. Pitch variation. Never silent.
 8. **Spawn egg** from the mob's own dominant and accent colors
    (`examples/grids/spawn_egg_swatch.grid` to compare candidates).
-9. **Lint** the textures (`minecraft-pixel-art/scripts/texture_lint.py`) and
+9. **Lint** the textures (`../minecraft-pixel-art/scripts/texture_lint.py`) and
    run the checklist below.
 
 ## Art style variants
@@ -143,3 +143,7 @@ Re-render and lint the examples:
 python ../minecraft-pixel-art/scripts/pixelgrid.py examples/grids/bog_lurker_head.grid -o examples/png/bog_lurker_head --preview 12
 python ../minecraft-pixel-art/scripts/texture_lint.py examples/png --strict
 ```
+
+## See also
+
+- `minecraft-terms-mobs-bosses`, `minecraft-terms-animation` and `minecraft-terms-models-rendering`: exact words for behaviour, fights, motion and form.

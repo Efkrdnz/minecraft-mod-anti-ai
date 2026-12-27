@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Animation Terms"
+  short_description: "Animator words that make mod animations less stiff"
+  default_prompt: "Use $minecraft-terms-animation to rewrite my animation request with precise terms, tick counts and bone order, then make the animation."

@@ -1,6 +1,6 @@
 ---
 name: minecraft-pixel-art
-description: Use whenever a Minecraft mod needs a PNG - item, block, entity, armor, GUI sprite, HUD icon, particle sprite or animation frames - on any loader or version, including when you are about to generate a texture with code. Makes the AI author textures as deliberate pixel grids with a small hue-shifted palette (scripts/pixelgrid.py) and check them with scripts/texture_lint.py, instead of noise, gradients, upscaled images or recolors.
+description: "Draw any PNG for a Minecraft mod: item, block, entity, armor, GUI sprite, HUD icon, particle or animation frames. Use before generating a texture with code. Deliberate pixel grids with a small hue-shifted palette, a renderer script and a lint script."
 ---
 
 # Pixel art for mods, the hand-made way
@@ -73,7 +73,7 @@ one accent pixel.
 
 ## GUI sprites
 - Panels: draw one small panel (for example 32x32 or 64x32) with corners and edges
-  you care about, declare it nine-slice (`minecraft-gui-hud/references/loader-apis.md`).
+  you care about, declare it nine-slice (`../minecraft-gui-hud/references/loader-apis.md`).
 - Bevel: light top-left 1-2px, dark bottom-right 1-2px, outermost outline dark.
 - Bar fills are textured: a light top row, base color, darker bottom row, maybe a
   repeating notch every few pixels, like the XP bar.
@@ -94,3 +94,4 @@ one accent pixel.
 - `minecraft-item-block-textures`: material recipes for items, blocks, ores and tiling.
 - `minecraft-entity-design`: mob models, entity textures and UV layout.
 - `minecraft-armor-wearables`: armor layers, trims and Curios/Trinkets items.
+- `minecraft-terms-textures`: pixel art words (clusters, hue shifting, selout) to prompt and review a texture.

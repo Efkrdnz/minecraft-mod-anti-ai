@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft GUI & HUD Terms"
+  short_description: "Exact GUI and HUD words for better mod prompts"
+  default_prompt: "Use $minecraft-terms-gui-hud to turn my vague GUI or HUD request into a precise prompt, then build it."

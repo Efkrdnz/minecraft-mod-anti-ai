@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Texture Terms"
+  short_description: "Pixel art words that make texture prompts precise"
+  default_prompt: "Use $minecraft-terms-textures to rewrite my texture request with precise pixel art terms, then draw it."

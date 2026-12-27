@@ -51,7 +51,7 @@ Variant fields (string form = just `name`):
 | `weight` | 1 | relative chance |
 | `stream` | false | `true` for anything long (music, discs, loops over ~10 s); streamed from disk |
 | `preload` | false | `true` loads it at resource load; only for sounds that must play with no delay the first time |
-| `attenuation_distance` | 16 | blocks until silent; raise for big distant sounds instead of raising volume |
+| `attenuation_distance` | 16 | blocks until silent on the client. It does not make the server send the sound farther: a server-played sound only goes to players within 16 blocks x volume (volume above 1.0). For a sound that must carry, raise the volume in code and set the loudness in the file |
 
 ### Variants: how many
 

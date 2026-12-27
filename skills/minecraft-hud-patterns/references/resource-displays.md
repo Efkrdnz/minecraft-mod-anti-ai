@@ -37,7 +37,7 @@ leaves, skulls, gears, crystals, hearts-but-not-hearts (a bolt, a feather).
 The silhouette must differ from hearts, food, armor and air or it reads as
 vanilla information.
 
-**Code sketch** (any loader): see `minecraft-gui-hud/examples/before-after.md`
+**Code sketch** (any loader): see `../minecraft-gui-hud/examples/before-after.md`
 section 1, and `loader-code.md` for the layer and height bookkeeping.
 
 ---

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Terms: Systems and Code"
+  short_description: "Precise words for mod balance, content and clean code"
+  default_prompt: "Use $minecraft-terms-systems-code to rewrite my mod request with the right balance, content and code terms, then plan it."

@@ -296,7 +296,7 @@ def check_sounds_json(path, rep, deep, assets_roots):
             pitch = v.get("pitch", 1.0)
             if isinstance(vol, (int, float)) and vol > 1.0:
                 rep.add("warning", where, "volume", f'"{name}" volume {vol} > 1.0 is clamped; '
-                        "fix loudness in the file or raise attenuation_distance for range")
+                        "fix loudness in the file, and set range with the volume in code")
             if isinstance(pitch, (int, float)) and not 0.5 <= pitch <= 2.0:
                 rep.add("warning", where, "volume", f'"{name}" pitch {pitch} is outside 0.5-2.0 and gets clamped')
             if ":" in name:

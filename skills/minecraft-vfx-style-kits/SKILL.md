@@ -1,6 +1,6 @@
 ---
 name: minecraft-vfx-style-kits
-description: Use when a Minecraft mod (Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1, or any other loader/version) needs a complete ability or spell effect in a specific look - vanilla-faithful, rustic wood-and-iron, arcane/runic, tech/industrial, nature/organic, dark/eldritch - or for an element (fire, ice, lightning, void/shadow, holy/light, blood), or an anime-style ability (slashes, domains, dashes, shadow summons, charge-ups, beams). Gives ready kits: sprite list with sizes, frame counts and palettes, cast/travel/impact/aftermath recipe, sound pairing, density and lifetime numbers, loader code for custom particle types, and a checklist. Builds on minecraft-ability-vfx (rules) and minecraft-pixel-art (drawing).
+description: "Finished Minecraft ability effects by look: vanilla, rustic, arcane, tech, nature, eldritch; by element: fire, ice, lightning, void, holy, blood; or anime style: slashes, domains, dashes, shadow summons, charge-ups, beams. Sprites, timing, sound, loader code."
 ---
 
 # VFX style kits
@@ -161,3 +161,7 @@ The sound hints here use vanilla `SoundEvents`; for custom `.ogg` work see
 - [ ] Decorative particles respect the particle setting (`overrideLimiter = false`, `force = false`); gameplay info (AoE edge) does not depend on particles.
 - [ ] Tested on light and dark backgrounds and with particles on Decreased.
 - [ ] Placeholder sprites are named as such to the user.
+
+## See also
+
+- `minecraft-terms-vfx`: exact words with ticks and counts for an effect prompt.

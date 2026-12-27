@@ -1,6 +1,6 @@
 ---
 name: minecraft-gui-hud
-description: Use when building or restyling any Minecraft mod Screen, container menu, config screen, HUD overlay, resource bar (mana, stamina, energy, rage), cooldown indicator, ability wheel or toast, on any loader or version. Replaces the generic "dark box + colored border + fill bar" AI look with textured, nine-slice, vanilla-consistent pixel UI.
+description: "Build or restyle a Minecraft mod Screen, menu, config screen, HUD overlay, resource bar (mana, stamina, energy, rage), cooldown indicator, ability wheel or toast. Textured nine-slice vanilla-style pixel UI instead of a dark box with a colored border."
 ---
 
 # Hand-made GUIs and HUD overlays
@@ -136,7 +136,7 @@ shape, placement and behaviour.
 - `references/hud-patterns.md`, `references/screen-patterns.md`,
   `references/layout-recipes.md`: the pattern catalog above.
 - `examples/grids/*.grid`: pattern sprites (render with
-  `minecraft-pixel-art/scripts/pixelgrid.py`).
+  `../minecraft-pixel-art/scripts/pixelgrid.py`).
 
 ## See also
 
@@ -144,3 +144,4 @@ shape, placement and behaviour.
 - `minecraft-hud-patterns`: the full library of HUD element shapes (orb rows, cells, wheels, in-world markers) and where to place them.
 - `minecraft-container-screens`: chests, machines and other slot screens (18 px grid, progress arrows, fluid gauges).
 - `minecraft-books-tooltips`: tooltips, guide books, codex and scroll screens.
+- `minecraft-terms-gui-hud`: exact words with pixels and ticks for a screen or HUD prompt.

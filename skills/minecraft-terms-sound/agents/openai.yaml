@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Sound Terms"
+  short_description: "Precise sound words for better mod audio"
+  default_prompt: "Use $minecraft-terms-sound to turn my sound request into a precise spec with material, timing, variation, range and mix, then build it."

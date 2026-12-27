@@ -1,6 +1,6 @@
 ---
 name: minecraft-game-feel
-description: Use when making a Minecraft mod ability, attack, weapon, spell, dash, leap or any action the player triggers, on any loader or version (Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1 notes included), and whenever you touch wind-up and recovery timing, hit-stop, knockback, camera shake or FOV, player or arm animations (PlayerAnimator, GeckoLib, vanilla arm poses, item use animations, swing), cooldown and charge feedback, keybinds and input buffering, movement abilities, or client/server sync of abilities. Makes actions feel weighty, readable and snappy in multiplayer instead of instant, floaty and shaky.
+description: "Make a Minecraft mod ability, attack, weapon, dash or leap feel weighty: wind-up and recovery, hit-stop, knockback, camera shake, FOV, player animations (PlayerAnimator, GeckoLib), cooldown and charge feedback, keybinds, input buffering, client/server sync."
 ---
 
 # Game feel: timing, impact, animation and sync
@@ -139,3 +139,7 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 - `examples/before-after.md`: AI versions vs hand-made versions.
 - `examples/AbilityTimeline.java`, `examples/CameraNudge.java`,
   `examples/DashAbility.java`: loader-neutral code (Mojang mappings).
+
+## See also
+
+- `minecraft-terms-combat-feel` and `minecraft-terms-animation`: exact words for hits, timing, camera and motion.

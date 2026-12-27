@@ -20,7 +20,7 @@ techniques use fire.
 |---|---|---|
 | Wind-up hold | 4-10 | one pose frame / one sprite held, a single sound, nothing else moves |
 | Release | 1 | the smear frame: one stretched, thin sprite |
-| Impact frame | 1-3 | biggest sprite + hit-stop (see `minecraft-ability-vfx/references/motion-and-timing.md`) |
+| Impact frame | 1-3 | biggest sprite + hit-stop (see `../minecraft-ability-vfx/references/motion-and-timing.md`) |
 | Break-up | 4-8 | sprite breaks into dashes/flecks by frames |
 | Silence | 10-30 | aftermath only: drifting flecks, the decal, quiet |
 
@@ -32,7 +32,7 @@ everything with no hold is the AI version.
 ## Slashes
 
 Sprite: `anime_cross_slash.grid` (16x16, 5 frames) for an X cut; single arcs like
-`minecraft-ability-vfx/examples/particles/slash_arc.grid`.
+`../minecraft-ability-vfx/examples/particles/slash_arc.grid`.
 
 - **One particle per cut**, at the hit point, oriented to the swing. Orientation:
   a particle type with options carrying `yaw` and `roll` (see

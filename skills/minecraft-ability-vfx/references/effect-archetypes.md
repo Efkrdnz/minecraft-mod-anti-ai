@@ -448,4 +448,4 @@ strength, like vanilla's pumpkin and powder snow overlays. Register: Forge 1.20.
 `RegisterGuiOverlaysEvent#registerAbove(VanillaGuiOverlay.FROSTBITE.id(), ...)`;
 NeoForge 1.21.1 `RegisterGuiLayersEvent#registerAbove(VanillaGuiLayers.CAMERA_OVERLAYS, ...)`;
 Fabric `HudRenderCallback` (1.21.6+: `HudElementRegistry`). Alpha in 3-4 steps,
-not a smooth fade. See `minecraft-gui-hud/references/loader-apis.md`.
+not a smooth fade. See `../minecraft-gui-hud/references/loader-apis.md`.

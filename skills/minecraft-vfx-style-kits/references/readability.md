@@ -36,7 +36,7 @@ Rules of thumb:
 
 | The AI version | Why it reads as AI | Do instead |
 |---|---|---|
-| **360-particle ring** (`for angle 0..360` spawning dust/END_ROD) | perfect math circle, even spacing, same lifetime, every spell looks the same | one drawn **ring sprite** (16x16 or 32x32, broken, uneven thickness, see `minecraft-ability-vfx/examples/particles/shockwave_ring.grid`); for big areas a **block-grid ring of ground tiles** (stepped circle) |
+| **360-particle ring** (`for angle 0..360` spawning dust/END_ROD) | perfect math circle, even spacing, same lifetime, every spell looks the same | one drawn **ring sprite** (16x16 or 32x32, broken, uneven thickness, see `../minecraft-ability-vfx/examples/particles/shockwave_ring.grid`); for big areas a **block-grid ring of ground tiles** (stepped circle) |
 | **Perfect circles** (cast circles, halos, shields) | no hand-made pixel art is a perfect circle | octagon or square of glyph segments with 1-2 gaps; halos become a 4-point glint; shields a few hex pulse sprites where hit |
 | **Helix / spiral / sphere** of particles | parametric curve, screensaver look | random spawn points in a rough volume + kit motion (rise, sink, pull-in) |
 | **Glowing shader-only blob** (bloom sphere, fresnel, noise energy) | no shape inside the glow, wrong art style, breaks with Iris/Sodium | a full-bright sprite with a drawn shape, dark rim pixels and 3-6 colors; for "glow" use `FULL_BRIGHT` and an emissive layer |

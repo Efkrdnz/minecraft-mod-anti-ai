@@ -1,6 +1,6 @@
 ---
 name: minecraft-ability-vfx
-description: Use when making visual effects for a Minecraft mod on any loader or version - abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impact effects, status-effect visuals, screen overlays, or anything where you would reach for particles, a custom renderer or a shader. Replaces math-shape particle spam and full-shader effects with hand-drawn sprite animation in Minecraft's own style.
+description: "Rules for Minecraft mod visual effects: abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impacts, status visuals, screen overlays. Use before reaching for particles, a custom renderer or a shader. Hand-drawn sprite animation, not particle spam."
 ---
 
 # Hand-made ability and spell effects
@@ -127,7 +127,7 @@ a polished shader.
 - `examples/particles/*.grid`: hand-drawn particle sheets to start from
   (`slash_arc` and `shockwave_ring` 16x16; `spark`, `smoke_puff`, `rune_glyph`,
   `leaf`, `snowflake`, `soul_wisp` 8x8; 4-5 frames each). Render with
-  `python minecraft-pixel-art/scripts/pixelgrid.py <grid> -o <assets>/textures/particle/<name>`
+  `python ../minecraft-pixel-art/scripts/pixelgrid.py <grid> -o <assets>/textures/particle/<name>`
   (writes `<name>_0.png ...`) and list the frames in `particles/<name>.json`.
 
 ## See also
@@ -136,3 +136,4 @@ a polished shader.
 - `minecraft-game-feel`: wind-up, hit-stop, knockback, camera and animation timing for the same ability.
 - `minecraft-sound-design`: the sound that goes with each effect.
 - `minecraft-art-styles`: which particle shapes and colors belong to the mod's chosen style.
+- `minecraft-terms-vfx`: exact words with ticks and counts for an effect prompt.

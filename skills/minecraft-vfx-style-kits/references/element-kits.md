@@ -27,7 +27,7 @@ Light: FB
 | Sprite | Size | Frames | Holds |
 |---|---|---|---|
 | `fire_lick` (`examples/particles/fire_lick.grid`) | 8x8 | 6 | 2,2,3,2,2,3 |
-| `ember` (`minecraft-pixel-art/examples/ember.grid`) | 8x8 | 4 | 2,2,3,4 |
+| `ember` (`../minecraft-pixel-art/examples/ember.grid`) | 8x8 | 4 | 2,2,3,4 |
 | `fire_burst` (lopsided, flame tongues on top, smoke shoulders) | 16x16 | 6 | 1,1,2,2,3,3 |
 | `char_smoke` (dark, lumpy) | 8x8 | 5 | 3,3,3,4,4 |
 
@@ -54,7 +54,7 @@ Light: WL (ice reflects, it doesn't glow; a 1-px glint frame is enough)
 | Sprite | Size | Frames | Holds |
 |---|---|---|---|
 | `ice_shard` (`examples/particles/ice_shard.grid`) | 8x8 | 4 | 2,1,2,3 |
-| `snowflake` (`minecraft-ability-vfx/examples/particles/snowflake.grid`) | 8x8 | 3 | 4 each |
+| `snowflake` (`../minecraft-ability-vfx/examples/particles/snowflake.grid`) | 8x8 | 3 | 4 each |
 | `frost_burst` (spiky, flat bottom, facets) | 16x16 | 4 | 1,2,3,4 |
 | `frost_patch` (ground decal, crystals at edges) | 16x16 | 3 | 2,2, hold 60 |
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Worldgen & Building Terms"
+  short_description: "Precise words for terrain, structures and builds"
+  default_prompt: "Use $minecraft-terms-worldgen-building to turn my vague structure or biome idea into a precise prompt."

@@ -1,6 +1,6 @@
 ---
 name: minecraft-container-screens
-description: Use when building or restyling a Minecraft container or machine screen (AbstractContainerScreen / HandledScreen) - chests, machines, furnaces, crafting stations, backpacks - on Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1 or MCreator. Covers background sheets, nine-slice frames, the 18px slot grid, player inventory placement, progress arrows and flames, fluid and energy gauges, tabs, buttons and toggles, side configuration, recipe-book style panels, labels, 1.20.2+ GUI sprites vs older blit, and JEI/EMI/REI friendliness, with variants per art style. Replaces the AI "dark panel + neon border + fill bar" machine screen.
+description: "Minecraft container and machine screens (AbstractContainerScreen, HandledScreen): chests, furnaces, crafting stations, backpacks. 18px slot grid, nine-slice frames, progress arrows, fluid and energy gauges, tabs, buttons, side configuration, JEI/EMI/REI."
 ---
 
 # Container and machine screens, the hand-made way
@@ -196,3 +196,7 @@ Construction rules per style and the AI version of each style to avoid are in
 - [ ] Fits 480x270 at GUI scale 4 including tabs; no blur/dim of your own.
 - [ ] One art style used on every part; same grid as vanilla.
 - [ ] `texture_lint.py` passes on every GUI PNG; placeholders named to the user.
+
+## See also
+
+- `minecraft-terms-gui-hud`: exact words for slots, widget states and layout.

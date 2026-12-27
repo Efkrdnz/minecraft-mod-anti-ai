@@ -4,7 +4,7 @@ Signatures move between versions. Before you paste anything, go to definition on
 `GuiGraphics` / `DrawContext` and on the vanilla furnace screen in your workspace
 and copy what that version does. These notes say where to look and what changes.
 
-General sprite/nine-slice API notes are in `minecraft-gui-hud/references/loader-apis.md`;
+General sprite/nine-slice API notes are in `../minecraft-gui-hud/references/loader-apis.md`;
 this file covers only what container screens need.
 
 ## What changes between versions (rendering)

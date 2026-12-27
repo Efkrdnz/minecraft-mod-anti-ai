@@ -96,7 +96,7 @@ the player waits too long.
 ---
 
 ## 4. Stacks, charges and ammo on a slot
-- Up to 5: pips under the slot (`minecraft-gui-hud/examples/grids/charge_pip.grid`,
+- Up to 5: pips under the slot (`../minecraft-gui-hud/examples/grids/charge_pip.grid`,
   3x3 on a 4px pitch).
 - More: a number in the item-count spot (bottom-right, white, shadow).
 - The next charge recharging: the cooldown overlay on the slot, while the pips

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Mob and Boss Terms"
+  short_description: "Precise words for mob design, AI and boss fights"
+  default_prompt: "Use $minecraft-terms-mobs-bosses to turn my mob or boss idea into a precise prompt with tick, block and count values."

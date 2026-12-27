@@ -1,6 +1,6 @@
 ---
 name: minecraft-anti-ai-style
-description: Use for ANY Minecraft mod work (Forge, NeoForge, Fabric, Quilt, MCreator; any version) that adds or changes something the player sees or reads - GUIs, HUD overlays, abilities, spells, particles, projectiles, textures, item names, tooltips, chat messages. Sets the house style that keeps the mod from looking AI-generated and routes to the detailed skills.
+description: "Read first for ANY Minecraft mod work (Forge, NeoForge, Fabric, Quilt, MCreator) that changes what the player sees, hears or reads: GUI, HUD, abilities, particles, textures, mobs, names, tooltips, chat. House style against the AI-made look; routes to the other skills."
 ---
 
 # Minecraft anti-AI style (read first)
@@ -27,6 +27,33 @@ choices and what a human modder does instead. The other skills in this set go de
 | Structures, ores, features, biomes, dimensions, loot | `minecraft-worldgen-structures` |
 | Names, lang files, lore, chat/action bar messages | `minecraft-content-voice` |
 | Reviewing a finished feature or a whole mod | `minecraft-ai-tells-audit` |
+
+## Turn vague words into exact terms
+
+"Epic", "cool", "polished" and "more detailed" pull every AI to the same look. Before you
+build, swap them for professional terms with numbers. If the request is vague, read
+`references/top-terms.md` (50 terms) or the vocabulary skill of the area, rewrite the
+request in two or three lines, show it to the user once, and build from it. Do not quiz
+the user term by term.
+
+| Area | Vocabulary skill |
+|---|---|
+| Particles, projectiles, beams, impacts, screen effects | `minecraft-terms-vfx` |
+| Pixel art, item, block and armor textures | `minecraft-terms-textures` |
+| Player, mob, item and block animation | `minecraft-terms-animation` |
+| Models, UV, render types, light, shaders | `minecraft-terms-models-rendering` |
+| Screens, HUD, menus, tooltips, UX | `minecraft-terms-gui-hud` |
+| Hits, timing, camera, dodges, movement | `minecraft-terms-combat-feel` |
+| Effects, ambience, music, mixing | `minecraft-terms-sound` |
+| Terrain, biomes, structures, building style | `minecraft-terms-worldgen-building` |
+| Creature design, mob AI, boss fights | `minecraft-terms-mobs-bosses` |
+| Balance, progression, content scope, code quality | `minecraft-terms-systems-code` |
+
+These hold the words. The skills in the first table hold the procedure: use both.
+
+If a skill in the tables did not load by itself, read `../<skill-name>/SKILL.md`. Paths in
+these skills start at the skill's own folder, not at the mod project. Where `python` is
+not found, use `python3` (macOS, Linux) or `py` (Windows).
 
 ## The core rule
 

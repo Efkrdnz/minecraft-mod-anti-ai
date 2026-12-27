@@ -1,6 +1,6 @@
 ---
 name: minecraft-worldgen-structures
-description: Use when a Minecraft mod (Forge, NeoForge, Fabric, MCreator; 1.20.1, 1.21.x) adds anything that generates in the world - structures (jigsaw, template pools, structure sets, processor lists, structure NBT), custom ores and their configured/placed features, surface decorations, biome modifiers, custom biomes, dimensions and dimension types, or chest/archaeology loot for those places. Stops the AI look (perfect one-block boxes, floating or buried buildings, structures every 200 blocks, glowing ore everywhere, diamond chests, "Ancient Temple") and gives version and loader notes.
+description: "Minecraft mod world generation: structures (jigsaw, template pools, processors, NBT), ores, configured and placed features, decorations, biome modifiers, custom biomes, dimensions, chest and archaeology loot. No floating boxes or glowing ore everywhere."
 ---
 
 # World generation that looks like it belongs
@@ -157,3 +157,7 @@ anything bigger, add the JSON files above to the workspace's data pack folder
 - [ ] Folder names, field names and jigsaw size match the target version.
 - [ ] Plain names in the lang file.
 - [ ] `worldgen_lint.py` shows no errors; warnings are explained or fixed.
+
+## See also
+
+- `minecraft-terms-worldgen-building`: exact words for terrain, structures, building style and landmarks.

@@ -2,7 +2,7 @@
 
 Basic registration of a simple sprite particle (`SimpleParticleType`,
 `registerSpriteSet`, `TextureSheetParticle`, `setSpriteFromAge`) is in
-`minecraft-ability-vfx/references/particle-recipes.md`. This file adds what the kits
+`../minecraft-ability-vfx/references/particle-recipes.md`. This file adds what the kits
 need on top of that, for **Forge 1.20.1**, **NeoForge 1.21.1** and **Fabric 1.21.1**:
 
 1. particles with options (tint color, yaw/roll for slashes and sprays, size step)

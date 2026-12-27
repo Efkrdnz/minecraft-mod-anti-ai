@@ -23,7 +23,7 @@ F3+F4 game mode switcher: hold, cycle, release, no extra confirmation.
 **Hand-made**
 - **Sectors are sprites**, drawn per position (top, right, bottom, left, and the
   four diagonals for 8). Light stays top-left in every sector, so do not rotate
-  one sprite around the circle (see `minecraft-gui-hud/examples/grids/wheel_sector_top.grid`).
+  one sprite around the circle (see `../minecraft-gui-hud/examples/grids/wheel_sector_top.grid`).
 - If you must rotate, only by 90 degrees (stays on the pixel grid, but the light
   turns with it). Any other angle blurs and shimmers.
 - **Selected sector = a different sprite** (light outline, like a highlighted
@@ -39,8 +39,8 @@ F3+F4 game mode switcher: hold, cycle, release, no extra confirmation.
   Keep the selection when the mouse stops.
 - **Open/close** instantly. A 2-frame open (half-size drawn sprite set, then
   full) is the most motion it needs.
-- **Size**: 64x64 (4 sectors) to 96x96 (8), so it fits at GUI scale 4 in an
-  854x480 window (scaled height 120).
+- **Size**: 64x64 (4 sectors) to 96x96 (8), so it fits the smallest
+  scaled screen vanilla allows (320x240) with room for labels.
 - **Implementation**: a `Screen` that is not a pause screen, with the background
   drawing turned off (override `renderBackground` to do nothing on 1.20.2+, so
   the world stays visible without blur/dim), closed on key release. See

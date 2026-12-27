@@ -171,7 +171,7 @@ Shape language: seeds, petals, leaves, spores, vines. Drift, flutter, sink.
 | Sprite | Size | Frames | Holds | Light |
 |---|---|---|---|---|
 | `spore` (`examples/particles/nature_spore.grid`) | 8x8 | 4 | 3,3,3,4 | WL |
-| `leaf` (3 tumble frames, see `minecraft-ability-vfx/examples/particles/leaf.grid`) | 8x8 | 3 | 3 each, loop | WL |
+| `leaf` (3 tumble frames, see `../minecraft-ability-vfx/examples/particles/leaf.grid`) | 8x8 | 3 | 3 each, loop | WL |
 | `petal` (2-3 px) | 8x8 | 3 | 3 each | WL |
 | `vine_burst` (roots pushing up from the ground) | 16x16 | 6 | 1,1,2,2,4,4 | WL |
 | `bloom` (one flower opening, then shedding) | 8x8 | 5 | 2,2,3,4,4 | WL |

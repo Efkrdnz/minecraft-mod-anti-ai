@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
-  <b>Claude Code skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  17 skills · 12 drawn art styles · before and after previews for every skill<br>
+  <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
+  27 skills · 779 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
 <p align="center">
   <a href="#see-the-difference">See the difference</a> ·
+  <a href="#the-right-words">The right words</a> ·
   <a href="#install">Install</a> ·
   <a href="#all-skills">All skills</a> ·
   <a href="#tools">Tools</a>
@@ -26,11 +27,11 @@ sprite particles; small hue-shifted pixel art; real timing and sound; plain
 vanilla-style wording.
 
 > **TR:** Yapay zekânın yaptığı Minecraft modlarını "yapay zekâ yapmış" gibi
-> göstermeyen Claude Code skill seti. Siyah kutu + renkli çerçeve overlay'ler,
+> göstermeyen Claude Code ve Codex skill seti. Siyah kutu + renkli çerçeve overlay'ler,
 > 360 partikülden halkalar, her şeye shader ve "✦ Ethereal Blade ✦" isimler
 > yerine: dokulu, vanilla tarzı GUI; elle çizilmiş sprite efektler; az renkli
-> piksel art; sade isimler. 17 skill, 12 hazır sanat stili ve her skill için
-> önce/sonra önizlemesi.
+> piksel art; sade isimler. 27 skill, 12 hazır sanat stili ve prompt'a eklenince
+> sonucu iyileştiren 779 modlama terimi (Türkçe karşılıklarıyla).
 
 ## See the difference
 
@@ -147,28 +148,103 @@ A review pass with a grep script and checklist before you call a feature done. S
 
 The always-on rules and the 10 tells. It sends the model to the right skill. Skill: [`minecraft-anti-ai-style`](skills/minecraft-anti-ai-style/SKILL.md)
 
+## The right words
+
+Ten of the skills are vocabularies. An AI asked for something "epic" gives everyone the
+same thing. The word a professional would use, with a number behind it, gives a decision.
+
+| Instead of | Say |
+|---|---|
+| "Make the hammer smash more impactful." | "8 ticks **startup**, 1 **active**, 12 **recovery**. On hit: 2 ticks of **hit-stop** for attacker and target, one **radial falloff** knockback, Y at most 0.35. On a miss: ground thud only." |
+| "Make a cool void sword texture." | "**Silhouette** first. Dark metal in 3 **planes**, **hue-shifted** ramp, **selective outline**, one 3 px **accent** in the guard. No **pillow shading**, no halo." |
+| "Add a natural looking ruin." | "**Massing** in 2 volumes, `beard_thin`, **ruin logic**: roof gone first, walls step down 6 to 1, rubble slope inside. Mossy blocks in **clusters** of 3 to 7 at the base." |
+
+Every entry has the meaning, what changes on screen, a prompt line to paste, the real class
+or JSON field per loader, when the term makes things worse, and the Turkish wording.
+Start with [the 50 terms that change the most](skills/minecraft-anti-ai-style/references/top-terms.md)
+or look through [all 779 terms](docs/TERMS.md). You can paste the lines into any AI, or
+let the skills rewrite your request for you.
+
 ## Install
 
-**As personal skills** (all projects):
+The skills use the open [Agent Skills](https://agentskills.io/specification) format, so
+the same folders work in Claude Code and in Codex. Only the folder you copy them to differs.
+
+| | All your projects | One mod project |
+|---|---|---|
+| **Claude Code** | `~/.claude/skills/` | `<mod>/.claude/skills/` |
+| **Codex** | `~/.agents/skills/` | `<mod>/.agents/skills/` |
+
+On Windows, `~` is your user folder (`%USERPROFILE%`). Copy all the skill folders, since
+they use each other's scripts and references.
+
+### Claude Code
+
 ```bash
 git clone https://github.com/Efkrdnz/minecraft-mod-anti-ai.git
+mkdir -p ~/.claude/skills
 cp -r minecraft-mod-anti-ai/skills/* ~/.claude/skills/
 ```
-On Windows: copy the folders in `skills\` to `%USERPROFILE%\.claude\skills\`.
 
-**For one mod project**: copy `skills/*` into `<mod>/.claude/skills/`.
+Windows PowerShell:
 
-**As a Claude Code plugin**: this repo has a `.claude-plugin/plugin.json`, so you
-can add it through a plugin marketplace that points at this repo.
+```powershell
+git clone https://github.com/Efkrdnz/minecraft-mod-anti-ai.git
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force minecraft-mod-anti-ai\skills\* "$HOME\.claude\skills\"
+```
 
-Then just work as usual. Claude loads the matching skill when you ask for a GUI,
-an ability, a texture or item names. You can also ask directly:
-"run the minecraft-ai-tells-audit skill on this mod".
+The repo also has a `.claude-plugin/plugin.json`, so a plugin marketplace can list it.
+
+### Codex
+
+```bash
+git clone https://github.com/Efkrdnz/minecraft-mod-anti-ai.git
+mkdir -p ~/.agents/skills
+cp -r minecraft-mod-anti-ai/skills/* ~/.agents/skills/
+```
+
+Windows PowerShell:
+
+```powershell
+git clone https://github.com/Efkrdnz/minecraft-mod-anti-ai.git
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Copy-Item -Recurse -Force minecraft-mod-anti-ai\skills\* "$HOME\.agents\skills\"
+```
+
+Run `/skills` to see them. If they are missing, restart Codex.
+
+Since version 0.176.0 the Codex CLI starts with only the skill names, not the
+descriptions, so it can miss a skill that fits. Do one of these:
+
+- Put this line in your mod's `AGENTS.md` (works in every version):
+  `For any Minecraft mod work, use the minecraft-anti-ai-style skill first and follow its table.`
+- Or turn the descriptions back on in `~/.codex/config.toml`, then restart Codex:
+
+  ```toml
+  [features]
+  omit_skill_descriptions = false
+  ```
+
+Checked on 27 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 27
+skills from these folders.
+
+Sources: [Codex skills](https://learn.chatgpt.com/docs/build-skills),
+[Claude Code skills](https://code.claude.com/docs/en/skills).
+
+### Using them
+
+Work as usual. The matching skill loads when you ask for a GUI, an ability, a texture or
+item names. To pick one yourself, type `/minecraft-ai-tells-audit` in Claude Code or
+`$minecraft-ai-tells-audit` in Codex, or just ask: "use the minecraft-ai-tells-audit
+skill on this mod".
 
 ## All skills
 
 Start with `minecraft-anti-ai-style` (always on) and `minecraft-art-styles` (pick the
 mod's look). The rest load by themselves when the work matches.
+
+### Making things
 
 | Skill | Use it for | Before / after |
 |---|---|---|
@@ -190,6 +266,21 @@ mod's look). The rest load by themselves when the work matches.
 | [`minecraft-content-voice`](skills/minecraft-content-voice/SKILL.md) | Names, lang files, tooltips, lore, chat/action bar, mod pages. | [preview](skills/minecraft-content-voice/preview/before_after.png) |
 | [`minecraft-ai-tells-audit`](skills/minecraft-ai-tells-audit/SKILL.md) | Review pass before calling a feature done. Grep script + checklist. | [preview](skills/minecraft-ai-tells-audit/preview/before_after.png) |
 
+### Finding the words
+
+| Skill | Terms for |
+|---|---|
+| [`minecraft-terms-vfx`](skills/minecraft-terms-vfx/SKILL.md) | Particles, projectiles, beams, trails, auras, impacts, screen effects. |
+| [`minecraft-terms-textures`](skills/minecraft-terms-textures/SKILL.md) | Pixel art, color, light, materials, items, blocks, armor, `.mcmeta`. |
+| [`minecraft-terms-animation`](skills/minecraft-terms-animation/SKILL.md) | Poses, timing, walk cycles, blending, GeckoLib, PlayerAnimator, vanilla keyframes. |
+| [`minecraft-terms-models-rendering`](skills/minecraft-terms-models-rendering/SKILL.md) | Model form, Blockbench, UV, render types, light, block entity renderers, shaders. |
+| [`minecraft-terms-gui-hud`](skills/minecraft-terms-gui-hud/SKILL.md) | Panels, HUD elements, screens, tooltips, usability. |
+| [`minecraft-terms-combat-feel`](skills/minecraft-terms-combat-feel/SKILL.md) | Hit feedback, timing, camera, input, defense, movement, networking of abilities. |
+| [`minecraft-terms-sound`](skills/minecraft-terms-sound/SKILL.md) | Sound layers, variation, range, mixing, ambience, music. |
+| [`minecraft-terms-worldgen-building`](skills/minecraft-terms-worldgen-building/SKILL.md) | Terrain, biomes, structures, building style, level design. |
+| [`minecraft-terms-mobs-bosses`](skills/minecraft-terms-mobs-bosses/SKILL.md) | Creature design, mob AI, readable attacks, boss fights, spawning. |
+| [`minecraft-terms-systems-code`](skills/minecraft-terms-systems-code/SKILL.md) | Balance, progression, economy, mod architecture, code quality. |
+
 ## Tools
 
 - `skills/minecraft-pixel-art/scripts/pixelgrid.py`: write pixel art as an ASCII grid
@@ -207,17 +298,22 @@ mod's look). The rest load by themselves when the work matches.
   missing subtitles and other common mistakes.
 - `skills/minecraft-worldgen-structures/scripts/worldgen_lint.py`: checks structure
   NBT and worldgen JSON for common mistakes.
-- `skills/minecraft-ai-tells-audit/scripts/find_tells.sh`: greps a mod's source and
+- `skills/minecraft-ai-tells-audit/scripts/find_tells.py`: searches a mod's source and
   lang files for AI-look patterns (fill-only GUIs, sine pulsing, 360-degree
   particle loops, shaders, chat spam, hype words, emoji).
 
-Python scripts need Pillow: `python -m pip install pillow`.
+- `tools/check_skills.py`: checks every skill against the shared Agent Skills format
+  (names, descriptions, links, sizes), for anyone who edits or adds a skill.
+- `tools/make_term_index.py`: rebuilds [docs/TERMS.md](docs/TERMS.md) from the term entries.
+
+The image scripts need Pillow: `python -m pip install pillow`.
 
 ## Version facts
 
 Loader and version API details were checked against primary sources; see
-[VERIFIED_FACTS.md](VERIFIED_FACTS.md). Claims that could not be confirmed keep a
-"verify" note in the skill file.
+[VERIFIED_FACTS.md](VERIFIED_FACTS.md). Each `minecraft-terms-` skill lists its own sources
+and open points in `references/sources.md`. Claims that could not be confirmed keep a
+"verify" note. Numbers in the prompt lines are starting points to tune in game.
 
 ## Philosophy
 

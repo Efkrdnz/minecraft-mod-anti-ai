@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft model and rendering terms"
+  short_description: "Precise words for models, UV, light and rendering"
+  default_prompt: "Use $minecraft-terms-models-rendering to rewrite my model or rendering request with the right terms and concrete values, then build it."

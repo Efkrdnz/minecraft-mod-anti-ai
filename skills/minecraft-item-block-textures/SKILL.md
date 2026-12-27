@@ -1,6 +1,6 @@
 ---
 name: minecraft-item-block-textures
-description: Use when a Minecraft mod (any loader or version) needs item or block textures - ingots, gems, tools, weapons, armor icons, food, ores, stone, planks, bricks, machines, crystals, animated or glowing blocks - or their item model, block model or blockstate JSON. Gives material recipes, hue-shifted ramps, outline and silhouette rules, seamless tiling, ores on vanilla stone and deepslate, tool and tier families, .mcmeta animation and sparing emissive layers, so textures look hand-drawn instead of noise-filled, gradient-shaded or recolored.
+description: "Minecraft item and block textures and their model or blockstate JSON: ingots, gems, tools, weapons, armor icons, food, ores, stone, planks, bricks, machines, crystals, animated or glowing blocks. Material recipes, tiers, seamless tiling, .mcmeta."
 ---
 
 # Item and block textures, the hand-made way
@@ -117,7 +117,7 @@ glowing block; `examples/before-after/compare.png` shows all of them side by sid
 - `scripts/ramp_check.py`: step contrast, hue shift direction, ramp length.
 - `scripts/tile_check.py`: seams on the wrap, lone specks that repeat, noise, flat
   fills; writes 3x3 tiled previews.
-- Uses `minecraft-pixel-art/scripts/pixelgrid.py` and `texture_lint.py` (not copied).
+- Uses `../minecraft-pixel-art/scripts/pixelgrid.py` and `texture_lint.py` (not copied).
 
 ## Checklist (before calling textures done)
 
@@ -139,3 +139,7 @@ glowing block; `examples/before-after/compare.png` shows all of them side by sid
       or translucent blocks.
 - [ ] `texture_lint.py` passes, or each warning is explained.
 - [ ] User told which textures are AI placeholders.
+
+## See also
+
+- `minecraft-terms-textures` and `minecraft-terms-models-rendering`: exact words for textures, models, UV and render types.

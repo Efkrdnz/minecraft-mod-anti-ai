@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft combat feel terms"
+  short_description: "Precise words for hits, timing, camera and dodges"
+  default_prompt: "Use $minecraft-terms-combat-feel to rewrite my ability request with exact timing, impact and movement terms, then list the numbers in ticks."

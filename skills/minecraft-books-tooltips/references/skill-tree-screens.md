@@ -27,7 +27,7 @@
 ### Nodes
 - A **drawn frame** per node with a 16x16 icon inside; state by sprite swap:
   locked (sunken, dark), available (raised), unlocked (raised, colored). Ready to
-  use: `minecraft-gui-hud/examples/grids/skill_node.grid` (22x22, 3 frames).
+  use: `../minecraft-gui-hud/examples/grids/skill_node.grid` (22x22, 3 frames).
 - Node shape can follow the advancement frames: square for normal skills, rounded
   for major ones, spiky for ultimates.
 - Icons: drawn 16x16 ability icons (see `minecraft-ability-vfx` and
@@ -46,7 +46,7 @@
 - **No text on the tree itself** except maybe the tree name on the frame title
   at (8, 6) in `0x404040`, like a container.
 - Node info in a **vanilla tooltip** on hover: name (one accent color), one gray
-  line on what it does, one dark-gray line for cost or requirement. Same
+  line on what it does, one gray line for cost or requirement. Same
   length rules as item tooltips.
 - Skill points: a small number next to a drawn point icon in a corner of the
   frame, not "Skill Points: 3/10".
