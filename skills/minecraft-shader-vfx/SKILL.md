@@ -82,10 +82,12 @@ python scripts/shader_preview.py src/main/resources/assets/<modid>/shaders/core/
 | `java/common/` | corner maths and timelines, no Minecraft classes |
 | `java/client/` | `VfxShaders` (the list), render types, one class per family |
 | `java/mc-1.20.1/`, `java/mc-1.21.1/` | the vertex and model calls that differ. Take one |
+| `java/geckolib-1.20.1/`, `java/geckolib-1.21.1/` | dissolve and overlays on GeckoLib mobs. **Only if the mod depends on GeckoLib**, they do not compile without it |
+| `java/samples/` | `SampleShapes`, to try the five shapes of `references/uneven.md`. Not for a finished mod |
 | `java/forge-1.20.1/`, `java/neoforge-1.21.1/`, `java/fabric-1.21.1/` | registration and hooks. Take one |
 
-All in package `com.example.examplemod.vfx`, Mojang names. Delete from `VfxShaders` what you do not ship, because a listed program with
-no file stops the game at start. Loading, render types, shader packs, errors, MCreator: `references/pipeline.md` links the
+All in package `com.example.examplemod.vfx`, Mojang names. Delete from `VfxShaders` what you do not ship: a listed program with
+no file is logged as an error at every start. Loading, render types, shader packs, errors, MCreator: `references/pipeline.md` links the
 details (`references/pipeline-loading.md`, `references/pipeline-render-types.md`, `references/pipeline-shader-packs.md`,
 `references/pipeline-errors.md`, `references/pipeline-mcreator.md`).
 

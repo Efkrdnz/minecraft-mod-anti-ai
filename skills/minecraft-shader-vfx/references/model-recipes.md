@@ -64,7 +64,8 @@ because 0 is the first and brightest frame. `hurtTime` starts at 10 (verify if a
 ## 3. Frost: `entity_frost`
 
 `extra` = amount of snow 0..255 (200 looks like settled snow, 0 like glass ice). Hold progress at 0.45 to 0.7.
-The loader classes in `java/` show it on the vanilla zombie, driven by `getPercentFrozen()`, 12 steps.
+`layers` in the loader classes is an example on the vanilla zombie, driven by `getPercentFrozen()`, 12 steps. It is not switched on.
+With a shader pack a layer needs its baked pictures; without them `FxBaked.exists` skips the pass.
 
 - `worldUp` needs world axes. The shared vertex shader gets them right in both versions.
 - Add nothing blue around the mob. Two snowflake particles a second and slower animation do the rest.

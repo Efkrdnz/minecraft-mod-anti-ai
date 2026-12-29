@@ -57,7 +57,7 @@ if (ZoneFx.usable("aura_flame")) {
     ZoneFx.draw("aura_flame", ZoneFx.standing("aura_flame"), stack, buffers, camera, feet, 0f, ramp,
             out -> ZoneMeshes.aura(out, seed, player.yBodyRot, strength, dir));
 } else if (strength > 0.5f) {
-    ZoneFx.drawSheet(sheet("aura_flame"), stack, buffers, camera, feet, 0f,
+    ZoneFx.drawSheet(ZoneFx.sheet("aura_flame"), stack, buffers, camera, feet, 0f,
             out -> ZoneMeshes.aura(ZoneSheets.cells(out, "aura_flame", ZoneSheets.auraColumn(age)), 0,
                     player.yBodyRot, 1f, dir));
 }

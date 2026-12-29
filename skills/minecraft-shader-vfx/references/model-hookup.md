@@ -5,7 +5,7 @@
 `Fx` (list of shaders), `FxColor`, `FxRenderTypes`, `FxBaked`, `VfxShaders` and `ShaderPacks` are always needed. Then per effect:
 `OvertakeLayer` + `FxParts` (flash, frost, burn, shadow), `DissolveLayer` + `FxParts`, `GeoOvertakeLayer`, `GeoDissolvingRenderer`,
 `FxItemRenderer` + `SpriteQuads`, `VeinBlockRenderer`, `AbilityIcon`, `FxBufferSource` + `DissolveOthers`.
-Delete the enum rows you do not use, or registration looks for their files.
+Delete the enum rows you do not use, or the log reports their missing files at every start.
 
 ## Per loader
 
@@ -47,6 +47,7 @@ NeoForge and Forge: `accesstransformer.cfg` in the loader's folder, to put into 
 
 ## GeckoLib 4
 
+- Classes: `java/geckolib-1.20.1/` or `java/geckolib-1.21.1/`. Copy them only into a mod that depends on GeckoLib.
 - Texture and texels work as on vanilla models: `getTextureResource(animatable)`.
 - 1.20.1 has `core.animatable.GeoAnimatable` and `core.object.Color` and passes four floats, 1.21.1 drops `core` and passes one int.
 - `reRender` keeps the pose, so a layer lands exactly on the model.

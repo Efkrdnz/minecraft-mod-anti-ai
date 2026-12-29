@@ -107,6 +107,20 @@ public final class ZoneMeshes {
         }
     }
 
+    /** Plate nearest to a yaw (from the wearer to the attacker), both in Minecraft's degrees. */
+    public static int plateToward(float bodyYaw, float yaw) {
+        int best = 0;
+        float least = 999f;
+        for (int i = 0; i < PLATES.length - 1; i++) {                // the last one lies above the head
+            float d = Math.abs((((yaw - bodyYaw - PLATES[i][0]) % 360f) + 540f) % 360f - 180f);
+            if (d < least) {
+                least = d;
+                best = i;
+            }
+        }
+        return best;
+    }
+
     // ------------------------------------------------------------------ 2. shell (dome, domain)
     /**
      * Upper half of a cube blown up to a sphere: no poles, near-square texels everywhere, and few

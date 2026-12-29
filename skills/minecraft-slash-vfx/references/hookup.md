@@ -42,7 +42,7 @@ Without it the shaders never load.
 **Only the slash, none of the other shaders?** From the Java of `minecraft-shader-vfx` take just `VfxShaders`, `VfxShaderSetup` and
 `VfxShaderEvents` (Fabric: `VfxShadersFabric`), and cut them down:
 
-- `VfxShaders`: only the two lines above in the static block. A listed program with no file stops the game at start.
+- `VfxShaders`: only the two lines above in the static block. A listed program with no file is an error in the log at every start.
 - `VfxShaderSetup.addBatches()`: empty.
 - `init`: delete every listener that names `ScreenFx`, and on Forge the `VIEW` field. Keep `addBatches()` and the shader registration.
 
@@ -68,11 +68,50 @@ Later versions rewrite the shader and render type code: see the pipeline notes o
 
 ## Starting it
 
-- **Weapon**: in the item's `use`, or from your own attack key packet, on the server only, after the cooldown check.
-- **Replace the vanilla swing**: cancel or accept the normal hit as well, or targets are hit twice.
+- **Weapon, right click**: in the item's `use`, on the server only, after the cooldown check.
+- **Weapon, left click**: see below.
 - **Mob**: from the attack goal, on the tick where the animation's arm moves. `SlashAttack.swing(this, SlashLook.CLAW, damage)`.
 - **MCreator**: a procedure with a custom code block, server side: `if (entity instanceof LivingEntity e) SlashAttack.swing(e, SlashLook.LEVEL, 7f);`.
   Keep the classes in a package of your own, outside the generated one.
+
+### Left click as the slash
+
+Forge 1.20.1 and NeoForge 1.21.1, in the item class. The server hears of every arm swing, so no packet is needed:
+
+```java
+    private static final int GAP = 10;                                      // ticks between two swings
+    private static final Map<UUID, Long> LAST = new HashMap<>();            // server thread only
+
+    @Override
+    public boolean onEntitySwing(ItemStack stack, LivingEntity entity) {    // NeoForge: a third argument, InteractionHand hand
+        if (entity instanceof Player player && !player.level().isClientSide && player.getMainHandItem() == stack) {
+            long now = player.level().getGameTime();
+            Long last = LAST.get(player.getUUID());
+            if (last == null || now < last || now - last >= GAP) {
+                LAST.put(player.getUUID(), now);
+                SlashAttack.swing(player, SlashLook.LEVEL, 7.0f);
+            }
+        }
+        return false;                                                       // false: the arm still moves
+    }
+
+    @Override
+    public boolean onLeftClickEntity(ItemStack stack, Player player, Entity target) {
+        return true;                                                        // no vanilla hit: the slash has its own
+    }
+```
+
+- **The gap is needed.** While the button is held on a block the arm swings again and again.
+- **`use` must return `consume`, not `success` or `sidedSuccess`.** Success swings the arm, and that starts another slash.
+- **Off hand**: the check above compares the main hand stack. Keep it, or a torch placed with the other hand cuts too.
+- **Fabric 1.21.1** has neither method. Use `ClientPreAttackCallback.EVENT` on the client: with the weapon in the main hand and `clickCount > 0`,
+  swing the arm, send your own packet and return true, which also stops the vanilla hit. The server checks the item and the gap again.
+- Mining with the weapon still works on Forge and NeoForge. Return false from `canAttackBlock` if it should not.
+
+### Slow motion and pauses
+
+`ServerVfx` and `SlashAttack` count server ticks. If a mod slows only the client's effects, the hits and the impact line keep normal time and
+come too early for the picture: slow the server as well (1.21.1: `/tick rate`), or do not slow this effect.
 
 ## Check list for the first run in the game
 

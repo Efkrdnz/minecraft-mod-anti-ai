@@ -259,7 +259,7 @@ def main():
     mc.INCLUDE_DIRS += a.include
     pictures = [p for p in a.paths if os.path.splitext(p)[1].lower() in (".png", ".gif")]
     rest = [p for p in a.paths if p not in pictures]
-    worst = count = failed = 0
+    worst = count = failed = skipped = 0
     for path in pictures:
         frames = load_picture(path)
         h, w = frames[0].shape[:2]
@@ -291,7 +291,12 @@ def main():
                              % (100 * share, e.grid[0], e.grid[1]))
             else:
                 res = measure([e.flat(t) for t in times], *e.grid)
-            if res is None:
+            if res is None and not e.prog.settings:
+                print("skip %s\n     nothing is drawn, and there is no %s.preview.json that sets its data: NOT checked"
+                      % (os.path.relpath(path), e.prog.name))
+                skipped += 1
+                level = 1
+            elif res is None:
                 print("FAIL %s\n     FAIL  nothing is drawn. Set its uniforms in the preview JSON" % os.path.relpath(path))
                 level = 2
             else:
@@ -306,7 +311,7 @@ def main():
     if not count:
         print("nothing to check")
         return 2
-    print("%d checked, %d failed" % (count, failed))
+    print("%d checked, %d failed%s" % (count - skipped, failed, ", %d skipped" % skipped if skipped else ""))
     return 1 if worst == 2 or (a.strict and worst) else 0
 
 

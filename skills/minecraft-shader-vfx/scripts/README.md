@@ -25,6 +25,8 @@ and `projection` are replaced by stand-ins with the same function names, because
 ## NAME.preview.json
 
 Put it beside the program so everybody sees the same preview. All keys are optional.
+A mod does not have to ship these files. For a program without one the tools take the file of the same name from this skill or a skill
+beside it, with the mod's own textures where they exist. If there is none and nothing is drawn, `style_lint.py` says `skip`: that program was not checked.
 
 ```json
 {

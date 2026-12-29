@@ -6,6 +6,21 @@ shaders, the geometry for them, and one recipe per effect.
 
 Look at `preview/zone_effects.gif` first, then at `preview/zones.png`.
 
+**In code:** `java/client/ZoneRecipes.java` has one method per recipe with its timing, the ground lookup (`GroundScan`) and both draw
+paths. Start there: `ZoneRecipes.rift(key, 0, 200, middle, across, seed);` on the client when the packet arrives. The code pieces in the
+`zone-` files show the calls inside those methods.
+
+| Method | Recipe |
+|---|---|
+| `plates`, `dome` | shield. A hit: keep the `ZoneRecipes.Blow` and call `land(from)` |
+| `aura` | aura |
+| `rift`, `pool` | rift and pool |
+| `sigil`, `danger` | ground marks |
+| `domain` | domain, radius 12 |
+| `charge`, `summon` | charge-up, summon |
+
+Sizes that have a baked sheet are fixed in the code (dome 4, danger zone 4.25, domain 12). Another size needs its own sheet.
+
 ## 1. Pick the recipe
 
 | The request says | Recipe | Shaders |
@@ -128,7 +143,7 @@ lookups per pixel. Measure it on the weakest machine you support.
 
 ## 8. Build order
 
-1. Copy `ZoneMeshes`, `ZoneSheets`, `ZoneFx`, `ZoneEffects` and the two sinks of your version.
+1. Copy `ZoneMeshes`, `ZoneSheets`, `ZoneFx`, `ZoneEffects`, `ZoneRecipes`, `GroundScan` and the two sinks of your version.
 2. Copy the shaders you use and their four includes into `assets/<modid>/shaders/`. Replace `examplemod` in them.
 3. `VfxShaders` already lists `ZoneFx.NAMES`. Delete the names you do not ship.
 4. Draw `void_rift` first: one quad, easy to see.
@@ -173,6 +188,7 @@ ZoneEffects.start(key, startAge, 200, 12, (stack, buffers, camera, partialTick, 
 | `assets/examplemod/shaders/include/zone_fx.glsl` | texels from block uv, depth behind a surface, the void |
 | `java/common/ZoneMeshes.java`, `java/common/ZoneSheets.java` | all geometry, and the baked-sheet path. No Minecraft classes |
 | `java/client/ZoneFx.java`, `java/client/ZoneEffects.java` | render types and both draw paths; the running zones |
+| `java/client/ZoneRecipes.java`, `java/client/GroundScan.java` | every recipe as a method; heights of the ground |
 | `scripts/art/sigil_hook.strokes`, `scripts/draw_map.py` | the drawn map and the tool that builds it |
 | `scripts/zone_scene.py` | block scene previews, GIF, and `--bake` for the sheets |
 | `preview/zones.png`, `preview/zone_effects.gif` | how they look |

@@ -30,7 +30,7 @@ bone `3B3440 6F6470 B9AA98 F4EAD2`, moss `24402F 4B7A48 9DB95E F1F0BE`.
 | hit 5 to 11 | cracks darken and break up |
 | close 0 to 11 | the draw-in runs backwards, plates leave in a different order |
 
-Which plate: the one whose yaw is nearest to the attacker, `atan2(-dx, dz)` minus the lagged yaw.
+Which plate: the one whose yaw is nearest to the attacker, `ZoneMeshes.plateToward(laggedYaw, atan2(-dx, dz) in degrees)`.
 
 **Loop**: only a two-texel glint crosses a plate now and then. Plates do not orbit and do not bob.
 

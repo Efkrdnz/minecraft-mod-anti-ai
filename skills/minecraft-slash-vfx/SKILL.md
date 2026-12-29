@@ -65,7 +65,7 @@ SlashAttack.swing(player, SlashLook.LEVEL, 7.0f);      // picture, timing, hit t
 
 Only the picture, with your own hit test: `ServerVfx.attach(player, VfxKind.SLASH_LEVEL)`.
 
-Aiming, first person, combos, packets and latency: `references/aim-and-server.md`.
+Left click as the attack, on each loader: `references/hookup.md`. Aiming, first person, combos, packets and latency: `references/aim-and-server.md`.
 
 ## 5. Make it fit the weapon
 

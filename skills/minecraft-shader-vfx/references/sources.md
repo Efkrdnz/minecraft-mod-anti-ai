@@ -12,6 +12,8 @@ Read on 2026-12-29. Ideas and API facts only: shaders, textures and Java here ar
 | fallback sheets against the shaders | baked from them, texel for texel |
 | `ZoneMeshes.inZone` against `zone_rim`, 5 radii, 8 seeds | the same blocks, texel for texel |
 | the hash in `drawn_shape.glsl` | equals an integer model on 65,536 cells, no visible bias |
+| every method of `ZoneRecipes`, 8 seeds, 100 ticks, both draw paths, on stand-in classes | data bytes 0 to 255, sheet coordinates inside the sheet, no missing file |
+| a test mod put together by following the steps of the three VFX skills | found ten gaps, fixed on 2026-12-29. Not built against the game yet |
 | Java, three loaders | no syntax or type error between our own classes. Names looked up in loader sources and mappings |
 
 **Not checked: nothing ran in Minecraft, on a real graphics card, or with Iris, Oculus, Sodium or Embeddium.** Mojang's and the loaders'
@@ -31,7 +33,8 @@ Known exceptions: `domain_floor` reads as mirrored because it fills its square; 
    `PostChain.process`, `Axis.YP`, `renderToBuffer` with four floats on 1.20.1. The IDE shows a wrong name at once.
 7. Forge 1.20.1 `AFTER_LEVEL` and its pose stack; `RenderGuiEvent.Pre` with the HUD hidden; Fabric `END` beside Iris.
 8. Cover passes on mobs (same model drawn twice) on real cards. Vanilla does the same for its own layers.
-9. The Fabric mixins and the access lines: written from mappings, not loaded.
+9. The Fabric mixins and the access lines: written from mappings, not loaded. `register` of `CoreShaderRegistrationCallback` throws `IOException`, read in
+   the 1.21.1 source.
 10. Shade counts, frame lengths and percentages are style choices, not measured facts.
 
 ## Game and loaders

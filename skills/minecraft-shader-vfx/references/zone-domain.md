@@ -81,15 +81,16 @@ Three baked pictures for radius 12 and seed 23, all from the shaders: `domain_sk
 `domain_sky_top_r12.png` (the lid) and `domain_floor_r12.png`. The same two for `domain_shell`. Bake again for another radius.
 
 ```java
+// from tick 8 on. ground: a GroundScan of radius 13
 boolean closing = age < 32;
-ZoneMeshes.ShellEvent gone = closing ? ZoneMeshes.collapse(23, 26 - age) : ZoneMeshes.collapse(23, breakAge);
+ZoneMeshes.ShellEvent gone = closing ? ZoneMeshes.collapse(23, (32 - age) * 2 / 3) : ZoneMeshes.collapse(23, breakAge);
 int limit = closing ? 0 : 9;          // closing: patches with a step above 0 are not there yet
 for (boolean lid : new boolean[] { false, true }) {
-    ZoneFx.drawSheet(sheet(lid ? "domain_sky_top_r12" : "domain_sky_side_r12"), stack, buffers, camera, centre, castYaw,
+    ZoneFx.drawSheet(ZoneFx.sheet(lid ? "domain_sky_top_r12" : "domain_sky_side_r12"), stack, buffers, camera, centre, castYaw,
             out -> ZoneMeshes.shell(ZoneSheets.shell(out, 12f, lid, limit), 23, 12f, 10, 0.03f, 0.5f, 255, gone, true));
 }
-ZoneFx.drawSheet(sheet("domain_floor_r12"), stack, buffers, camera, centre, 0f,
-        out -> ZoneMeshes.ground(ZoneSheets.cells(out, "domain_floor_r12", 0), 12.6f, 0, 0, 0.03f, 255, 23, 96, 0,
+ZoneFx.drawSheet(ZoneFx.sheet("domain_floor_r12"), stack, buffers, camera, centre, 0f,
+        out -> ZoneMeshes.ground(ZoneSheets.cells(out, "domain_floor_r12", 0), 12f, 0, 0, 0.03f, 255, 23, 96, 0,
                 ZoneSheets.spreading(ground, 12f, spread, 23)));
 ```
 

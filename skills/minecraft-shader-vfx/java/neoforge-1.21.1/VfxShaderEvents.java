@@ -35,8 +35,8 @@ public final class VfxShaderEvents {
             try {
                 e.registerShader(new ShaderInstance(e.getResourceProvider(), VfxIds.id(name), entry.getValue()),
                         shader -> VfxShaders.loaded(name, shader));     // keep the instance the callback hands you
-            } catch (IOException ex) {
-                throw new RuntimeException("Shader " + name + " failed to load", ex);
+            } catch (IOException | RuntimeException ex) {
+                VfxShaders.failed(name, ex);              // one bad file must not close the game
             }
         }
     }

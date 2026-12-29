@@ -72,16 +72,19 @@ again with `scripts/zone_scene.py --bake`. Lift 0.03, because the vanilla type h
 and let the pool's depth write nothing, so the legs vanish into the ground, not into the drawing.
 
 ```java
+// once, when the effect starts:
+GroundScan ground = GroundScan.around(level, centre, 4);
+// every frame:
 ZoneFx.draw("void_pool", ZoneFx.flat("void_pool"), stack, buffers, camera, centre, 0f, ramp,
         out -> ZoneMeshes.ground(out, radius, (float) frac(centre.x), (float) frac(centre.z), 0.02f,
-                open, seed, Math.round(radius * 8), 0, (bx, bz) -> groundTop(bx, bz)));
+                open, seed, Math.round(radius * 8), 0, ground));
 // else, with a shader pack on:
 int col = ZoneSheets.voidColumn(open, age);
-if (col >= 0) ZoneFx.drawSheet(sheet("void_pool"), stack, buffers, camera, centre, 0f,
+if (col >= 0) ZoneFx.drawSheet(ZoneFx.sheet("void_pool"), stack, buffers, camera, centre, 0f,
         out -> ZoneMeshes.ground(ZoneSheets.cells(out, "void_pool", col), 2f, (float) frac(centre.x),
-                (float) frac(centre.z), 0.03f, open, 0, 16, 0, (bx, bz) -> groundTop(bx, bz)));
+                (float) frac(centre.z), 0.03f, open, 0, 16, 0, ground));
 ```
 
 `ground(...)` works in block columns. Pass the position inside the block (`x - floor(x)`) as `originX` and `originZ`, and
-let `groundTop(bx, bz)` look up the block at `floor(centre.x) + bx`. It returns the height relative to `centre.y`, or
-`NaN` to leave that block out. Scan the blocks once when the effect starts, not every frame. `minecraft-client-vfx` has a scanner (`DecalScanner`).
+a `GroundScan` for the heights: relative to `centre.y`, `NaN` where a wall or a drop leaves the block out. Scan once when the effect
+starts, not every frame.

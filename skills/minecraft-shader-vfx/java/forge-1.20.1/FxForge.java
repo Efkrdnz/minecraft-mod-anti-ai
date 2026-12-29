@@ -21,11 +21,15 @@ public final class FxForge {
     private FxForge() {}
 
     public static void init(IEventBus modBus) {
-        modBus.addListener(FxForge::layers);
         modBus.addListener((ModelEvent.RegisterAdditional e) -> e.register(BLADE));
     }
 
-    private static void layers(EntityRenderersEvent.AddLayers event) {
+    /**
+     * EXAMPLE, not switched on: frost on a mob that is not yours. To use it add {@code modBus.addListener(FxForge::layers);} to init.
+     * With a shader pack on it needs zombie_frost_1..4.png beside the mob's texture (scripts/bake_entity_sheets.py), and those
+     * hold Mojang's pixels: bake them for yourself, do not publish them. Without them the mob simply shows no frost then.
+     */
+    public static void layers(EntityRenderersEvent.AddLayers event) {
         LivingEntityRenderer<Zombie, HumanoidModel<Zombie>> zombie = event.getRenderer(EntityType.ZOMBIE);
         if (zombie != null) {
             zombie.addLayer(new OvertakeLayer<>(zombie, Fx.FROST, 200, z -> Math.round(z.getPercentFrozen() * 12) / 12.0F * 0.7F));

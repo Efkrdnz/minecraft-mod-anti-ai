@@ -110,7 +110,10 @@ It draws the effect with 4 seeds and reports both failures: too regular (`turns`
 | Vague prompt to exact prompt, Turkish terms | `references/prompts.md` |
 | Sources and open points | `references/sources.md` |
 
-The five example effects are short. Read the one nearest your effect before writing your own.
+The five example effects are short. Read the one nearest your effect before writing your own. They are building blocks, not
+finished effects: they take uniforms (one draw call each), are not in `VfxShaders`, and have **no baked sheet, so with a shader pack on
+they draw nothing**. To see them in the game copy `java/samples/SampleShapes.java`. For an ability that ships, move seed and age into the
+vertex colour (`references/uneven-seeds.md`, path B) and add a sheet from the frames of `scripts/shader_preview.py`.
 
 | Example | Quad | Life | What breaks the symmetry |
 |---|---|---|---|

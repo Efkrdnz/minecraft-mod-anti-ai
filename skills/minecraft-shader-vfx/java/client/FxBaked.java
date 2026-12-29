@@ -2,6 +2,9 @@ package com.example.examplemod.vfx;
 
 import java.util.function.BiFunction;
 import net.minecraft.Util;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.texture.MissingTextureAtlasSprite;
+import net.minecraft.client.renderer.texture.TextureManager;
 import net.minecraft.resources.ResourceLocation;
 
 /** Finds the frames that scripts/bake_entity_sheets.py put beside a texture. Used while a shader pack is on. */
@@ -21,6 +24,16 @@ public final class FxBaked {
     /** textures/entity/bog_walker.png + "_frost_3" gives textures/entity/bog_walker_frost_3.png */
     public static ResourceLocation beside(ResourceLocation texture, String suffix) {
         return BESIDE.apply(texture, suffix);
+    }
+
+    /**
+     * False when nobody baked this picture: skip the pass, or the mob turns magenta. The first call loads the picture and
+     * logs one warning with its name, later calls are a map lookup.
+     */
+    public static boolean exists(ResourceLocation texture) {
+        TextureManager textures = Minecraft.getInstance().getTextureManager();
+        textures.getTexture(texture);
+        return textures.getTexture(texture) != MissingTextureAtlasSprite.getTexture();
     }
 
     /** Stage 1..STAGES for a progress above zero. */

@@ -47,9 +47,10 @@ public class OvertakeLayer<T extends LivingEntity, M extends EntityModel<T>> ext
             if (p < 0.6F) pass(RenderType.entityCutoutNoCull(texture), pose, buffers, light, OverlayTexture.pack(OverlayTexture.u(p < 0.3F ? 1.0F : 0.5F), OverlayTexture.v(false)));
         } else {
             String stage = "_" + fx.name().toLowerCase(java.util.Locale.ROOT) + "_" + FxBaked.stage(p);
-            pass(RenderType.entityCutoutNoCull(FxBaked.beside(texture, stage)), pose, buffers, light, overlay);
-            if (fx == Fx.BURN) {
-                pass(RenderType.eyes(FxBaked.beside(texture, "_burn_glow_" + FxBaked.stage(p))), pose, buffers, light, OverlayTexture.NO_OVERLAY);
+            ResourceLocation baked = FxBaked.beside(texture, stage), glow = FxBaked.beside(texture, "_burn_glow_" + FxBaked.stage(p));
+            if (FxBaked.exists(baked)) pass(RenderType.entityCutoutNoCull(baked), pose, buffers, light, overlay);
+            if (fx == Fx.BURN && FxBaked.exists(glow)) {
+                pass(RenderType.eyes(glow), pose, buffers, light, OverlayTexture.NO_OVERLAY);
             }
         }
     }

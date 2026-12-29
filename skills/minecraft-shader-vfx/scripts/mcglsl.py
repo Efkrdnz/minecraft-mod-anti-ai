@@ -8,6 +8,7 @@ compiles with the machine's OpenGL driver and draws frames off screen.
 Python 3.8+. Needs: pip install moderngl numpy pillow
 """
 import ast
+import glob
 import json
 import math
 import os
@@ -222,6 +223,14 @@ def stand_in_vertex(frag_src, post, notes):
     return head + "void main() {\n    " + "\n    ".join(body) + "\n}\n"
 
 
+def lent_settings(name):
+    """NAME.preview.json in the assets of this skill or of a skill beside it, or None."""
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    tail = os.path.join("assets", "*", "shaders", "core", name + ".preview.json")
+    found = glob.glob(os.path.join(here, tail)) or sorted(glob.glob(os.path.join(os.path.dirname(here), "*", tail)))
+    return found[0] if found else None
+
+
 class Program:
     """One shader program: sources with imports resolved, JSON data, preview settings."""
 
@@ -273,6 +282,7 @@ class Program:
                 self.notes.append("vertex '%s' is a vanilla file: used a stand-in" % self.json["vertex"])
         self.inputs = inputs
         self.settings = {}
+        self.lent_dir = None
         for side in (stem + ".preview.json", os.path.join(os.path.dirname(self.fsh), self.name + ".preview.json")):
             if os.path.isfile(side):
                 try:
@@ -283,6 +293,18 @@ class Program:
                 break
         else:
             self.settings_dir = os.path.dirname(self.path)
+            lent = lent_settings(self.name)                 # a mod leaves *.preview.json out: use the skill's copy
+            if lent:
+                self.lent_dir = os.path.dirname(lent)
+                self.settings = json.loads(read(lent))      # its textures come from the mod's own folder first
+                self.notes.append("preview settings from %s" % os.path.relpath(lent))
+
+    def beside(self, path):
+        """A file named in the preview settings: next to the program, else next to the skill's settings file."""
+        own = os.path.join(self.settings_dir, path)
+        if not os.path.isfile(own) and self.lent_dir:
+            return os.path.join(self.lent_dir, path)
+        return own
 
     def json_uniforms(self):
         return {u.get("name"): u for u in (self.json or {}).get("uniforms", []) if isinstance(u, dict)}
@@ -554,7 +576,7 @@ class Effect:
         self.tex = {}
         for name, path in s.get("textures", {}).items():
             from PIL import Image
-            full = path if os.path.isabs(path) else os.path.join(prog.settings_dir, path)
+            full = prog.beside(path)
             if not os.path.isfile(full):
                 raise ShaderError("texture for %s not found: %s" % (name, path))
             self.tex[name] = to_texture(Image.open(full))
@@ -820,7 +842,7 @@ class Scene:
             rot, proj = self.camera(w, h)
             kind = kind or effect.s.get("mesh", "billboard")
             if kind.endswith(".json") and not os.path.isabs(kind):
-                kind = os.path.join(prog.settings_dir, kind)
+                kind = prog.beside(kind)
             default = {"ground": [0, 0.02, 0.5], "ribbon": [0, 1.1, 0], "billboard": [0.6, 1.4, 0]}
             pos = at or effect.s.get("at") or default.get(kind, [0.6, max(0.3, effect.size[1] / 2 + 0.05)
                                                                 if kind != "beam" else 1.2, 0])

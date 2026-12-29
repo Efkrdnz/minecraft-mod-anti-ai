@@ -146,7 +146,7 @@ The old `ShaderInstance` is closed at that moment, which is why the field must b
 callback and the render type must hold a supplier. For faster loops, compile outside the game with the
 shared `shader_check.py` first.
 
-A GLSL error at startup stops the game ("could not reload shaders"), so never commit a shader that
-has not compiled. Debug by output: `fragColor = vec4(fract(texCoord0 * 32.0), 0.0, 1.0);` shows the
+In vanilla a GLSL error at startup stops the game ("could not reload shaders"). The loader classes here catch it per program, log
+`shader NAME did not load` and go on with the baked sheet. Search the log for that line: the effect may look right without its shader. Debug by output: `fragColor = vec4(fract(texCoord0 * 32.0), 0.0, 1.0);` shows the
 grid, `vec4(vec3(float(stepAndSeed.x) / 10.0), 1.0)` shows whether the age arrives. RenderDoc
 captures the draw call when output alone does not explain it.

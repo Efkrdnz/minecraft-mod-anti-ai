@@ -85,7 +85,7 @@ table. Other stages differ; see
 | `ScarType` | the custom type and the vanilla type | `java/client/` |
 | `ClawScar` | the quad, for both types | `java/client/` |
 
-Delete from `VfxShaders` what you do not ship: a listed program whose file is missing stops the game at start.
+Delete from `VfxShaders` what you do not ship: a listed program whose file is missing is logged as an error at every start.
 Fabric code uses Mojang mappings. For a Yarn project take the names from `references/pipeline-render-types.md`.
 Look at `mappings` in `build.gradle` first, never mix the two.
 

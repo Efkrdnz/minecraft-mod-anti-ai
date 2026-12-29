@@ -227,7 +227,7 @@ def build():
     add("fallback", "summon", cam_out(4.8, 24, 2.6, (0.3, 0.9, 0.4)), [sh("void_pool", 4, "ground 2 0.3 0.4 0.03 15 0 16 0", (0.3, 0, 0.4)), sh("summon_curtain", 2, "curtain 0 20 1 12 0", (0.3, 0, 0.4))], 0, dummy=((0.3, 0, 0.4),))
     add("fallback", "charge_core stage 3", cc, [("sheet:charge_core:1", core(3)[1], core(3)[2], {"png": "charge_core"})], 0)
     dl = lambda ev: f"shell 23 12 10 0.03 0.5 255 {ev} 0 0 0 1"
-    fl_ = lambda sp: sh("domain_floor_r12", 0, f"ground 12.6 0 0 0.03 255 23 96 0 spread={sp}")
+    fl_ = lambda sp: sh("domain_floor_r12", 0, f"ground 12 0 0 0.03 255 23 96 0 spread={sp}")
     for lab, ev, sp in (("domain, tick 20 of closing", 8, 230), ("domain", -1, 255)):
         add("fallback", lab, cam_fp(12, -6), [sh("domain_sky_side_r12", 0, dl(ev), kind="side:12:0"), sh("domain_sky_top_r12", 0, dl(ev), kind="lid:12:0"), fl_(sp)], 0, dummy=((-1.5, 0, 6),))
     add("fallback", "domain, outside", do, [sh("domain_shell_side_r12", 0, dl(-1), kind="side:12:0"), sh("domain_shell_top_r12", 0, dl(-1), kind="lid:12:0")], 0, dummy=())
