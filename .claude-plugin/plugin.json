@@ -1,9 +1,9 @@
 {
   "name": "minecraft-mod-anti-ai",
-  "version": "0.3.0",
-  "description": "Skills that keep AI-made Minecraft mods from looking AI-made: hand-made GUIs, sprite-based effects, real pixel art, plain wording and exact modding terms for better prompts, for any loader and version.",
+  "version": "0.4.0",
+  "description": "Skills that keep AI-made Minecraft mods from looking AI-made: hand-made GUIs, sprite-based effects, pixelated shaders, real pixel art, plain wording and exact modding terms for better prompts, for any loader and version.",
   "author": { "name": "Efkrdnz" },
   "repository": "https://github.com/Efkrdnz/minecraft-mod-anti-ai",
   "license": "MIT",
-  "keywords": ["minecraft", "modding", "forge", "neoforge", "fabric", "pixel-art", "gui", "particles", "hud", "sound", "worldgen", "art-style", "prompting", "vocabulary", "animation", "game-feel", "codex"]
+  "keywords": ["minecraft", "modding", "forge", "neoforge", "fabric", "pixel-art", "gui", "particles", "shaders", "glsl", "vfx", "hud", "sound", "worldgen", "art-style", "prompting", "vocabulary", "animation", "game-feel", "codex"]
 }

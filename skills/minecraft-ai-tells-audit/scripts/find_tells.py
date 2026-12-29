@@ -3,7 +3,7 @@
 mean "AI-generated look". Each hit is a lead to review, not automatically wrong.
 
 Usage: python find_tells.py [project-root]      (default: current directory)
-Works for Java and Kotlin sources plus lang JSON. No packages needed; runs on
+Works for Java and Kotlin sources, GLSL shaders and lang JSON. No packages needed; runs on
 Windows, macOS and Linux.
 """
 import os
@@ -25,9 +25,11 @@ CHECKS = [
     ("Dust / generic vanilla particles used as effects", "code",
      r"DustParticleOptions|DustParticleEffect|ParticleTypes\.(END_ROD|ENCHANT|WITCH"
      r"|DRAGON_BREATH|SOUL_FIRE_FLAME|ELECTRIC_SPARK|GLOW)"),
-    ("Custom shaders / raw GL", "code",
+    ("Custom shaders / raw GL (needs a fallback for shader packs)", "code",
      r"ShaderInstance|CoreShader|PostChain|PostEffectProcessor|GL11\.|GL20\.|glUniform"
      r"|RenderSystem\.setShader\(.*new"),
+    ("Smooth or glowing shader maths (snap to texels, step, use a ramp)", "glsl",
+     r"smoothstep\(|fresnel|bloom|glow|gl_FragCoord|\b(sin|cos)\(.*(time|age)|\bexp\(-"),
     ("Chat spam feedback with mod prefix or color codes", "code",
      r"displayClientMessage|sendSystemMessage|sendMessage\(|u00a7|§[0-9a-fk-or]"),
     ("Text-only cooldown/stat readouts", "code",
@@ -41,8 +43,8 @@ SKIP_DIRS = {".git", ".gradle", ".idea", "build", "run", "node_modules"}
 
 
 def collect(src):
-    """Return {'code': [(path, lines)], 'lang': [...]} for the tree."""
-    found = {"code": [], "lang": []}
+    """Return {'code': [(path, lines)], 'glsl': [...], 'lang': [...]} for the tree."""
+    found = {"code": [], "glsl": [], "lang": []}
     for folder, dirs, files in os.walk(src):
         dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
         for name in sorted(files):
@@ -51,6 +53,8 @@ def collect(src):
             low = name.lower()
             if low.endswith((".java", ".kt")):
                 kind = "code"
+            elif low.endswith((".fsh", ".vsh", ".glsl")):
+                kind = "glsl"
             elif low.endswith(".json") and "/lang/" in shown.lower():
                 kind = "lang"
             else:

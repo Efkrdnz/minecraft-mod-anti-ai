@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-vfx
-description: "VFX vocabulary for Minecraft mods: particles, projectiles, beams, trails, auras, impacts, telegraphs, screen effects. Use when an effect request is vague (cool, epic, better) or an effect looks AI-made, to rewrite it with exact terms, ticks and budgets."
+description: "VFX vocabulary for Minecraft mods: particles, projectiles, beams, trails, auras, impacts, telegraphs, screen effects. Use when an effect request is vague (cool, epic, better) or an effect looks AI-made, to rewrite it with exact terms."
 ---
 
 # Minecraft VFX vocabulary
@@ -116,5 +116,6 @@ Forge 1.20.1, NeoForge 1.21.1 and Fabric 1.21.1, and when it does harm. Read onl
 - Smear frames, squash and stretch, keyframes: `minecraft-terms-animation`
 - Drawing the sprite, ramps, dithering: `minecraft-terms-textures`
 - Render types, light and shaders in depth: `minecraft-terms-models-rendering`
+- Code for quads and trails: `minecraft-client-vfx`; pixelated shaders: `minecraft-shader-vfx`
 - The sound that belongs to each phase: `minecraft-terms-sound`
 - Boss attack patterns and warnings: `minecraft-terms-mobs-bosses`

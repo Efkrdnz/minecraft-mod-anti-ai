@@ -48,7 +48,7 @@ belong to `minecraft-terms-models-rendering`.
 - **Meaning:** The shape is eaten away from thin parts to thick parts instead of turning see-through.
 - **What it changes:** Smoke tears and slashes break up. Replaces the flat alpha fade.
 - **Prompt line:** `Last 4 frames: erosion. Holes open at the thin ends first, 2-4 clusters remain, then nothing. Pixels stay fully opaque.`
-- **In Minecraft:** Draw it into the frames. No shader is needed at 16x16.
+- **In Minecraft:** Draw it into the frames. No shader is needed at 16x16. On a mob or a long quad: `minecraft-shader-vfx`.
 - **Overuse:** Random single-pixel holes look like static. Remove clusters.
 
 ## Scrolling texture (UV scroll)

@@ -1,0 +1,17 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "vertex": "sobel",
+  "fragment": "examplemod:shade_ramp",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "DiffuseSampler" } ],
+  "uniforms": [
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "InSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "OutSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "Ramp0", "type": "float", "count": 3, "values": [ 0.055, 0.043, 0.1 ] },
+    { "name": "Ramp1", "type": "float", "count": 3, "values": [ 0.16, 0.1, 0.24 ] },
+    { "name": "Ramp2", "type": "float", "count": 3, "values": [ 0.33, 0.19, 0.36 ] },
+    { "name": "Ramp3", "type": "float", "count": 3, "values": [ 0.58, 0.36, 0.44 ] },
+    { "name": "Ramp4", "type": "float", "count": 3, "values": [ 0.86, 0.7, 0.62 ] }
+  ]
+}

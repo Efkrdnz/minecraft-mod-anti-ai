@@ -16,7 +16,10 @@ choices and what a human modder does instead. The other skills in this set go de
 | HUD elements: resource orbs and cells, cooldown slots, wheels, in-world markers | `minecraft-hud-patterns` |
 | Chests, machines and other slot screens | `minecraft-container-screens` |
 | Tooltips, guide books, scrolls, codex and advancement screens | `minecraft-books-tooltips` |
-| Abilities, spells, particles, projectiles, beams, shaders (the rules) | `minecraft-ability-vfx` |
+| Abilities, spells, particles, projectiles, beams (the rules, sprite effects) | `minecraft-ability-vfx` |
+| Effects drawn in the world by code: quads, trails, decals, packets, FPS | `minecraft-client-vfx` |
+| A weapon slash, combo, crit or claw attack | `minecraft-slash-vfx` |
+| Custom shaders: beam, shield, rift, dissolve, screen effects | `minecraft-shader-vfx` |
 | A finished effect in a given style, element or anime look | `minecraft-vfx-style-kits` |
 | Timing, hit-stop, knockback, camera, animation of an action | `minecraft-game-feel` |
 | Any sound, sounds.json, subtitles | `minecraft-sound-design` |
@@ -60,8 +63,9 @@ not found, use `python3` (macOS, Linux) or `py` (Windows).
 **Minecraft is a pixel-art game. Everything the player sees should look like it was
 drawn on a pixel grid by a person, at the same resolution and in the same style as
 vanilla.** If you are about to draw something with `fill()`, `Math.sin()`, a gradient,
-a loop of 360 particles, or a GLSL shader, stop and ask: "Would Mojang have shipped a
-texture here?" The answer is almost always yes.
+a loop of 360 particles, or a smooth GLSL shader, stop and ask: "Would Mojang have shipped a
+texture here?" The answer is almost always yes. If only a shader can do it, make it look
+like a drawn texture: `minecraft-shader-vfx`.
 
 ## The ten tells (never ship these by default)
 
@@ -73,8 +77,8 @@ texture here?" The answer is almost always yes.
    eased slide-ins, rotating rings. Vanilla animates in frames, not curves.
 4. **Math-shape particles**: perfect rings, helixes, spirals and spheres made by
    looping `cos/sin` over hundreds of `DustParticleOptions`/`END_ROD`/`ENCHANT`.
-5. **Shaders for things that should be sprites**: fresnel, bloom, noise-scrolled
-   "energy", hyper-real glow. They clash with the art style and break with Iris/Sodium.
+5. **Smooth shaders**: fresnel, bloom, noise-scrolled "energy", hyper-real glow, perfect
+   rings. They clash with the art style, and vanish when a shader pack is on.
 6. **No custom textures at all**: abilities reuse vanilla particles only; items have
    placeholder or recolored textures; GUI has no PNG.
 7. **One accent color for everything** (usually orange, cyan or purple) at full
@@ -91,7 +95,8 @@ texture here?" The answer is almost always yes.
 - Draw a PNG. Use nine-slice GUI sprites, vanilla widgets, and the vanilla GUI palette
   (see `minecraft-gui-hud`).
 - Make effects out of a few hand-drawn, frame-animated sprite particles, plus one
-  sound and maybe a short screen texture (see `minecraft-ability-vfx`).
+  sound and maybe a short screen texture (see `minecraft-ability-vfx`). When that is not
+  enough, a pixelated, uneven shader with a fallback sheet (see `minecraft-shader-vfx`).
 - When you, the AI, must produce the art, write it as an explicit pixel grid with a
   small palette using `pixelgrid.py` from `minecraft-pixel-art`, never generate it with noise or
   gradients. If it should really be drawn by the user, ship a clearly marked
@@ -103,5 +108,5 @@ texture here?" The answer is almost always yes.
 
 - Say plainly when an asset is a placeholder you made and would look better drawn
   by hand. Do not pretend a script-generated texture is final art.
-- If the user explicitly asks for a shader, gradient or modern UI, do it. These are
+- If the user explicitly asks for a smooth shader, gradient or modern UI, do it. These are
   defaults, not bans. But mention the trade-off once.

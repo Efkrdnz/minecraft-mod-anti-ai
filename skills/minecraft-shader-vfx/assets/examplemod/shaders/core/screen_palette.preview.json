@@ -1,0 +1,8 @@
+{
+  "ticks": 12,
+  "uniforms": {
+    "Progress": "min(5, floor(t / 2) + 1) / 5",
+    "Seed": "seed"
+  },
+  "still_tick": 11
+}

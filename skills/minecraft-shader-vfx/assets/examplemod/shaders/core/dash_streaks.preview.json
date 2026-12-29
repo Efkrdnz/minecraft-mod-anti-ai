@@ -1,0 +1,43 @@
+{
+  "quad": [
+    5.0,
+    1.75
+  ],
+  "grid": [
+    80,
+    28
+  ],
+  "ticks": 8,
+  "mesh": "quad",
+  "blend": "none",
+  "seed": 23,
+  "still_tick": 2,
+  "uv": [
+    [
+      0,
+      28
+    ],
+    [
+      80,
+      0
+    ]
+  ],
+  "uv1": [
+    80,
+    28
+  ],
+  "normal": [
+    0,
+    0,
+    0
+  ],
+  "color": [
+    "t / 255",
+    "seed / 255",
+    0.03137254901960784,
+    0.0
+  ],
+  "textures": {
+    "Sampler0": "../../textures/vfx/ramps.png"
+  }
+}

@@ -1,0 +1,47 @@
+# slash_mask.grid - a drawn stroke for shaders/core/mask_erosion.fsh. DATA, not colours:
+#   red = tone (55 dark, aa mid, ff light), green = when it appears (00 first .. ff last)
+# digit = dark, small letter = mid, capital = light; 1/a/A = start of the stroke .. 8/h/H = tip
+# Render: python pixelgrid.py slash_mask.grid -o out/slash_mask   Load with nearest filter.
+palette:
+  .  transparent
+  1  #550000
+  2  #552400
+  3  #554900
+  4  #556d00
+  5  #559200
+  6  #55b600
+  7  #55db00
+  8  #55ff00
+  a  #aa0000
+  b  #aa2400
+  c  #aa4900
+  d  #aa6d00
+  e  #aa9200
+  f  #aab600
+  g  #aadb00
+  h  #aaff00
+  A  #ff0000
+  B  #ff2400
+  C  #ff4900
+  D  #ff6d00
+  E  #ff9200
+  F  #ffb600
+  G  #ffdb00
+  H  #ffff00
+frame:
+................................
+................eeEEFFf.........
+............ddDDEEEEFFFFg.......
+.........3ccDDDdeeeefFFFGGg.....
+.......2ccccdd44.55efffFGGGg....
+......2bc.33.......56fffgGGGh...
+.....2b...............66gggGHh..
+....22.................67gggHHh.
+...1b....................77ghHH.
+...1......................7ghhHh
+..1........................78hhH
+............................8hhH
+.............................8hh
+..............................8h
+...............................8
+................................

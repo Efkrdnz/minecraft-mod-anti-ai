@@ -1,0 +1,18 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "vertex": "examplemod:screen_quad",
+  "fragment": "examplemod:screen_impact",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "SceneSampler" } ],
+  "uniforms": [
+    { "name": "PixelSize", "type": "float", "count": 1, "values": [ 4.0 ] },
+    { "name": "Center", "type": "float", "count": 2, "values": [ 0.5, 0.5 ] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [ 7.0 ] },
+    { "name": "Clear", "type": "float", "count": 1, "values": [ 40.0 ] },
+    { "name": "Low", "type": "float", "count": 1, "values": [ 0.28 ] },
+    { "name": "High", "type": "float", "count": 1, "values": [ 0.55 ] },
+    { "name": "Ink", "type": "float", "count": 3, "values": [ 0.09, 0.08, 0.12 ] },
+    { "name": "Mid", "type": "float", "count": 3, "values": [ 0.44, 0.36, 0.38 ] },
+    { "name": "Paper", "type": "float", "count": 3, "values": [ 0.8, 0.75, 0.66 ] }
+  ]
+}

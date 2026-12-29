@@ -1,0 +1,19 @@
+{
+  "quad": [
+    2,
+    1
+  ],
+  "grid": [
+    32,
+    16
+  ],
+  "ticks": 8,
+  "mesh": "billboard",
+  "uniforms": {
+    "Seed": "seed",
+    "Age": "t"
+  },
+  "textures": {
+    "Sampler0": "../../textures/vfx/slash_mask.png"
+  }
+}

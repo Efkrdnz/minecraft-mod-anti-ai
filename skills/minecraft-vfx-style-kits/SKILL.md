@@ -1,12 +1,12 @@
 ---
 name: minecraft-vfx-style-kits
-description: "Finished Minecraft ability effects by look: vanilla, rustic, arcane, tech, nature, eldritch; by element: fire, ice, lightning, void, holy, blood; or anime style: slashes, domains, dashes, shadow summons, charge-ups, beams. Sprites, timing, sound, loader code."
+description: "Finished Minecraft ability effects by look: vanilla, rustic, arcane, tech, nature, eldritch; by element: fire, ice, lightning, void, holy, blood; or anime style: slashes, domains, dashes, shadow summons, charge-ups, beams."
 ---
 
 # VFX style kits
 
 `minecraft-ability-vfx` says *how* hand-made effects work (sprites, frames, few
-particles, no shaders). This skill says *what to draw* for a given look, so that a
+particles, no smooth shaders). This skill says *what to draw* for a given look, so that a
 fire mod, a tech mod and a Solo Leveling mod don't all end up with the same
 orange-ring-in-a-new-color.
 
@@ -157,11 +157,12 @@ The sound hints here use vanilla `SoundEvents`; for custom `.ogg` work see
 - [ ] Bright sprites have a darker rim pixel or outline so they read on snow; dark sprites have a light rim so they read at night.
 - [ ] Full-bright only on things that emit light (fire, lightning, holy, magic cores); blood, ice, smoke, steam are world-lit.
 - [ ] One sound per phase at most, pitch-varied ±0.1, not one per particle.
-- [ ] No shader, no bloom, no screen tint per cast; screen effects only for states or finishers, scaled by `screenEffectScale`.
+- [ ] No bloom, no smooth shader (a pixelated one only by `minecraft-shader-vfx`), no screen tint per cast; screen effects only for states or finishers, scaled by `screenEffectScale`.
 - [ ] Decorative particles respect the particle setting (`overrideLimiter = false`, `force = false`); gameplay info (AoE edge) does not depend on particles.
 - [ ] Tested on light and dark backgrounds and with particles on Decreased.
 - [ ] Placeholder sprites are named as such to the user.
 
 ## See also
 
+- `minecraft-client-vfx` and `minecraft-shader-vfx`: code for effects on quads, and pixelated shaders that take these shapes and ramps.
 - `minecraft-terms-vfx`: exact words with ticks and counts for an effect prompt.

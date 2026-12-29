@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Layered Slash"
+  short_description: "Sword slashes, crits and claws in pixelated layers"
+  default_prompt: "Use $minecraft-slash-vfx to give my weapon its own layered slash, with damage on the tick the edge arrives."

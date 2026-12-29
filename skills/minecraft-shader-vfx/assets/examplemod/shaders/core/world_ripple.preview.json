@@ -1,0 +1,34 @@
+{
+  "quad": [
+    8,
+    8
+  ],
+  "grid": [
+    128,
+    128
+  ],
+  "ticks": 5,
+  "mesh": "billboard",
+  "blend": "none",
+  "at": [
+    0,
+    1.6,
+    -2
+  ],
+  "uv": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "still_tick": 2,
+  "uniforms": {
+    "Radius": "min(64, 14 + 22 * floor(t) - 2.4 * floor(t) * floor(t))",
+    "Push": "4 + 3 * step(floor(t), 2)",
+    "Seed": "seed"
+  }
+}

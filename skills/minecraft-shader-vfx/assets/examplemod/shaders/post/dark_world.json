@@ -1,0 +1,15 @@
+{
+  "targets": [ "swap" ],
+  "passes": [
+    {
+      "name": "examplemod:low_res",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        { "name": "PixelSize", "values": [ 2.0 ] },
+        { "name": "Levels", "values": [ 16.0 ] }
+      ]
+    },
+    { "name": "examplemod:shade_ramp", "intarget": "swap", "outtarget": "minecraft:main" }
+  ]
+}

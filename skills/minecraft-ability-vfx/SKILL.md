@@ -1,6 +1,6 @@
 ---
 name: minecraft-ability-vfx
-description: "Rules for Minecraft mod visual effects: abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impacts, status visuals, screen overlays. Use before reaching for particles, a custom renderer or a shader. Hand-drawn sprite animation, not particle spam."
+description: "Rules for Minecraft mod visual effects: abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impacts, status visuals, screen overlays. Use before reaching for particles, a custom renderer or a shader."
 ---
 
 # Hand-made ability and spell effects
@@ -13,9 +13,9 @@ Two failure modes, both instantly recognizable:
    `END_ROD`, `ENCHANT`, `WITCH` or `SOUL_FIRE_FLAME` in a perfect ring, helix,
    sphere or spiral. Hundreds per tick. Every spell is the same ring in a
    different color.
-2. **Shader everything.** A custom GLSL core shader with fresnel, scrolling noise,
-   bloom, HDR glow, smooth gradients. It looks like a Unity asset pasted into a
-   pixel game, and it breaks or vanishes with Iris/Oculus/Sodium.
+2. **The smooth shader.** A custom GLSL core shader with fresnel, scrolling noise,
+   bloom, HDR glow, smooth gradients and perfect symmetry. It looks like a Unity asset
+   pasted into a pixel game, and it vanishes when a shader pack is on.
 
 Vanilla does neither. Look at what Mojang shipped:
 - **Sweep attack**: one 8-frame sprite-sheet particle.
@@ -52,9 +52,9 @@ Vanilla does neither. Look at what Mojang shipped:
   particles. Not a stream of 50 dust particles per tick.
 - **Beams are textured quads** with a scrolling or frame-animated texture, like the
   beacon beam and guardian beam.
-- **Full-screen effects are textures**, like the pumpkin blur, powder snow frost,
-  nausea and portal overlays: one PNG blitted over the screen with an alpha, maybe
-  2-4 frames. Not a post-processing shader.
+- **Full-screen effects are textures** by default, like the pumpkin blur, powder snow
+  frost and portal overlays: one PNG blitted over the screen, maybe 2-4 frames. A screen
+  shader only when the picture itself must change (`minecraft-shader-vfx`).
 - **Emissive is a light level, not a glow shader.** Return full brightness from the
   particle (`getLightColor` → `0xF000F0`, i.e. `LightTexture.FULL_BRIGHT`) or use an
   `eyes`/emissive render type for entity layers, like spider and enderman eyes.
@@ -63,9 +63,10 @@ Vanilla does neither. Look at what Mojang shipped:
 - No `for (angle 0..360)` / `for (i 0..100)` ring/helix/sphere spawns as the main
   visual. A small ring is fine only if the sprite itself is a ring (one particle).
 - No dust-particle "laser" lines spawned every 0.1 block.
-- No custom GLSL by default. No bloom, fresnel, noise fields, chromatic aberration,
-  HDR, PBR, smooth gradients, or volumetric "energy". See `references/shader-policy.md`
-  for the rare cases where a shader is the right call.
+- No smooth shader. No bloom, fresnel, noise fields, chromatic aberration, HDR, PBR,
+  smooth gradients, or volumetric "energy". A shader is fine when a drawn sheet cannot do
+  the job, or the user wants one: pixelated, few colours, uneven, stepped, with a fallback
+  sheet. `references/shader-policy.md` says when, `minecraft-shader-vfx` has the code.
 - No smooth color lerps through HSV rainbows. Pick a 3-5 color ramp and step through
   it by frames.
 - No reusing the same vanilla particle (END_ROD, ENCHANT, WITCH, DRAGON_BREATH,
@@ -107,14 +108,14 @@ from `references/motion-and-timing.md`. Start sprites from the drawn examples in
 Say so. Ship a clearly named placeholder sprite (`fireball_burst_0.png` with a
 simple shape) and tell the user which frames need hand drawing in Aseprite or
 LibreSprite. A crude, honest sprite animation still looks more like Minecraft than
-a polished shader.
+a smooth, polished glow.
 
 ## Files
 - `references/particle-recipes.md`: registration per loader and version, plus
   recipes for common ability types (fireball, slash, dash, heal, shield, lightning,
   void, aura).
-- `references/shader-policy.md`: when a shader is acceptable and how to keep it
-  pixel-art friendly.
+- `references/shader-policy.md`: sprite, quad or shader, what a shader costs, and what it
+  must look like.
 - `examples/before-after.md`: AI versions vs hand-made versions.
 - `references/vfx-by-style.md`: effect language for each of the 12 art styles:
   shapes, sizes, frames, motion, ramps, light, signature effects as frame
@@ -132,6 +133,9 @@ a polished shader.
 
 ## See also
 
+- `minecraft-slash-vfx`: the layered weapon slash, crits and claws, with damage on the tick the edge arrives.
+- `minecraft-client-vfx`: code for quads, ribbons, decals, the effect manager and packets.
+- `minecraft-shader-vfx`: pixelated, uneven core shaders for abilities, screens, mobs and items, with fallback sheets.
 - `minecraft-vfx-style-kits`: complete effects per style, element and anime ability, with drawn particle sheets.
 - `minecraft-game-feel`: wind-up, hit-stop, knockback, camera and animation timing for the same ability.
 - `minecraft-sound-design`: the sound that goes with each effect.

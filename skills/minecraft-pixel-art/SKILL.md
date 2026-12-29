@@ -90,6 +90,7 @@ one accent pixel.
 
 ## See also
 
+- `minecraft-shader-vfx`: shaders that read drawn masks and ramps.
 - `minecraft-art-styles`: style ramps and ready asset grids to start from.
 - `minecraft-item-block-textures`: material recipes for items, blocks, ores and tiling.
 - `minecraft-entity-design`: mob models, entity textures and UV layout.

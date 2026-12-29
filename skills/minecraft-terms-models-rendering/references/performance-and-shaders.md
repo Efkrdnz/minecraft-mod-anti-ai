@@ -73,9 +73,9 @@ Shader pack compatibility, Fallback path, PBR maps.
 
 ### Core shader (core shader) `minecraft`
 - **Meaning:** a GPU program that replaces how one render type colors its pixels.
-- **What it changes:** true distortion, dissolve or portal depth on one object. Knowing the
-  name lets you refuse it when a texture would do.
-- **Prompt line:** `No custom core shader. Do it with a 4-frame texture and vanilla render types. If you think it is impossible, name the exact part that needs a shader first.`
+- **What it changes:** true distortion, dissolve, portal depth, or a new shape per cast. Knowing the
+  name lets you refuse it when a texture would do, or ask for it exactly.
+- **Prompt line:** `No custom core shader. Do it with a 4-frame texture and vanilla render types. If you think it is impossible, name the exact part that needs a shader first.` Or, if you want one: `Core shader on a quad: UV snapped to 16 texels per block first, 5-colour ramp, hard cutout, new picture every 2 ticks, one heavy side, seed per cast, baked sheet as fallback.`
 - **In Minecraft:** `assets/<ns>/shaders/core/`; `RegisterShadersEvent` (Forge, NeoForge),
   `CoreShaderRegistrationCallback` (Fabric 1.21.1). This API was reworked after 1.21.1.
 - **Overuse:** fresnel rims, scrolling noise and gradients on a pixel-art block.
@@ -91,7 +91,7 @@ Shader pack compatibility, Fallback path, PBR maps.
 ### Shader pack compatibility, Iris / Oculus (shader paketi uyumu) `minecraft`
 - **Meaning:** the mod still looks right when the player uses a shader pack.
 - **What it changes:** effects do not vanish or turn black for many players.
-- **Prompt line:** `Must work with Sodium and Iris: only vanilla RenderTypes and vertex formats. Test with no pack and with one common pack, day and night.`
+- **Prompt line:** `Must work with Sodium and Iris: vanilla RenderTypes and vertex formats, or an own shader with a vanilla fallback. Test with no pack and with one common pack, day and night.`
 - **In Minecraft:** Iris ignores mod core shaders while a pack is loaded; its developers advise
   avoiding own shaders or adding a path without them. Vanilla types map to pack programs:
   `eyes` has its own one, block entities another.

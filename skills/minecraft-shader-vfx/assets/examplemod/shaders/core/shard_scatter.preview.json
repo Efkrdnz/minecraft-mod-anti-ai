@@ -1,0 +1,1 @@
+{"quad": [2, 2], "grid": [32, 32], "ticks": 14, "mesh": "billboard", "uniforms": {"Seed": "seed", "Age": "t", "Aim": [0.8, -0.6]}}

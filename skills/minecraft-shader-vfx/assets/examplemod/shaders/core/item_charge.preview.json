@@ -1,0 +1,34 @@
+{
+  "quad": [
+    1.0,
+    1.0
+  ],
+  "grid": [
+    16,
+    16
+  ],
+  "ticks": 30,
+  "mesh": "billboard",
+  "blend": "none",
+  "seed": 12,
+  "color": [
+    "(255 * steps(p, 16)) / 255",
+    "(seed) / 255",
+    0.06274509803921569,
+    1.0
+  ],
+  "textures": {
+    "Sampler0": "../../../../preview/test_blade.png"
+  },
+  "uv1": [
+    [
+      0,
+      0
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "still_tick": 28
+}

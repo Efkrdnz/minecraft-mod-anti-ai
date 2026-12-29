@@ -318,7 +318,10 @@ entity or client render from synced data.
   from `LivingDeathEvent` (Forge/NeoForge) or a death callback (Fabric
   `ServerLivingEntityEvents.AFTER_DEATH`, `(LivingEntity entity, DamageSource source)`).
 - **Sound**: vanilla death sound + one quiet element accent.
-- **AI version**: a dissolve shader with noise threshold and glowing edges.
+- **Any mob, no own textures**: the ender dragon's two passes with a drawn mask, or `entity_dissolve` from
+  `minecraft-shader-vfx` (the mob's own texels leave in clumps, a different order per limb).
+- **AI version**: a smooth noise threshold with a glowing, blurred edge, the same on every mob. Texel clumps
+  that leave in steps are fine; fine static and an even glow line are the tell.
 
 ## 18. Pickup sparkle
 
@@ -401,14 +404,15 @@ the state.
 For decals tied to a block or to data you already sync. Draw in a level render
 event, translated by `-camera position`:
 
-- Forge 1.20.1: `RenderLevelStageEvent`, stage `AFTER_PARTICLES` (or
-  `AFTER_TRANSLUCENT_BLOCKS`), `getPoseStack()`, `getCamera()`,
+- Forge 1.20.1: `RenderLevelStageEvent`, stage `AFTER_BLOCK_ENTITIES` for cutout,
+  `AFTER_PARTICLES` for blended types, `getPoseStack()`, `getCamera()`,
   `getPartialTick()` (float).
 - NeoForge 1.21.1: same event and stages; `getPartialTick()` returns a
-  `DeltaTracker`. In 1.20.5+ the view rotation may live in
-  `getModelViewMatrix()` rather than the PoseStack; if your decal turns with the
-  camera, multiply it in first. **verify** in your workspace.
-- Fabric 1.20-1.21.x: `WorldRenderEvents.AFTER_TRANSLUCENT` (or `LAST`) with
+  `DeltaTracker`. At these stages the game has already applied the view rotation to
+  the model-view matrix, so only translate. Do not multiply `getModelViewMatrix()` in
+  as well: the decal would turn with the camera twice. Read in NeoForge's source, not
+  run in a game.
+- Fabric 1.20-1.21.x: `WorldRenderEvents.AFTER_ENTITIES` (cutout) or `LAST` (blended) with
   `context.matrixStack()`, `context.camera()`, `context.consumers()`. The Fabric
   rendering API changed in late 1.21.x; **verify**.
 
@@ -420,6 +424,7 @@ ps.translate(d.x - cam.x, d.y + 0.015 - cam.y, d.z - cam.z);
 ps.popPose();
 bufferSource.endBatch(renderType);   // flush your render type
 ```
+More than one effect, uneven ground, several players: use the manager and decal code of `minecraft-client-vfx`.
 Light for non-glowing decals: `LevelRenderer.getLightColor(level, BlockPos.containing(x, y + 0.1, z))`.
 
 ### D. Display entity (server only, no client code)
@@ -438,7 +443,7 @@ Ribbon facing the camera between points A and B:
 `B±side`; `u` across, `v` along (repeat count = length in blocks for square
 texels). Step `v` offset by whole texels per tick for "energy flow". Use
 `RenderType.eyes(tex)` or `entityTranslucentEmissive(tex)` for glow; the texture
-supplies the look, not a shader.
+supplies the look. Ribbon, bolt and trail code: `minecraft-client-vfx`.
 
 ## Screen overlay
 

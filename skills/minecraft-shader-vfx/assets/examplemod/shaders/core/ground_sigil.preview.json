@@ -1,0 +1,34 @@
+{
+  "quad": [
+    4.0,
+    4.0
+  ],
+  "grid": [
+    64,
+    64
+  ],
+  "ticks": 36,
+  "mesh": "ground",
+  "blend": "none",
+  "seed": 23,
+  "uv": [
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      2.0,
+      -2.0
+    ]
+  ],
+  "color": [
+    "(min(255, floor(255 * floor(t) / 18))) / 255",
+    "(seed) / 255",
+    "(max(0, (floor(t) - 26) * 25)) / 255",
+    0.0
+  ],
+  "still_tick": 22,
+  "textures": {
+    "Sampler0": "../../textures/vfx/sigil_hook.png"
+  }
+}

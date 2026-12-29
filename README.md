@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  27 skills · 779 modding terms with ready prompt lines · 12 drawn art styles<br>
+  30 skills · 779 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
@@ -23,14 +23,14 @@ orange fill. Ask for a spell and you get 1,000 dust particles in a perfect ring,
 or a bloom shader that looks like a different game. Ask for an item and you get
 "✦ Ethereal Blade of the Void ✦". These skills teach the model what hand-made
 mods do instead: textured, nine-slice, vanilla-consistent UI; frame-animated
-sprite particles; small hue-shifted pixel art; real timing and sound; plain
+sprite particles; pixelated, uneven shaders; small hue-shifted pixel art; real timing and sound; plain
 vanilla-style wording.
 
 > **TR:** Yapay zekânın yaptığı Minecraft modlarını "yapay zekâ yapmış" gibi
 > göstermeyen Claude Code ve Codex skill seti. Siyah kutu + renkli çerçeve overlay'ler,
-> 360 partikülden halkalar, her şeye shader ve "✦ Ethereal Blade ✦" isimler
+> 360 partikülden halkalar, pürüzsüz parlayan shader'lar ve "✦ Ethereal Blade ✦" isimler
 > yerine: dokulu, vanilla tarzı GUI; elle çizilmiş sprite efektler; az renkli
-> piksel art; sade isimler. 27 skill, 12 hazır sanat stili ve prompt'a eklenince
+> piksel art; pikselli ve simetrik olmayan shader'lar; sade isimler. 30 skill, 48 hazır shader, 12 hazır sanat stili ve prompt'a eklenince
 > sonucu iyileştiren 779 modlama terimi (Türkçe karşılıklarıyla).
 
 ## See the difference
@@ -76,7 +76,34 @@ Short vanilla-style tooltips, and guide books that look like books. Skill: [`min
 
 <img src="skills/minecraft-ability-vfx/preview/before_after.gif" alt="Ability effects: before and after" width="100%">
 
-A few hand-drawn, frame-animated sprites instead of a 360-particle ring or a shader. Skill: [`minecraft-ability-vfx`](skills/minecraft-ability-vfx/SKILL.md) · [still frames](skills/minecraft-ability-vfx/preview/before_after.png)
+A few hand-drawn, frame-animated sprites instead of a 360-particle ring or a smooth glow. Skill: [`minecraft-ability-vfx`](skills/minecraft-ability-vfx/SKILL.md) · [still frames](skills/minecraft-ability-vfx/preview/before_after.png)
+
+#### Shaders for abilities
+
+<img src="skills/minecraft-shader-vfx/preview/before_after.gif" alt="Shaders for abilities: before and after" width="100%">
+
+Pixelated, uneven, few colours, stepped in ticks: 46 core shaders for slashes, beams, shields, rifts, domains, screens, mobs and items, each with a drawn fallback for shader packs. Skill: [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) · [still](skills/minecraft-shader-vfx/preview/before_after.png) · [all of them](skills/minecraft-shader-vfx/preview/all_shaders.png)
+
+<p>
+  <img src="skills/minecraft-shader-vfx/preview/scene_slash.gif" alt="slash" width="32%">
+  <img src="skills/minecraft-shader-vfx/preview/scene_beam.gif" alt="beam" width="32%">
+  <img src="skills/minecraft-shader-vfx/preview/scene_slam.gif" alt="ground slam" width="32%">
+</p>
+<img src="skills/minecraft-shader-vfx/preview/zone_effects.gif" alt="shield, aura, rift, void pool, danger zone, domain" width="100%">
+
+These are drawn outside the game, in a small test scene. They have not been tried in Minecraft yet.
+
+#### Weapon slashes
+
+<img src="skills/minecraft-slash-vfx/preview/slash.gif" alt="Layered slash, crit and claw, from outside and in first person" width="100%">
+
+A drawn stroke that sweeps, tears into scratches and leaves air, sparks and one impact line, in seven cheap layers. The server hits each target on the tick the edge reaches it. Sword, combo, crit and claw looks. Skill: [`minecraft-slash-vfx`](skills/minecraft-slash-vfx/SKILL.md) · [layer by layer](skills/minecraft-slash-vfx/preview/layers.png)
+
+#### Effects on quads
+
+<img src="skills/minecraft-client-vfx/preview/before_after.png" alt="Effects on quads: before and after" width="100%">
+
+Trails, beams and ground cracks as a few textured quads at 16 texels per block, with one effect manager and one small packet instead of hundreds of particles. Skill: [`minecraft-client-vfx`](skills/minecraft-client-vfx/SKILL.md) · [moving](skills/minecraft-client-vfx/preview/ground_slam.gif)
 
 #### Effect kits by style
 
@@ -226,7 +253,7 @@ descriptions, so it can miss a skill that fits. Do one of these:
   omit_skill_descriptions = false
   ```
 
-Checked on 27 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 27
+Checked on 29 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 30
 skills from these folders.
 
 Sources: [Codex skills](https://learn.chatgpt.com/docs/build-skills),
@@ -254,7 +281,10 @@ mod's look). The rest load by themselves when the work matches.
 | [`minecraft-hud-patterns`](skills/minecraft-hud-patterns/SKILL.md) | HUD element library: orb rows, cell gauges, cooldown slots, radial wheels, crosshair and in-world markers, placement. | [preview](skills/minecraft-hud-patterns/examples/preview/before_after.png) |
 | [`minecraft-container-screens`](skills/minecraft-container-screens/SKILL.md) | Chests, machines, crafting stations: 18 px slot grid, progress arrows, fluid and energy gauges, tabs. | [preview](skills/minecraft-container-screens/examples/preview/before_after.png) |
 | [`minecraft-books-tooltips`](skills/minecraft-books-tooltips/SKILL.md) | Tooltips, Patchouli-style guide books, scrolls, codex and advancement screens. | [preview](skills/minecraft-books-tooltips/examples/before_after/before_after_mockup.png) |
-| [`minecraft-ability-vfx`](skills/minecraft-ability-vfx/SKILL.md) | Effect rules: sprite particles instead of math loops and shaders, effect archetypes, motion and timing. | [preview](skills/minecraft-ability-vfx/preview/before_after.png), [gif](skills/minecraft-ability-vfx/preview/before_after.gif) |
+| [`minecraft-ability-vfx`](skills/minecraft-ability-vfx/SKILL.md) | Effect rules: sprite particles instead of math loops and smooth glow, when a shader is right, effect archetypes, motion and timing. | [preview](skills/minecraft-ability-vfx/preview/before_after.png), [gif](skills/minecraft-ability-vfx/preview/before_after.gif) |
+| [`minecraft-client-vfx`](skills/minecraft-client-vfx/SKILL.md) | Effects drawn in the world by code: quads, billboards, trails, beams, decals, effect manager, packets, performance, libraries. Java for Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1. | [preview](skills/minecraft-client-vfx/preview/before_after.png), [gif](skills/minecraft-client-vfx/preview/ground_slam.gif) |
+| [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) | Pixelated, uneven core shaders for attacks, zones, screens, mobs, items and icons, with fallback sheets, a preview tool and a style lint. | [preview](skills/minecraft-shader-vfx/preview/before_after.png), [gif](skills/minecraft-shader-vfx/preview/before_after.gif) |
+| [`minecraft-slash-vfx`](skills/minecraft-slash-vfx/SKILL.md) | Weapon slashes, combos, crits and claws in layers: sweep, erosion, hot edge, wind, sparks, impact line, with the server hit test. | [gif](skills/minecraft-slash-vfx/preview/slash.gif), [layers](skills/minecraft-slash-vfx/preview/layers.png) |
 | [`minecraft-vfx-style-kits`](skills/minecraft-vfx-style-kits/SKILL.md) | Finished effects per style, element (fire, ice, lightning, void, holy, blood) and anime ability, with particle sheets. | [preview](skills/minecraft-vfx-style-kits/examples/before-after.png) |
 | [`minecraft-game-feel`](skills/minecraft-game-feel/SKILL.md) | Wind-up, hit-stop, knockback, camera shake and FOV, player animations, cooldown feel. | [preview](skills/minecraft-game-feel/preview/slam_before_after_keyframes.png), [gif](skills/minecraft-game-feel/preview/slam_before_after.gif) |
 | [`minecraft-sound-design`](skills/minecraft-sound-design/SKILL.md) | sounds.json, ability, block, mob and UI sounds, subtitles, layering vanilla sounds. | [preview](skills/minecraft-sound-design/preview/compare.png), [listen](skills/minecraft-sound-design/preview/listen/) |
@@ -300,7 +330,10 @@ mod's look). The rest load by themselves when the work matches.
   NBT and worldgen JSON for common mistakes.
 - `skills/minecraft-ai-tells-audit/scripts/find_tells.py`: searches a mod's source and
   lang files for AI-look patterns (fill-only GUIs, sine pulsing, 360-degree
-  particle loops, shaders, chat spam, hype words, emoji).
+  particle loops, smooth shader maths, chat spam, hype words, emoji).
+- `skills/minecraft-shader-vfx/scripts/`: `shader_check.py` compiles core shaders without the game,
+  `shader_preview.py` draws them to PNG and GIF, `style_lint.py` flags smooth gradients, missing texel snap,
+  too many colours and computed symmetry. These three also need numpy and moderngl.
 
 - `tools/check_skills.py`: checks every skill against the shared Agent Skills format
   (names, descriptions, links, sizes), for anyone who edits or adds a skill.
@@ -320,7 +353,8 @@ and open points in `references/sources.md`. Claims that could not be confirmed k
 - Minecraft is pixel art. Draw it, don't compute it.
 - Copy vanilla's habits, not its assets.
 - Fewer, drawn things beat many generated things.
-- Defaults, not bans: if you want a shader or a modern UI, ask for it.
+- A shader is fine when it looks drawn: whole texels, few colours, uneven, stepped.
+- Defaults, not bans: if you want a smooth look or a modern UI, ask for it.
 - Honest placeholders: the AI says which art still needs a human pass.
 
 ## Example

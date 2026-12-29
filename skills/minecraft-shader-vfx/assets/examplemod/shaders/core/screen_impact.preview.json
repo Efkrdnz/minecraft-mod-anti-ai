@@ -1,0 +1,7 @@
+{
+  "ticks": 2,
+  "uniforms": {
+    "Seed": "seed"
+  },
+  "still_tick": 0
+}

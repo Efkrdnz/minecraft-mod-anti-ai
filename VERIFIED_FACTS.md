@@ -64,11 +64,25 @@ Paths are relative to `skills/`.
 | 48 | "1.21.4+ changed the NativeImage pixel API" | minecraft-gui-hud/references/screen-patterns.md | corrected (already ARGB `setPixel`/`getPixel` in 1.21.3, i.e. the 1.21.2 line) | https://mappings.dev/1.21.3/com/mojang/blaze3d/platform/NativeImage.html |
 | 49 | `InventoryScreen.renderEntityInInventoryFollowsMouse` signature (1.21.1) | minecraft-gui-hud/references/screen-patterns.md | confirmed, signature written in | https://mappings.dev/1.21.1/net/minecraft/client/gui/screens/inventory/InventoryScreen.html |
 | 50 | 1.21.4+ item model `assets/<ns>/items/<item>.json`, `range_dispatch` on `use_duration` | minecraft-ability-vfx/references/effect-archetypes.md | confirmed (property is `minecraft:use_duration`, optional `remaining`) | https://docs.neoforged.net/docs/1.21.4/resources/client/models/items, Minecraft Wiki "Items model definition" |
-| 51 | NeoForge `RenderLevelStageEvent.getPartialTick()` returns `DeltaTracker`; `getModelViewMatrix()` exists | minecraft-ability-vfx/references/effect-archetypes.md | confirmed (whether the view rotation lives there stays "verify") | https://aldak.netlify.app/javadoc/1.21.1-21.1.x/net/neoforged/neoforge/client/event/renderlevelstageevent |
+| 51 | NeoForge `RenderLevelStageEvent.getPartialTick()` returns `DeltaTracker`; `getModelViewMatrix()` exists | minecraft-ability-vfx/references/effect-archetypes.md | confirmed (at `AFTER_BLOCK_ENTITIES` and `AFTER_PARTICLES` the rotation is already in the model-view matrix: only translate, see S3) | https://aldak.netlify.app/javadoc/1.21.1-21.1.x/net/neoforged/neoforge/client/event/renderlevelstageevent |
 | 52 | `DimensionTransition(level, pos, velocity, yRot, xRot, DimensionTransition.DO_NOTHING)` (1.21.1) | minecraft-worldgen-structures/references/biomes-and-dimensions.md | confirmed | https://mappings.dev/1.21.1/net/minecraft/world/level/portal/DimensionTransition.html |
 | 53 | Patchouli page ~116 px wide | minecraft-books-tooltips/SKILL.md | confirmed, height added (book 272x180, page 116x156, 9 px lines) | https://raw.githubusercontent.com/VazkiiMods/Patchouli/1.20.x/Xplat/src/main/java/vazkii/patchouli/client/book/gui/GuiBook.java |
 
 Totals: **44 confirmed, 9 corrected** (53 claims checked; the BREEZE fix covers 3 files), plus the unconfirmed items below.
+
+## Shaders and world effects (2026-12-29)
+
+Read in the public sources of the loaders, Iris and Oculus. None of it was run in a game.
+
+| # | Fact | Used in | Source |
+|---|---|---|---|
+| S1 | With a pack on, Iris 1.20.1 / 1.21.1 and Oculus 1.20.1 turn colour and depth writes off for core shaders they do not know, in the world only | minecraft-shader-vfx, minecraft-ability-vfx/references/shader-policy.md | https://github.com/IrisShaders/Iris (`MixinShaderInstance`), https://github.com/Asek3/Oculus |
+| S2 | `IrisApi.getInstance().isShaderPackInUse()` exists in both | minecraft-client-vfx `ShaderPacks` | https://github.com/IrisShaders/Iris (`IrisApi`) |
+| S3 | `RenderLevelStageEvent` at the entity and particle stages: translating by minus the camera position is enough, the view rotation is applied already | minecraft-client-vfx/references/quad-drawing.md | https://github.com/neoforged/NeoForge 1.21.1, https://github.com/MinecraftForge/MinecraftForge 1.20.1 |
+| S4 | `#moj_import <modid:file.glsl>` reads `assets/modid/shaders/include/` on Forge, NeoForge and with Fabric API | minecraft-shader-vfx/references/pipeline-loading.md | the loaders' `ShaderInstance` patches and Fabric's import mixin |
+| S5 | JSON `blend` of a core shader is applied on 1.20.1 and not on 1.21.1 | minecraft-shader-vfx/references/pipeline-loading.md | same patches and Yarn; the 1.20.1 half is inferred |
+| S6 | `RegisterShadersEvent` (Forge, NeoForge) and `CoreShaderRegistrationCallback` (Fabric) register core shaders and run again on reload | minecraft-shader-vfx/references/pipeline.md | same repositories |
+| S7 | Photon 2 is CC BY-NC-SA 4.0 with extra terms, Photon 1 is GPL-3.0 | minecraft-client-vfx/references/libraries.md | `LICENSE` in https://github.com/Low-Drag-MC/Photon, branches 1.21 and 1.20.1 |
 
 ## Still unconfirmed (verify notes kept)
 

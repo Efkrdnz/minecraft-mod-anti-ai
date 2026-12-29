@@ -1,0 +1,44 @@
+{
+  "quad": [
+    6.75,
+    6.75
+  ],
+  "grid": [
+    108,
+    108
+  ],
+  "ticks": 12,
+  "mesh": "quad",
+  "blend": "none",
+  "seed": 23,
+  "still_tick": 5,
+  "uv": [
+    [
+      -54,
+      54
+    ],
+    [
+      54,
+      -54
+    ]
+  ],
+  "uv1": [
+    52,
+    13
+  ],
+  "normal": [
+    0.7277777777777777,
+    0,
+    0
+  ],
+  "color": [
+    "t / 255",
+    "seed / 255",
+    0.047058823529411764,
+    0.023529411764705882
+  ],
+  "textures": {
+    "Sampler0": "../../textures/vfx/slash_ramps.png",
+    "Sampler1": "../../textures/vfx/slash_maps.png"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "vertex": "examplemod:screen_quad",
+  "fragment": "examplemod:screen_lowres",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "SceneSampler" } ],
+  "uniforms": [
+    { "name": "PixelSize", "type": "float", "count": 1, "values": [ 4.0 ] },
+    { "name": "Levels", "type": "float", "count": 1, "values": [ 8.0 ] },
+    { "name": "Dither", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}

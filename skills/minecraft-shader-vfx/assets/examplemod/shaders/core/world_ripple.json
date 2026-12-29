@@ -1,0 +1,15 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "vertex": "examplemod:world_quad",
+  "fragment": "examplemod:world_ripple",
+  "attributes": [ "Position", "UV0" ],
+  "samplers": [ { "name": "SceneSampler" }, { "name": "SceneDepthSampler" } ],
+  "uniforms": [
+    { "name": "ViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "Texels", "type": "float", "count": 2, "values": [ 128.0, 128.0 ] },
+    { "name": "Radius", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Width", "type": "float", "count": 1, "values": [ 15.0 ] },
+    { "name": "Push", "type": "float", "count": 1, "values": [ 7.0 ] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [ 7.0 ] }
+  ]
+}

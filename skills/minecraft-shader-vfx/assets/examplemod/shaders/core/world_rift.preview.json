@@ -1,0 +1,29 @@
+{
+  "quad": [
+    2,
+    3
+  ],
+  "grid": [
+    32,
+    48
+  ],
+  "ticks": 40,
+  "mesh": "quad",
+  "blend": "none",
+  "uv": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "still_tick": 20,
+  "uniforms": {
+    "Open": "min(floor(t), min(8, 39 - floor(t)))",
+    "Frame": "floor(t / 3)",
+    "Seed": "seed"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "quad": [
+    1.0,
+    1.0
+  ],
+  "grid": [
+    16,
+    16
+  ],
+  "ticks": 20,
+  "mesh": "quad",
+  "blend": "none",
+  "seed": 12,
+  "color": [
+    "(255 * steps(p, 12)) / 255",
+    "(seed) / 255",
+    0.0,
+    1.0
+  ],
+  "textures": {
+    "Sampler0": "../../../../preview/test_icon.png"
+  },
+  "still_tick": 10,
+  "lint_allow": {
+    "symmetry": "the icon is the mirrored part, not the edge"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "quad": [
+    2,
+    2
+  ],
+  "texels": 16,
+  "ticks": 20,
+  "mesh": "quad",
+  "seed": 77,
+  "still_tick": 6,
+  "textures": {
+    "Sampler0": "../../textures/vfx/scar_mask.png"
+  },
+  "color": [
+    "floor(t / 2) / 255",
+    "seed / 255",
+    0,
+    0
+  ]
+}

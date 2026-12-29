@@ -1,0 +1,24 @@
+{
+  "quad": [
+    1.0,
+    1.0
+  ],
+  "grid": [
+    16,
+    16
+  ],
+  "ticks": 60,
+  "mesh": "wall",
+  "blend": "none",
+  "seed": 12,
+  "color": [
+    "(255 * steps(p, 16)) / 255",
+    "(seed) / 255",
+    0.0,
+    1.0
+  ],
+  "textures": {
+    "Sampler0": "../../textures/vfx/vein_mask.png"
+  },
+  "still_tick": 40
+}

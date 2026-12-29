@@ -1,34 +1,38 @@
 # Shader policy
 
-Default: **no custom shaders.** Sprites, animated textures, textured quads and render
-types that vanilla already has cover nearly every mod effect.
+Order of choice: **drawn sprite, drawn texture on a quad, small pixelated shader.** Take the first one that can do the job. A shader is
+fine when it earns its place and ends up looking like the other two.
 
-## Why
-- Style: smooth gradients, bloom, fresnel and noise look like another game.
-- Compatibility: custom core shaders and post chains often break, flicker or are
-  ignored with Iris, Oculus, Sodium/Embeddium and shader packs. Many players run
-  these.
-- Maintenance: shader and render pipeline APIs change almost every minor version
-  (core shaders 1.17+, `RenderType` reshuffles, the 1.21.2+ and 1.21.5+ render
-  rewrites). Sprites keep working.
+## Which one?
 
-## Use instead
 | Wanted look | Do this |
 |---|---|
-| Glowing thing | `LightTexture.FULL_BRIGHT` on particles; `RenderType.eyes(tex)` / emissive layer for entities; bright pixels in the texture itself |
-| Energy beam | textured quad with a scrolling or frame-animated texture (beacon/guardian style) |
-| Pulsing aura | 2-4 frame animated texture or particle; `.png.mcmeta` animation |
-| Distorted vision | full-screen overlay PNG with a few frames |
-| Transparency | `entityTranslucent` / `PARTICLE_SHEET_TRANSLUCENT` with a texture that uses only a few alpha levels |
-| Outline/highlight on an entity | vanilla glowing effect, or an outline texture layer |
+| Glowing thing | `LightTexture.FULL_BRIGHT` on particles; `RenderType.eyes(tex)` or an emissive layer on entities; bright pixels in the texture |
+| Beam, trail, crack, ring | drawn texture on quads: `minecraft-client-vfx` |
+| Pulsing aura | 2-4 frame texture or particle |
+| Vision effect that does not move the picture behind it | full-screen overlay PNG with a few frames |
+| Transparency | cutout first; `entityTranslucent` with a few alpha levels if it must be see-through |
+| Mob that breaks up on death | the ender dragon's way first: `dragonExplosionAlpha` with a drawn mask, then `entityDecal`. No own shader |
+| A different shape for every cast, any length, reacts to a hit | shader on a quad: `minecraft-shader-vfx` |
+| Dissolve, frost or burning in a mob's own texels, on any mob | shader: `minecraft-shader-vfx` |
+| Depth behind a surface, bent space, screen palette change | shader: `minecraft-shader-vfx` |
+| The user asked for a shader | shader: `minecraft-shader-vfx`. Say once what it costs |
 
-## When a shader is acceptable
-Only if the user asks for one, or the effect is truly impossible with textures
-(screen-space refraction, a black hole lens, true heat haze). Then:
-- Quantize to the texel grid: sample and output on a pixel grid that matches
-  16px-per-block scale (`floor(uv * texSize) / texSize`).
-- Posterize to a small palette (3-6 steps), no smooth gradients.
-- No bloom, HDR or fresnel rim light.
-- Keep a sprite fallback when shader packs are detected (check for Iris/Oculus
-  with the loader's mod list) and say which path runs.
-- Tell the user what version range it is tested on.
+## What makes a shader fit this set
+
+- UV snapped to 16 texels per block **before** anything is computed. Not the finished colour, not the screen position.
+- 4 or 5 flat colours from a drawn ramp, hard edge with `discard`, no half-transparent rim.
+- Changes on whole ticks, held 2 or more. No sine pulse, nothing that slides between texels.
+- Uneven on purpose: one heavy side, unequal pieces, gaps, a seed per cast.
+- No bloom, fresnel, HDR, lens flare, chromatic aberration, smooth gradient or layered scrolling noise.
+
+## What it costs
+
+- **Shader packs.** With an Iris or Oculus pack on, a mod's own core shader draws nothing in the world, with no log line. Every
+  shader effect needs a second path: same quad, same ticks, a drawn or baked sheet on a vanilla render type.
+- **Detecting it.** Ask `IrisApi.getInstance().isShaderPackInUse()` every frame. The mod list is not enough: Iris can be installed with
+  no pack on, and players switch packs while playing. `ShaderPacks` in `minecraft-client-vfx` does this without a dependency.
+- **Upkeep.** Shader registration and render types were rewritten in 1.21.2 and 1.21.5. A sprite survives a port, a shader needs work.
+- **Testing.** Say which versions it was tried on, and whether a pack was on.
+
+Not tried in the game yet: this comes from the source of Iris, Oculus and the loaders.

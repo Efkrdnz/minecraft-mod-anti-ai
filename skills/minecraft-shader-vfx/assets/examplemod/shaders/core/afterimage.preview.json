@@ -1,0 +1,29 @@
+{
+  "quad": [
+    2,
+    2
+  ],
+  "grid": [
+    64,
+    64
+  ],
+  "ticks": 10,
+  "mesh": "billboard",
+  "blend": "none",
+  "seed": 23,
+  "still_tick": 3,
+  "uv1": [
+    64,
+    64
+  ],
+  "color": [
+    "t / 255",
+    "seed / 255",
+    0.0392156862745098,
+    0.03529411764705882
+  ],
+  "textures": {
+    "Sampler0": "../../../../preview/test_mob.png",
+    "Sampler1": "../../textures/vfx/ramps.png"
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "vertex": "examplemod:drawn_quad",
+    "fragment": "examplemod:broken_ring",
+    "samplers": [],
+    "attributes": [ "Position", "UV0", "Color" ],
+    "uniforms": [
+        {
+            "name": "ModelViewMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [ 1.0, 0, 0, 0, 0, 1.0, 0, 0, 0, 0, 1.0, 0, 0, 0, 0, 1.0 ]
+        },
+        {
+            "name": "ProjMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [ 1.0, 0, 0, 0, 0, 1.0, 0, 0, 0, 0, 1.0, 0, 0, 0, 0, 1.0 ]
+        },
+        {
+            "name": "Seed",
+            "type": "int",
+            "count": 1,
+            "values": [ 0 ]
+        },
+        {
+            "name": "Age",
+            "type": "float",
+            "count": 1,
+            "values": [ 0.0 ]
+        },
+        {
+            "name": "Aim",
+            "type": "float",
+            "count": 2,
+            "values": [ 1.0, 0.0 ]
+        }
+    ]
+}

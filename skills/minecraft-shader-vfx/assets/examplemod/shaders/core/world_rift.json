@@ -1,0 +1,18 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "vertex": "examplemod:world_quad",
+  "fragment": "examplemod:world_rift",
+  "attributes": [ "Position", "UV0" ],
+  "samplers": [ { "name": "SceneSampler" }, { "name": "SceneDepthSampler" } ],
+  "uniforms": [
+    { "name": "ViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "Texels", "type": "float", "count": 2, "values": [ 32.0, 48.0 ] },
+    { "name": "Open", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Frame", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [ 7.0 ] },
+    { "name": "Ramp0", "type": "float", "count": 3, "values": [ 0.05, 0.03, 0.09 ] },
+    { "name": "Ramp1", "type": "float", "count": 3, "values": [ 0.13, 0.07, 0.2 ] },
+    { "name": "Ramp2", "type": "float", "count": 3, "values": [ 0.42, 0.22, 0.48 ] },
+    { "name": "Ramp3", "type": "float", "count": 3, "values": [ 0.86, 0.66, 0.84 ] }
+  ]
+}

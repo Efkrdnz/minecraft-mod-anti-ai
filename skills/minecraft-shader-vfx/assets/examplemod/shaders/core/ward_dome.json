@@ -1,0 +1,19 @@
+{
+    "vertex": "examplemod:zone",
+    "fragment": "examplemod:ward_dome",
+    "attributes": [ "Position", "UV0", "Color" ],
+    "samplers": [],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+        { "name": "ColorModulator", "type": "float", "count": 4, "values": [1.0, 1.0, 1.0, 1.0] },
+        { "name": "GameTime", "type": "float", "count": 1, "values": [0.0] },
+        { "name": "FogStart", "type": "float", "count": 1, "values": [0.0] },
+        { "name": "FogEnd", "type": "float", "count": 1, "values": [1.0] },
+        { "name": "FogColor", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0] },
+        { "name": "Ramp0", "type": "float", "count": 3, "values": [0.1725, 0.2902, 0.3608] },
+        { "name": "Ramp1", "type": "float", "count": 3, "values": [0.2902, 0.5412, 0.5804] },
+        { "name": "Ramp2", "type": "float", "count": 3, "values": [0.5255, 0.7882, 0.7294] },
+        { "name": "Ramp3", "type": "float", "count": 3, "values": [0.9333, 0.9608, 0.8235] }
+    ]
+}

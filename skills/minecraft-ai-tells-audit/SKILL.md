@@ -23,6 +23,7 @@ Run this at the end of every visual or text feature, and on request for a whole 
 4. **Walk the checklist** (`checklist.md`) and mark each item pass / fix / waived
    by the user.
 5. **Fix** with the matching skill: `minecraft-gui-hud`, `minecraft-ability-vfx`,
+   `minecraft-shader-vfx` (smooth or symmetric shaders), `minecraft-client-vfx` (effect code),
    `minecraft-pixel-art`, `minecraft-content-voice`.
 6. **Report** to the user in a short list: what you changed, what is still a
    placeholder that a human should draw, what you left on purpose and why.
@@ -35,8 +36,8 @@ Count fails in `checklist.md`:
   signature ability, since players see those first.
 
 ## Don't
-- Don't "fix" things the user asked for on purpose (a modern UI theme, a shader
-  they want). Mention it once, leave it.
+- Don't "fix" things the user asked for on purpose (a modern UI theme, a smooth
+  shader they want). Mention it once, leave it.
 - Don't replace one generic look with another generic look. The fix for a cyan
   neon panel is not a purple neon panel.
 

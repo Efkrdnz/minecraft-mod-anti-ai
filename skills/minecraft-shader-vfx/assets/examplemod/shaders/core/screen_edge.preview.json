@@ -1,0 +1,29 @@
+{
+  "ticks": 12,
+  "uniforms": {
+    "Mode": 1,
+    "Sides": [
+      "14 * min(3, 1 + floor(t / 4))",
+      "11 * min(3, 1 + floor(t / 4))",
+      "13 * min(3, 1 + floor(t / 4))",
+      "8 * min(3, 1 + floor(t / 4))"
+    ],
+    "Seed": "seed",
+    "Edge0": [
+      0.66,
+      0.83,
+      0.9
+    ],
+    "Edge1": [
+      0.8,
+      0.92,
+      0.95
+    ],
+    "Edge2": [
+      0.92,
+      0.97,
+      0.98
+    ]
+  },
+  "still_tick": 11
+}

@@ -146,4 +146,5 @@ python ../minecraft-pixel-art/scripts/texture_lint.py examples/png --strict
 
 ## See also
 
+- `minecraft-shader-vfx`: dissolve, hit flash, frost and burning in the mob's own texels.
 - `minecraft-terms-mobs-bosses`, `minecraft-terms-animation` and `minecraft-terms-models-rendering`: exact words for behaviour, fights, motion and form.

@@ -47,7 +47,7 @@ Ranked by how much the output improves.
 | 12 | Display transforms (display ayarları) | start from the nearest vanilla numbers | sword floating beside the hand |
 | 13 | Random variants (rastgele varyant) | 4 rotations for ground, none for bricks | visible grid on floors |
 | 14 | Static / dynamic split (sabit / hareketli parça) | body baked, only the fan in the BER | everything redrawn each frame |
-| 15 | Shader pack compatibility (shader uyumu) | vanilla render types only | effect vanishes with Iris |
+| 15 | Shader pack compatibility (shader uyumu) | vanilla render types, or a vanilla fallback | effect vanishes with Iris |
 
 ## Measured in vanilla 1.21.1
 
@@ -84,7 +84,7 @@ These words push a model toward the AI look. Replace them.
 | More cubes or more pixels? | If it does not change the outline, pixels. |
 | Box UV or per-face UV? | Mobs, armor, wearables: box. Blocks and block-like items: per-face. |
 | Overlay layer or new cube? | Hugs the body: overlay, inflate 0.25-0.5. Own outline: new cube. |
-| Texture trick or shader? | Texture, unless it must distort what is behind it. |
+| Texture trick or shader? | Texture, unless it must differ per cast, show depth, dissolve a mob or bend what is behind it. Then `minecraft-shader-vfx`. |
 | 3D or flat item? | Flat. 3D in the hand only for a few signature tools, with a flat GUI icon. |
 
 ## Quick symptom to term

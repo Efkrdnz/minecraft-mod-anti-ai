@@ -24,8 +24,11 @@ Mark each: PASS / FIX / WAIVED (the user wants it this way).
 - [ ] Randomized lifetimes, offsets and sizes; spread from `sendParticles` count/spread.
 - [ ] Not the same vanilla particle (END_ROD, ENCHANT, WITCH...) reused for every ability.
 - [ ] Every ability has a sound.
-- [ ] No custom shader unless the user asked or it is impossible otherwise; if used, pixel-quantized, posterized, no bloom/fresnel, with a fallback.
-- [ ] Screen overlays are PNG overlays, not post-processing.
+- [ ] A custom shader only where a drawn sheet cannot do it, or the user wants one. Then: UV snapped to 16 texels per block first, 4-5 flat colours, hard edge, whole ticks, uneven, no bloom/fresnel.
+- [ ] Every world shader has a fallback on a vanilla render type, picked per frame by `isShaderPackInUse()`, not by the mod list.
+- [ ] `style_lint.py` of `minecraft-shader-vfx` passes, and the preview was looked at.
+- [ ] World effects run through one manager and end when the owner dies, leaves or changes dimension.
+- [ ] Screen overlays are PNG overlays; a screen shader only when the picture itself must change, short, with an off switch.
 
 ## Textures
 - [ ] Items/blocks 16x16, particles 8x8 (or 16x16), consistent texel density.

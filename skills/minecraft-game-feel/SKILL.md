@@ -142,4 +142,6 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 
 ## See also
 
+- `minecraft-slash-vfx`: a weapon slash whose damage lands on the tick the edge arrives.
+- `minecraft-shader-vfx` and `minecraft-client-vfx`: slashes, impacts and afterimages for the same ticks.
 - `minecraft-terms-combat-feel` and `minecraft-terms-animation`: exact words for hits, timing, camera and motion.
