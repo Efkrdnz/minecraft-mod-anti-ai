@@ -95,6 +95,35 @@ def check_json(p, err, warn):
         err(str(e))
 
 
+def check_habits(p, err, warn):
+    """Two mistakes that look fine in every preview and were seen in the game."""
+    if re.search(r"smoothstep\s*\(\s*\w*[fF]og_?[sS]tart", p.fsrc) and not re.search(r"<=\s*\w*[fF]og_?[sS]tart", p.fsrc):
+        err("fog: smoothstep(fogStart, ...) without 'if (dist <= fogStart)' first. The game switches fog off for the hand and "
+            "the GUI with FogStart = 3.4e38, and there the result is undefined")
+    blend = (p.json or {}).get("blend")
+    if isinstance(blend, dict) and "core" in os.path.normpath(p.path).split(os.sep) \
+            and (blend.get("srcrgb"), blend.get("dstrgb")) == ("one", "zero"):
+        warn("blend one/zero in a core program: 1.20.1 lets it spill into what is drawn next (a black vignette). "
+             "Use srcalpha / 1-srcalpha and write alpha 1")
+
+
+def check_no_fog(p, err):
+    """Draw it as in the hand or the GUI (FogStart = largest float) and with fog far away: both must look the same."""
+    if "FogStart" not in mc.declared(p.fsrc, "uniform"):
+        return
+    try:
+        e = mc.Effect(p)
+        t = e.s.get("still_tick", e.ticks // 2)
+        pictures = []
+        for start, end in ((3.4028235e38, 64.0), (1.0e5, 2.0e5)):
+            e.s = dict(e.s, uniforms=dict(e.s.get("uniforms", {}), FogStart=start, FogEnd=end, FogColor=[0.7, 0.8, 1.0, 1.0]))
+            pictures.append(e.flat(t, 2).astype("i4"))
+    except mc.ShaderError:
+        return                                  # no preview settings or pictures: nothing to compare
+    if abs(pictures[0] - pictures[1]).max() > 2:
+        err("fog: with FogStart = 3.4e38 (hand, GUI) it is drawn in the fog colour. Return 0 when dist <= fogStart")
+
+
 def check_link(p, err):
     outs, ins = mc.declared(p.vsrc, "out"), mc.declared(p.fsrc, "in")
     for name, typ in ins.items():
@@ -156,8 +185,10 @@ def main():
                         check_text(p, err, warn)
                         check_json(p, err, warn)
                         check_link(p, err)
+                        check_habits(p, err, warn)
                     if not a.no_gl:
                         mc.compile_program(p).release()
+                        check_no_fog(p, err)
                 except mc.ShaderError as e:
                     err("[%s] %s" % (v, "\n        ".join(str(e).splitlines())))
         state = "FAIL" if errors else ("warn" if warns else "ok")

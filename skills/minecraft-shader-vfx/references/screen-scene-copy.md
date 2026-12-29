@@ -80,8 +80,12 @@ distortion quads do not bend each other. Both are fine at this scale.
 ## Blend state: 1.20.1 and 1.21.1 differ
 
 In 1.20.1 the `"blend"` entry of a core shader JSON is applied when the shader is bound and wins over
-`RenderSystem` calls. In 1.21.1 core shaders no longer read it. So do both: write one/zero in the JSON
-**and** call `RenderSystem.disableBlend()`.
+`RenderSystem` calls. In 1.21.1 core shaders no longer read it. So do both: write alpha 1 with the blend of
+the vanilla programs in the JSON (`srcalpha`, `1-srcalpha`) **and** call `RenderSystem.disableBlend()`.
+
+Do not write one/zero in the JSON, although the picture is opaque. 1.20.1 remembers the blend of the last core shader and changes it again when
+the next shader is bound. What is drawn right after `RenderGuiEvent.Pre` is the vignette: it then lost its own blend and covered the
+screen in black. Seen in the game on Forge 1.20.1. `shader_check.py` warns about it.
 
 ## Several effects
 

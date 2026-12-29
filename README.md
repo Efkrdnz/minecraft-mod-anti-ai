@@ -91,7 +91,9 @@ Pixelated, uneven, few colours, stepped in ticks: 46 core shaders for slashes, b
 </p>
 <img src="skills/minecraft-shader-vfx/preview/zone_effects.gif" alt="shield, aura, rift, void pool, danger zone, domain" width="100%">
 
-These are drawn outside the game, in a small test scene. They have not been tried in Minecraft yet.
+These pictures are drawn outside the game, in a small test scene. The effects of this and the next two skills also ran in the real game on
+29 December 2026, in a test mod for NeoForge 1.21.1 and Forge 1.20.1. Not tried yet: Fabric, shader packs (Iris, Oculus), a real
+graphics card (the test used a software renderer) and multiplayer.
 
 #### Weapon slashes
 

@@ -102,7 +102,7 @@ With Iris or Oculus and a pack **in use**:
 
 Do this: full-screen effects stay on (they only need the finished picture). World distortion quads are
 replaced by a drawn sprite when `IrisApi.getInstance().isShaderPackInUse()` is true. Offer the player a
-config switch, because no rule fits every pack. Not tested in game; see `references/sources.md`.
+config switch, because no rule fits every pack. Not tested with a pack; see `references/sources.md`.
 
 ## 7. Comfort: do not ship without it
 

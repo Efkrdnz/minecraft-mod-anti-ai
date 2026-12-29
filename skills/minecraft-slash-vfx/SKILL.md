@@ -110,10 +110,13 @@ Iris and Oculus do not run a mod's own core shader. `VfxManager` asks every fram
 
 ## Tested so far
 
-Both shaders compile for 1.20.1 and 1.21.1 and pass the style check. The pictures come from the real Java geometry and the real shaders, drawn off screen.
-The Java compiled against small stand-in classes for both versions, and the hit order, packets, life and shader pack path ran there.
-**Nothing has been run in Minecraft yet**: no real compile, no real shader pack, no frame time. Say that to the user and give them
-the check list at the end of `references/hookup.md`.
+**Ran in the real game on 2026-12-29:** a test mod made of this skill and its two sisters was built and started on NeoForge 21.1.269 (1.21.1) and
+Forge 47.4.0 (1.20.1). Real sword swings on dummies were filmed from outside and in first person: the layers, the hit order and the impact
+lines came out as in the preview, which itself is drawn off screen.
+
+**Not tried:** Fabric, a shader pack (Iris, Oculus), a real graphics card (it ran on a software renderer), two players or a dedicated
+server, night, uneven ground, frame time. Say that to the user and give them the
+check list at the end of `references/hookup.md`.
 
 ## See also
 

@@ -1,5 +1,5 @@
 {
-  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero" },
+  "blend": { "func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha" },
   "vertex": "examplemod:screen_quad",
   "fragment": "examplemod:screen_impact",
   "attributes": [ "Position" ],

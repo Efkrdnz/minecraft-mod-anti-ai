@@ -98,7 +98,7 @@ Ask before you install anything on the user's computer. Details and the preview 
 
 | Script | Says |
 |---|---|
-| `scripts/shader_check.py` | does it compile and link for 1.20.1 and 1.21.1, do JSON and GLSL agree |
+| `scripts/shader_check.py` | does it compile and link for 1.20.1 and 1.21.1, do JSON and GLSL agree, is it right without fog (hand, GUI) |
 | `scripts/shader_preview.py` | PNG frames, a tick sheet and a GIF on grass, stone or night |
 | `scripts/style_lint.py` | smooth gradients, too many colours, no texel snap, mirror or wheel symmetry, sliding motion |
 | `scripts/irregularity.py` | how uneven, over several seeds |
@@ -118,12 +118,17 @@ A pass means nothing obvious is wrong. It does not mean the effect is good: look
 | `additive`, bloom, white core | the brightest ramp shade on 5 to 10 percent of the texels |
 | uniforms set per effect in one batch | vertex colour: a batch draws with the last uniform |
 | `blend` only in the JSON | set it in the render type; 1.21.1 ignores the JSON value |
+| `blend` one/zero in a core JSON | `srcalpha`, `1-srcalpha` and alpha 1; on 1.20.1 one/zero spills into the next thing drawn |
+| `smoothstep(FogStart, FogEnd, d)` | `px_fog_amount`, or test `d <= FogStart` first: in the hand and the GUI FogStart is 3.4e38 |
 
 ## Tested so far
 
-Every program compiles for both versions and was drawn off screen and looked at, on one software driver. The Java was checked for
-syntax, names and types against stand-in classes. **Nothing has been run in Minecraft or with a real shader pack yet.** Say that to
-the user when you use it. Sources and the open list: `references/sources.md`.
+**Ran in the real game on 2026-12-29:** a test mod made of this skill and its two sisters was built and started on NeoForge 21.1.269 (1.21.1) and
+Forge 47.4.0 (1.20.1). All core programs loaded, and every effect was drawn, once with its shader and once with its baked sheet.
+
+**Not tried:** the post chain and GeckoLib classes, Fabric, a shader pack (Iris, Oculus), a real graphics card (it ran on a software renderer), two players or a dedicated
+server, night, uneven ground, frame time. Say that to the user when you use it. Sources and the open list:
+`references/sources.md`.
 
 ## See also
 

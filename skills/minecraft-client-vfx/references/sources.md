@@ -10,14 +10,15 @@ Read on 2026-12-29. API facts and ideas only: Java and textures here are our own
 | the same code drawn: `preview/shapes.png`, `preview/ground_slam.gif` | looked at |
 | timing and budget maths, run as unit tests | pass |
 | the real `VfxManager` on hand-written stand-in classes, Forge and NeoForge folders | passes: packets, one draw per type, duplicates, pack switched mid-effect, dimension change, delayed start, late or missing owner, invisible owner, death, both stops, first and third person, particle setting, budget, latecomers, rejoin |
-| Java, three loaders | no syntax or type error between our own classes. Game method signatures compared with Parchment |
+| a test mod in the real game, NeoForge 21.1.269 and Forge 47.4.0 | builds, also against a recompiled Minecraft; manager, packets and examples work. Software renderer, flat world, noon, one player |
+| Java for Fabric | no syntax or type error between our own classes. Not built, not run |
 
-**Not checked: nothing was compiled against or run in the real game**, with a shader pack, Sodium, Embeddium or Fabulous graphics, and
-no frame time was measured. The download servers of Mojang and the loaders could not be reached.
+**Not checked:** Fabric in the game, a shader pack, Sodium, Embeddium, Fabulous graphics, a real graphics card, two players, a dedicated
+server, night, uneven ground. No frame time was measured.
 
 ## Verify in the game first
 
-1. Build it, then try `CUT_MARK` and `GROUND_SLAM`. Look through water, and at night.
+1. `CUT_MARK` and `GROUND_SLAM` through water, at night and on slopes.
 2. All limits in `references/performance.md` are starting values, not measurements.
 3. `getGameTimeDeltaPartialTick(false)` under `/tick freeze`.
 4. Model-view state at `AFTER_LEVEL` and the terrain stages. The stages used here are the safe ones.

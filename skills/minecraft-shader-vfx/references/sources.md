@@ -13,11 +13,14 @@ Read on 2026-12-29. Ideas and API facts only: shaders, textures and Java here ar
 | `ZoneMeshes.inZone` against `zone_rim`, 5 radii, 8 seeds | the same blocks, texel for texel |
 | the hash in `drawn_shape.glsl` | equals an integer model on 65,536 cells, no visible bias |
 | every method of `ZoneRecipes`, 8 seeds, 100 ticks, both draw paths, on stand-in classes | data bytes 0 to 255, sheet coordinates inside the sheet, no missing file |
-| a test mod put together by following the steps of the three VFX skills | found ten gaps, fixed on 2026-12-29. Not built against the game yet |
-| Java, three loaders | no syntax or type error between our own classes. Names looked up in loader sources and mappings |
+| a test mod put together by following the steps of the three VFX skills | found ten gaps, fixed on 2026-12-29 |
+| **that mod in the real game**, NeoForge 21.1.269 (1.21.1) and Forge 47.4.0 (1.20.1) | builds, also against a recompiled Minecraft. All core programs load. 52 entries drawn with shaders and again with the sheets. Three more faults found and fixed: fog in hand and GUI, charge core inside the body, black screen on Forge during screen effects |
+| Java for Fabric | no syntax or type error between our own classes. Names looked up in Fabric sources and mappings. Not built, not run |
 
-**Not checked: nothing ran in Minecraft, on a real graphics card, or with Iris, Oculus, Sodium or Embeddium.** Mojang's and the loaders'
-download servers could not be reached, so there was no compile against the real game either. Speed was not measured.
+The game ran on a software renderer (Mesa llvmpipe), in one flat world at noon, fancy graphics, GUI scale 2, one player.
+
+**Not checked:** the post chain (`screen-post-chain.md`) and the GeckoLib classes, Fabric in the game, a real graphics card, Iris, Oculus, Sodium, Embeddium, two players, a dedicated server, night, uneven
+ground, other GUI scales. Speed was not measured.
 
 Known exceptions: `domain_floor` reads as mirrored because it fills its square; `zone_rim` with
 `DISC` or `ROUND` keeps a regular outline, because it must be exact; `cut_line` looks alike for some seeds.
@@ -25,13 +28,12 @@ Known exceptions: `domain_floor` reads as mirrored because it fills its square; 
 ## Verify in the game first
 
 1. Everything about shader packs: read from Iris and Oculus source, not seen. Also the screen effects drawn after the pack.
-2. One namespaced `#moj_import` on your loader.
+2. Fabric: one namespaced `#moj_import`, the mixins, `END` beside Iris.
 3. Water in front of and behind a cutout effect, and Fabulous graphics.
-4. 1.20.1: the JSON `blend` against the render type's blend. Keeping both equal is right either way.
+4. GeckoLib: a dissolve and one overlay on a Gecko mob.
 5. `UV1` on quads with Sodium or Embeddium.
-6. Names from general knowledge: `getPercentFrozen`, `getUseItem`, `displayFireAnimation`, `Options.hideLightningFlash()`,
-   `PostChain.process`, `Axis.YP`, `renderToBuffer` with four floats on 1.20.1. The IDE shows a wrong name at once.
-7. Forge 1.20.1 `AFTER_LEVEL` and its pose stack; `RenderGuiEvent.Pre` with the HUD hidden; Fabric `END` beside Iris.
+6. `PostChain.process` and the rest of `screen-post-chain.md`: names from general knowledge, never built.
+7. `RenderGuiEvent.Pre` with the HUD hidden.
 8. Cover passes on mobs (same model drawn twice) on real cards. Vanilla does the same for its own layers.
 9. The Fabric mixins and the access lines: written from mappings, not loaded. `register` of `CoreShaderRegistrationCallback` throws `IOException`, read in
    the 1.21.1 source.

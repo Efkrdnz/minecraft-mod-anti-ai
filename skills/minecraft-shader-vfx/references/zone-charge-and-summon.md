@@ -32,6 +32,9 @@ outlines and picks one at random every 4 ticks.
 **What breaks the symmetry**: 70 percent of the shards come from below or the sides, the lump has 6 or 7 unequal facets with one
 flat colour each, a square hot spot off its middle, chips at uneven distances.
 
+**On others**: at the right hand, half a body width plus 0.35 blocks ahead. In the middle of the body the model hides the lump and only
+shards are seen.
+
 **First person**: place it 0.35 blocks right and 0.35 down from the view line, 0.9 ahead, and draw it at stage size minus one.
 Shards that cross the middle of the screen are the first thing to remove.
 

@@ -79,9 +79,13 @@ your own outside the generated one.
 
 ## Tested so far
 
-The shape code ran and every quad came out flat, at the right texel size. The manager ran on stand-in classes: packets, late joiners,
-dimension change, death, budget. **Nothing was compiled against or run in Minecraft yet**, and no frame time was measured. Say that to
-the user, and give them the checks of step 7.
+**Ran in the real game on 2026-12-29:** a test mod made of this skill and its two sisters was built and started on NeoForge 21.1.269 (1.21.1) and
+Forge 47.4.0 (1.20.1). The manager, the packets of a single-player world and the example effects worked there. Late joiners,
+dimension change, death and the budget ran only on stand-in classes.
+
+**Not tried:** Fabric, a shader pack (Iris, Oculus), a real graphics card (it ran on a software renderer), two players or a dedicated
+server, night, uneven ground, frame time. Say that to the user, and give them the
+checks of step 7.
 
 ## See also
 

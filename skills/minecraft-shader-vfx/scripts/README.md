@@ -10,7 +10,7 @@ the text checks. They were run on Linux only; Windows and macOS are not tried ye
 
 | Script | Use |
 |---|---|
-| `shader_check.py DIR` | compile and link for both versions; do JSON, GLSL and vertex elements agree |
+| `shader_check.py DIR` | compile and link for both versions; do JSON, GLSL and vertex elements agree; does it survive the switched-off fog of hand and GUI |
 | `shader_preview.py DIR -o out/` | pictures and a GIF, by day and by night, next to a player |
 | `style_lint.py DIR` | texel snap, colours, smooth ramps, haze, computed symmetry, sliding motion |
 | `irregularity.py DIR` | how uneven the shape is, over several seeds |
@@ -77,6 +77,8 @@ problem. It does not mean the effect looks good: open the pictures.
 
 ## What this does not prove
 
-- Not the game: registration, render state, sorting, light, resource reload and shader packs are untested.
+- Not the game. The first run in the game found three faults that every preview had passed: fog in the hand, an effect hidden in the body,
+  and a blend that spilled into the vignette. The tools now look for the first and the last.
 - One driver so far (Mesa llvmpipe). NVIDIA, AMD and macOS can reject or accept other things.
 - The Java. `gradlew compileJava` in the mod is the check for that.
+- Shader packs, sorting against water, and frame time.

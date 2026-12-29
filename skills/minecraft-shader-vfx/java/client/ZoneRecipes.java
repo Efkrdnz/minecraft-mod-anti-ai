@@ -227,7 +227,7 @@ public final class ZoneRecipes {
             Vec3 right = look.cross(up);
             boolean mine = firstPerson(holder);
             Vec3 at = mine ? camera.add(look.scale(0.9)).add(right.scale(0.35)).subtract(up.scale(0.35))
-                    : holder.getPosition(partial).add(0, holder.getBbHeight() * 0.6, 0);
+                    : inFront(holder, partial);
             int stage = Math.max(0, (age < 12 ? 0 : age < 26 ? 1 : age < 44 ? 2 : 3) - (mine ? 1 : 0));
             int release = closing < 0 ? 0 : Math.min(10, closing + 1);
             float[] r = {(float) right.x, (float) right.y, (float) right.z}, u = {(float) up.x, (float) up.y, (float) up.z};
@@ -236,6 +236,13 @@ public final class ZoneRecipes {
                     release > 0 ? null : "charge_core",
                     out -> ZoneMeshes.facing(ZoneSheets.cells(out, "charge_core", age / 4), 1.5f, 1.5f, r, u, stage, seed, 0, 0));
         });
+    }
+
+    /** At the right hand, in front of the body: in the middle of it the model would hide the core. */
+    private static Vec3 inFront(LivingEntity holder, float partial) {
+        double yaw = Math.toRadians(holder.yBodyRot), sin = Math.sin(yaw), cos = Math.cos(yaw), side = holder.getBbWidth() * 0.5;
+        double ahead = holder.getBbWidth() * 0.5 + 0.35;
+        return holder.getPosition(partial).add(-sin * ahead - cos * side, holder.getBbHeight() * 0.6, cos * ahead - sin * side);
     }
 
     /** Pool and torn curtain, 52 ticks. Make the creature visible on tick 18. */

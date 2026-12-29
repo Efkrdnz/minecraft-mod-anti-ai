@@ -11,8 +11,8 @@ import net.minecraft.client.renderer.ShaderInstance;
 import net.minecraft.world.phys.Vec3;
 
 /** The five building-block shaders of references/uneven.md. They set uniforms and have no sheet for shader packs. */
-final class SampleShapes extends RenderType {
-    static final String[] NAMES = {"broken_ring", "ragged_burst", "leaning_orb", "shard_scatter", "mask_erosion"};
+public final class SampleShapes extends RenderType {
+    public static final String[] NAMES = {"broken_ring", "ragged_burst", "leaning_orb", "shard_scatter", "mask_erosion"};
     private static final Map<String, RenderType> TYPES = new HashMap<>();
 
     private SampleShapes() {
@@ -21,7 +21,7 @@ final class SampleShapes extends RenderType {
     }
 
     /** From RegisterShadersEvent, before VfxShaderEvents reads the list. */
-    static void register() {
+    public static void register() {
         for (String name : NAMES) VfxShaders.ALL.put(name, DefaultVertexFormat.POSITION_TEX_COLOR);
     }
 
@@ -36,7 +36,7 @@ final class SampleShapes extends RenderType {
     }
 
     /** right and up are half the quad. v runs from the top down, as in the previews. */
-    static void draw(String name, PoseStack stack, MultiBufferSource.BufferSource buffers, Vec3 camera, Vec3 at, Vec3 right, Vec3 up,
+    public static void draw(String name, PoseStack stack, MultiBufferSource.BufferSource buffers, Vec3 camera, Vec3 at, Vec3 right, Vec3 up,
                      int age, int seed) {
         ShaderInstance shader = VfxShaders.get(name);
         if (shader == null || !VfxShaders.usable(name)) return;

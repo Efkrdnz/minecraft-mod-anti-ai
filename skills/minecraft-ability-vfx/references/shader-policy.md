@@ -35,4 +35,5 @@ fine when it earns its place and ends up looking like the other two.
 - **Upkeep.** Shader registration and render types were rewritten in 1.21.2 and 1.21.5. A sprite survives a port, a shader needs work.
 - **Testing.** Say which versions it was tried on, and whether a pack was on.
 
-Not tried in the game yet: this comes from the source of Iris, Oculus and the loaders.
+The shader pack lines come from the source of Iris and Oculus and were not tried with a pack. The shaders and the sheets themselves ran in
+the game on NeoForge 1.21.1 and Forge 1.20.1 on 2026-12-29, without a pack; Fabric was not run.

@@ -156,6 +156,7 @@ vec3 px_light(vec3 color, vec3 lightColor, float emissive) {
 
 // 0 near, 1 in full fog.
 float px_fog_amount(float dist, float fogStart, float fogEnd) {
+    if (dist <= fogStart) return 0.0;       // hand and GUI: the game switches fog off with a huge fogStart
     return dist < fogEnd ? smoothstep(fogStart, fogEnd, dist) : 1.0;
 }
 

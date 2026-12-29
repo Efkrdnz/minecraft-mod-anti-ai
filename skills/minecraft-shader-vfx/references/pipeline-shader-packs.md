@@ -1,7 +1,7 @@
 # Iris, Oculus, Sodium, Embeddium, OptiFine
 
 Read from the source of Iris (branches 1.20.1, 1.21.1, 1.21.11, 26.4), Oculus 1.20.1, Sodium 1.21.1
-and Embeddium 20.1. Not run in a game.
+and Embeddium 20.1. Not run with a pack.
 
 ## What happens to a custom core shader with a pack on
 
