@@ -26,8 +26,7 @@ them together if they are installed. This skill also works without them.
 
 **Improving a user's vague prompt**: rewrite it, show the rewritten version in one
 short block, then work from it. Do not send the user a list of terms to choose from.
-If the user writes Turkish, use the Turkish wording from the entries and keep the
-English term in brackets.
+Answer in the user's language and keep the English term.
 
 **Reviewing**: go through the fault table, name the fault, say where it is (row and
 column), and fix it.
@@ -54,22 +53,22 @@ More pairs: [references/prompts.md](references/prompts.md)
 
 In order of effect on typical AI output.
 
-| Term | Turkish | Say it like this |
-|---|---|---|
-| **Pixel cluster** | piksel kümesi | shade in clusters of 2-6 px, at most 3 single pixels |
-| **Hue shifting** | renk tonu kaydırma | shadows 10-20 degrees per step toward blue/purple, lights toward yellow |
-| **No pillow shading** | yastık gölgeleme yok | lightest area touches the top-left edge, darkest the bottom-right |
-| **Silhouette, read at 1x** | siluet, gerçek boyutta okunurluk | one flat color first; must be nameable at 16x16 |
-| **Material read** | malzeme okunurluğu | must read as metal or wood in gray, without color |
-| **Planes / facets** | yüzeyler / fasetler | 3 planes, one flat shade each, hard edges |
-| **Selective outline** | seçici dış çizgi | own dark shades, lighter where light hits, no black |
-| **Value contrast** | açık-koyu farkı | low on filler blocks, high on items and ores |
-| **Limited palette** | sınırlı palet | 8 colors or fewer, hex codes listed first |
-| **Seamless, no tiling artifact** | kusursuz döşeme, tekrar izi yok | clusters cross the edges; check an 8x8 wall |
-| **Random variants** | rastgele varyant | 2-3 variants with weights 10 / 2 / 1, plus rotations |
-| **Negative space** | boş alan | half of the face stays in the base shade |
-| **Shared skeleton** | ortak iskelet | same angle, grip and guard in every tier |
-| **Texel density, no mixels** | piksel yoğunluğu | 16 px per block everywhere, nearest neighbour only |
+| Term | Say it like this |
+|---|---|
+| **Pixel cluster** | shade in clusters of 2-6 px, at most 3 single pixels |
+| **Hue shifting** | shadows 10-20 degrees per step toward blue/purple, lights toward yellow |
+| **No pillow shading** | lightest area touches the top-left edge, darkest the bottom-right |
+| **Silhouette, read at 1x** | one flat color first; must be nameable at 16x16 |
+| **Material read** | must read as metal or wood in gray, without color |
+| **Planes / facets** | 3 planes, one flat shade each, hard edges |
+| **Selective outline** | own dark shades, lighter where light hits, no black |
+| **Value contrast** | low on filler blocks, high on items and ores |
+| **Limited palette** | 8 colors or fewer, hex codes listed first |
+| **Seamless, no tiling artifact** | clusters cross the edges; check an 8x8 wall |
+| **Random variants** | 2-3 variants with weights 10 / 2 / 1, plus rotations |
+| **Negative space** | half of the face stays in the base shade |
+| **Shared skeleton** | same angle, grip and guard in every tier |
+| **Texel density, no mixels** | 16 px per block everywhere, nearest neighbour only |
 
 ## Fault table: what you see, what it is called, what to ask for
 

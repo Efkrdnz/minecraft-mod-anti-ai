@@ -7,7 +7,7 @@ are starting points and pass `ramp_check.py`; take yours from the mod's own styl
 ## Contents
 1 Ore · 2 Sword · 3 Wall block · 4 Gem · 5 Armor set · 6 Machine · 7 Glowing rune
 block · 8 Leaves · 9 Food · 10 Tool tiers · 11 "It looks AI-made" review ·
-12 Dyeable bag · Templates · Turkish versions
+12 Dyeable bag · Templates
 
 ## 1. Ore
 **Vague**: "Make a mythril ore texture, make it look magical."
@@ -176,20 +176,3 @@ Review:
 Name the faults in this texture with their pixel art terms, with row and column.
 Fix the worst three by moving or removing pixels, not by adding colors.
 ```
-
-## Turkish versions (Türkçe örnekler)
-
-**Item**: "16x16 eşya: gök çeliği kılıç, 2. kademe. Önce tek renk **siluet** (silhouette),
-gerçek boyutta tanınsın. Metal 3 düz **yüzey** (planes), tek **parlak nokta** (specular).
-**Renk tonu kaydırılmış rampa** (hue shifting): gölgeler maviye, ışıklar sarıya. Pikselleri
-2-6'lık **kümeler** (clusters) hâlinde koy. **Seçici dış çizgi** (selective outline), siyah yok.
-**Yastık gölgeleme** (pillow shading), **gürültü** (noise) ve parlama halesi yok. En fazla 8 renk."
-
-**Blok**: "16x16 zindan tuğlası, **dolgu bloğu** (filler). **Kusursuz döşensin** (seamless),
-kenarda koyu çerçeve olmasın. **Şaşırtmalı örgü** (running bond), 4 sıra. Açık-koyu farkı
-düşük. 3 **rastgele varyant** (weight 10, 2, 1). 8x8 duvar olarak göster; ilk göze batan
-yeri sadeleştir."
-
-**İnceleme**: "Bu dokudaki hataları adıyla söyle: gürültü, yetim piksel, yastık gölgeleme,
-bantlaşma, çift piksel, tırtık, siyah dış çizgi. Satır ve sütun ver. En kötü üçünü piksel
-silerek ya da taşıyarak düzelt, yeni renk ekleme."

@@ -2,13 +2,12 @@
 
 Each pair shows a request as people type it, a rewrite that names decisions, and why
 each term is there. Values are starting points: change them to fit the mod.
-Turkish requests are included because the wording is as vague in any language.
 
 Contents: spell cast, heavy hit, footsteps, boss warning, machine, biome, boss music,
 interface, new mob, block set, treasure, "sounds AI" repair, whole mod brief.
 
 ## 1. Spell cast
-**Vague**: "Make an epic sound for my frost spell." / "Buz büyüme güzel bir ses ekle."
+**Vague**: "Make an epic sound for my frost spell."
 
 **Precise**:
 > Frost cast, one-shot. Foley of ice cubes cracking in a glass, one tapped-glass
@@ -24,7 +23,7 @@ interface, new mob, block set, treasure, "sounds AI" repair, whole mod brief.
 - **The reference event** stops trailer loudness.
 
 ## 2. Heavy hit
-**Vague**: "The hammer hit needs more power." / "Çekiç daha güçlü hissettirsin."
+**Vague**: "The hammer hit needs more power."
 
 **Precise**:
 > Do not raise the volume. Sharper transient (iron on stone, 10 ms), mid-range thump at
@@ -63,7 +62,7 @@ interface, new mob, block set, treasure, "sounds AI" repair, whole mod brief.
 - **Subtitles** make the fight playable without sound.
 
 ## 5. Machine
-**Vague**: "Add a sound to the grinder." / "Makineye çalışma sesi koy."
+**Vague**: "Add a sound to the grinder."
 
 **Precise**:
 > Start 600 ms, seamless 6 s loop, stop 800 ms. Quiet loop of a stone wheel, plus a sound

@@ -49,22 +49,22 @@ No <the default you expect the model to add>.
 
 Ranked by how much they change what a model produces.
 
-| # | Term (Turkish) | Say it like this | Instead of |
+| # | Term | Say it like this | Instead of |
 |---|---|---|---|
-| 1 | Foley, material (foley, malzeme sesi) | "foley of wet clay and gravel" | "a magic sound" |
-| 2 | Variation set (varyasyon) | "5 separate takes, not one file at 5 pitches" | one file on repeat |
-| 3 | Transient (vuruş anı) | "wooden click in the first 10 ms, no leading silence" | a soft whoosh that feels late |
-| 4 | Dry, short tail (kuru, kısa kuyruk) | "dry, tail under 300 ms, no baked-in reverb" | a 2 s cathedral tail |
-| 5 | Mono and attenuation (mono, mesafeyle azalma) | "mono, fades to silence at 16 blocks" | stereo, equally loud near and far |
-| 6 | Audible range (duyulma menzili) | "heard to 48 blocks: volume 3.0 in code, loudness set in the file" | "volume 3 because it is powerful" |
-| 7 | Loudness match (ses düzeyi eşleme) | "within 2 dB of `entity.blaze.shoot` at 4 blocks" | mastered like a trailer |
-| 8 | Mix hierarchy (miks önceliği) | "warning over hit over cast over ambience" | everything loud |
-| 9 | Pitch randomization (rastgele perde) | "pitch 0.9 to 1.1 on every play" | identical pitch |
-| 10 | Telegraph sound (uyarı sesi) | "a rising inhale 20 ticks before the slam" | sound only on impact |
-| 11 | Ambient bed plus additions (ortam yatağı ve ekler) | "quiet loop, 8 short one-shots at 0.0111 per tick" | a 2 minute dark ambience track |
-| 12 | Silence (sessizlik) | "music waits 12000 to 24000 ticks between tracks" | nonstop looping music |
-| 13 | Sound palette (ses paleti) | "every sound from oak, rope, iron and paper" | a new library for each item |
-| 14 | Subtitle (altyazı) | "subtitle: Bellows wheeze" | none, or "Magic sound" |
+| 1 | Foley, material | "foley of wet clay and gravel" | "a magic sound" |
+| 2 | Variation set | "5 separate takes, not one file at 5 pitches" | one file on repeat |
+| 3 | Transient | "wooden click in the first 10 ms, no leading silence" | a soft whoosh that feels late |
+| 4 | Dry, short tail | "dry, tail under 300 ms, no baked-in reverb" | a 2 s cathedral tail |
+| 5 | Mono and attenuation | "mono, fades to silence at 16 blocks" | stereo, equally loud near and far |
+| 6 | Audible range | "heard to 48 blocks: volume 3.0 in code, loudness set in the file" | "volume 3 because it is powerful" |
+| 7 | Loudness match | "within 2 dB of `entity.blaze.shoot` at 4 blocks" | mastered like a trailer |
+| 8 | Mix hierarchy | "warning over hit over cast over ambience" | everything loud |
+| 9 | Pitch randomization | "pitch 0.9 to 1.1 on every play" | identical pitch |
+| 10 | Telegraph sound | "a rising inhale 20 ticks before the slam" | sound only on impact |
+| 11 | Ambient bed plus additions | "quiet loop, 8 short one-shots at 0.0111 per tick" | a 2 minute dark ambience track |
+| 12 | Silence | "music waits 12000 to 24000 ticks between tracks" | nonstop looping music |
+| 13 | Sound palette | "every sound from oak, rope, iron and paper" | a new library for each item |
+| 14 | Subtitle | "subtitle: Bellows wheeze" | none, or "Magic sound" |
 
 ## Words that make sound worse
 

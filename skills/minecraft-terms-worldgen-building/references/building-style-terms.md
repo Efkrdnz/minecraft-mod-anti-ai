@@ -16,7 +16,7 @@ desire path.
 ## Form first
 
 ### Massing
-`general` · TR: kütle düzeni
+`general`
 - **Meaning**: the big volumes of a building before any detail.
 - **Changes**: a main body with wings, a tower, a porch. Replaces one box with decoration glued on.
 - **Prompt**: "3 volumes: main hall 9x13x6, lower side wing about half that size, a stair tower one third higher than the hall; no two roof lines at the same height."
@@ -24,7 +24,7 @@ desire path.
 - **Overuse**: more than 4 volumes on a small house looks like a pile.
 
 ### Silhouette
-`general` · TR: siluet
+`general`
 - **Meaning**: the outline seen against the sky.
 - **Changes**: players recognise the place at 100+ blocks. AI builds end in a flat top or an even battlement.
 - **Prompt**: "Judge it as a solid black shape from 4 sides; the outline needs one clear high point and one broken edge."
@@ -32,7 +32,7 @@ desire path.
 - **Overuse**: spikes everywhere kill the outline just as much.
 
 ### Footprint
-`general` · TR: taban planı
+`general`
 - **Meaning**: the outline on the ground.
 - **Changes**: L, T or offset plans with a reason for each part instead of a square.
 - **Prompt**: "L-shaped footprint; the short leg is the stable because it opens to the road."
@@ -40,7 +40,7 @@ desire path.
 - **Overuse**: a jagged outline with no use behind it looks random. A shrine or a barracks may be symmetrical.
 
 ### Hierarchy and focal point
-`general` · TR: öncelik sırası, odak noktası
+`general`
 - **Meaning**: one part matters most and gets the most contrast, height or light. The rest supports it.
 - **Changes**: the eye lands on the door, the altar or the broken tower. AI spreads the same detail over every wall.
 - **Prompt**: "Focal point is the gate: about 25% taller than the wall beside it, the only place with polished stone and lanterns."
@@ -48,7 +48,7 @@ desire path.
 - **Overuse**: two focal points on one side cancel out.
 
 ### Blockout
-`general` · TR: kaba model (blockout)
+`general`
 - **Meaning**: a quick version in plain blocks to test size, view and route before decorating.
 - **Changes**: size mistakes show up in minutes, and the agent can show you a version to approve.
 - **Prompt**: "First give me a wool blockout with room names and sizes. Stop there until I approve."
@@ -56,7 +56,7 @@ desire path.
 - **Overuse**: not needed for a well or a camp.
 
 ### Human scale
-`general` · TR: insan ölçeği
+`general`
 - **Meaning**: sizes that fit the people who use the place.
 - **Changes**: rooms feel lived in. AI rooms are 2 high and cramped, or 12 high and empty.
 - **Prompt**: "Ceilings 3 to 4 blocks in homes, 5 to 7 in the hall; doors 2 high; no room larger than 7x7 except the hall."
@@ -66,7 +66,7 @@ desire path.
 ## Walls and roofs
 
 ### Relief (depth)
-`general` · TR: derinlik, cephe hareketi
+`general`
 - **Meaning**: parts of a wall sit forward or back, so they cast shadows.
 - **Changes**: the biggest single fix for a flat wall.
 - **Prompt**: "Posts one block in front of the wall, infill set back; any wall wider than 5 blocks has at least 2 depth layers."
@@ -74,7 +74,7 @@ desire path.
 - **Overuse**: depth needs a structural reason (post, window, buttress). Random bumps look like damage. Three layers are enough.
 
 ### Reveal
-`general` · TR: pencere veya kapı girintisi
+`general`
 - **Meaning**: the inner side of an opening, showing how thick the wall is.
 - **Changes**: windows and doors get shadow and the wall looks heavy.
 - **Prompt**: "Set doors 1 block back; use panes, not glass blocks; add an upside-down stair as a sill or lintel."
@@ -82,7 +82,7 @@ desire path.
 - **Overuse**: 2+ deep on a thin hut looks like a bunker.
 
 ### Bay rhythm
-`general` · TR: aks düzeni, cephe ritmi
+`general`
 - **Meaning**: a wall divided by posts into repeating sections.
 - **Changes**: order with small breaks: post, window, post, door, post. Replaces scattered windows.
 - **Prompt**: "Bays of 3 blocks between 1-block posts; one bay holds the door, one is bricked up."
@@ -90,7 +90,7 @@ desire path.
 - **Overuse**: more than 5 equal bays need one that differs.
 
 ### Plinth and foundation
-`general` · TR: subasman, temel
+`general`
 - **Meaning**: the heavier base a building stands on.
 - **Changes**: the wall no longer grows straight from grass, and no dirt shows under a corner on a slope.
 - **Prompt**: "Cobble and stone foundation 3 to 5 blocks deep, 1 block wider than the wall on the downhill side, with steps to the door."
@@ -98,7 +98,7 @@ desire path.
 - **Overuse**: a tall even base under every hut looks like a pedestal.
 
 ### String course and cornice
-`general` · TR: kat silmesi, saçak silmesi
+`general`
 - **Meaning**: a thin horizontal band between floors, and a stronger one under the roof.
 - **Changes**: shows floor heights and gives tall walls scale.
 - **Prompt**: "A slab or stair band at the second floor line, and a stair cornice under the roof edge."
@@ -106,7 +106,7 @@ desire path.
 - **Overuse**: a band on every layer makes stripes.
 
 ### Buttress and corbel
-`general` · TR: payanda, konsol taşı
+`general`
 - **Meaning**: a buttress props a wall from outside. A corbel is a stone step that carries something above.
 - **Changes**: high walls and overhangs look held up.
 - **Prompt**: "Buttress every 6 blocks on the tall side, 2 deep at the base and 1 at the top; corbels under the balcony."
@@ -114,7 +114,7 @@ desire path.
 - **Overuse**: on a one-floor cottage it is costume.
 
 ### Eaves (roof overhang)
-`general` · TR: saçak
+`general`
 - **Meaning**: the part of the roof that sticks out past the wall.
 - **Changes**: a shadow line and a proper end. A roof flush with the wall looks unfinished.
 - **Prompt**: "Roof overhangs 1 block on all sides, 2 above the door, with upside-down stairs under the edge."
@@ -122,7 +122,7 @@ desire path.
 - **Overuse**: more than 2 needs posts or brackets. Stone keeps may have none.
 
 ### Roof pitch and dormer
-`general` · TR: çatı eğimi, çatı penceresi
+`general`
 - **Meaning**: how steep the roof is; a dormer is a small roofed window in it.
 - **Changes**: steep roofs suit snow and thatch, low ones suit dry places. The roof stops being a pyramid.
 - **Prompt**: "45 degree gable roof, ridge running along the long side, one dormer off centre, chimney at the hearth wall."
@@ -132,7 +132,7 @@ desire path.
 ## Palette and surface
 
 ### Palette ratio (60/30/10)
-`general` · TR: palet oranı
+`general`
 - **Meaning**: main material about 60%, second 30%, accent 10%.
 - **Changes**: calm and readable. Fixes both the one-block box and the twelve-block mess.
 - **Prompt**: "60% stone brick family, 30% spruce, 10% copper; 3 to 4 materials, with cracked and mossy variants counted inside their family."
@@ -140,7 +140,7 @@ desire path.
 - **Overuse**: do not solve it exactly; ratios are for the look, not for a test.
 
 ### Value (squint test)
-`general` · TR: açıklık-koyuluk değeri, göz kısma testi
+`general`
 - **Meaning**: how light or dark a block is, whatever its colour.
 - **Changes**: neighbouring blocks blend or separate on purpose.
 - **Prompt**: "Variants inside a wall stay close in value; frame and wall differ clearly. Check a grayscale screenshot."
@@ -148,7 +148,7 @@ desire path.
 - **Overuse**: everything at one value turns into fog.
 
 ### Gradient
-`general` · TR: geçişli palet
+`general`
 - **Meaning**: an ordered row of blocks from light to dark, used step by step.
 - **Changes**: darker at damp or hidden parts and lighter at exposed ones, so the wall has light and age.
 - **Prompt**: "Order: calcite, diorite, andesite, stone, cobbled deepslate. Move one step at a time, darkest at the base and under sills."
@@ -156,7 +156,7 @@ desire path.
 - **Overuse**: flat horizontal bands of each block ("sandwiching") look like a cake. Skip it on small huts.
 
 ### Cluster versus splatter
-`general` · TR: öbekli doku / serpme doku
+`general`
 - **Meaning**: a cluster is an uneven group of the same variant. Splatter is single blocks thrown in at random.
 - **Changes**: the strongest cure for the AI wall where every third block is a random variant.
 - **Prompt**: "Place mossy and cracked blocks in uneven groups of 3 to 7 near corners, windows and the base; leave whole areas clean; no single scattered blocks."
@@ -164,7 +164,7 @@ desire path.
 - **Overuse**: clusters in rows look like tiles.
 
 ### Weathering
-`general` · TR: hava etkisiyle eskime
+`general`
 - **Meaning**: wear that follows water, wind and use.
 - **Changes**: moss where it is damp, stains under sills, worn steps. Not an even 20% everywhere.
 - **Prompt**: "Moss on the north side and lowest 2 rows, darker streaks 2 to 3 blocks long under windows, coarse dirt at the door, clean stone under the eaves."
@@ -172,7 +172,7 @@ desire path.
 - **Overuse**: new or cared-for buildings need almost none.
 
 ### Ruin logic (collapse and rubble)
-`general` · TR: yıkım mantığı, moloz
+`general`
 - **Meaning**: a building falls in an order: roof first, then upper walls, corners last. What fell lies below.
 - **Changes**: a believable ruin. AI removes random blocks and leaves no rubble.
 - **Prompt**: "The roof is gone except 2 beams; the south wall steps down from 6 to 1 block; rubble of the same materials in a slope inside; corners stand highest."
@@ -182,7 +182,7 @@ desire path.
 ## Composition
 
 ### Asymmetry
-`general` · TR: asimetri
+`general`
 - **Meaning**: the two sides differ but still balance.
 - **Changes**: looks added to over the years. Mirror halves are an AI mark on homes and farms.
 - **Prompt**: "The door is one bay off centre; a big chimney on the left is balanced by a low shed on the right."
@@ -190,7 +190,7 @@ desire path.
 - **Overuse**: temples, gates and palaces should be symmetrical, with damage or use breaking it.
 
 ### Rule of odds
-`general` · TR: tek sayı kuralı
+`general`
 - **Meaning**: odd counts and widths give a real centre and look less stiff than pairs.
 - **Changes**: a middle for the door and roof ridge; groups of 3 props instead of 2 or 4.
 - **Prompt**: "Walls 5, 7 or 9 wide; props in groups of 3 with different heights."
@@ -198,7 +198,7 @@ desire path.
 - **Overuse**: a 2-wide double door needs an even wall.
 
 ### Negative space (rest area)
-`general` · TR: boş alan, dinlenme alanı
+`general`
 - **Meaning**: plain surface left empty on purpose.
 - **Changes**: detail becomes readable because something near it is quiet.
 - **Prompt**: "Leave about half of each wall as plain main block; put detail only at the openings, corners and base."
@@ -206,7 +206,7 @@ desire path.
 - **Overuse**: a long empty wall without relief is simply unfinished.
 
 ### Overdetail
-`general` · TR: aşırı detay
+`general`
 - **Meaning**: so many shapes that none can be read. Also called noise or too much greebling.
 - **Changes**: naming it as a limit stops trapdoors and buttons on every block.
 - **Prompt**: "Every detail must do a job (support, sill, shutter, storage). Remove any that does not; at most 3 detail block types per wall."
@@ -214,7 +214,7 @@ desire path.
 - **Overuse**: do not strip it to a box either.
 
 ### Vernacular style
-`general` · TR: yöresel mimari
+`general`
 - **Meaning**: ordinary buildings made from what is nearby, shaped by weather and custom.
 - **Changes**: each biome's huts differ for a reason. Replaces one medieval house in every biome.
 - **Prompt**: "Fen huts: mangrove and mud brick, on stilts 2 blocks high, reed roof. List which local block each part uses."
@@ -222,7 +222,7 @@ desire path.
 - **Overuse**: imported material is a good exception when it tells a story, such as one marble grave.
 
 ### Functional interior
-`general` · TR: işlevli iç mekan
+`general`
 - **Meaning**: each room has a user and a task, and the furniture shows it.
 - **Changes**: replaces an empty room with a chest and a torch in the middle.
 - **Prompt**: "Ground floor: tannery with 2 cauldrons, drying rack, hides by the door. Upstairs: one bed, one chest, a window to the yard. Name the owner's job first."
@@ -230,7 +230,7 @@ desire path.
 - **Overuse**: blocks in the walking line annoy players; keep a 2-wide route.
 
 ### Motivated light
-`general` · TR: kaynağı belli ışık
+`general`
 - **Meaning**: all light comes from something that would be there: hearth, lantern, window, lava.
 - **Changes**: replaces glowstone in the ceiling and torches at even steps.
 - **Prompt**: "Light only from the hearth, 2 lanterns on hooks and the windows; let the far corners stay dim."
@@ -240,7 +240,7 @@ desire path.
 ## Ground around the build
 
 ### Seven-block rule
-`minecraft` · TR: yedi blok kuralı
+`minecraft`
 - **Meaning**: a builders' habit: in natural shapes never run more than 7 blocks in a straight line.
 - **Changes**: hills, shores, paths and trees lose their machine-made edges.
 - **Prompt**: "In terrain, paths and ponds no straight edge longer than 7 blocks; vary step lengths 1, 3, 2, 5."
@@ -248,7 +248,7 @@ desire path.
 - **Overuse**: not for houses, walls or canals, which should be straight.
 
 ### Desire path
-`general` · TR: patika, insanların açtığı yol
+`general`
 - **Meaning**: a trail worn by people taking the easiest way.
 - **Changes**: paths link the door, well and field, and fade at the ends. Replaces a straight 3-wide road from nowhere.
 - **Prompt**: "Trail 1 to 2 wide from door to well to field, around the slope; mix dirt path, coarse dirt and grass, thinning out over the last 8 blocks."

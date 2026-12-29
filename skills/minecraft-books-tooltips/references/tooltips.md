@@ -136,12 +136,12 @@ Shadows fade at sunrise
 }
 ```
 
-`tr_tr.json`, same keys, same length:
+`de_de.json`, same keys, same length:
 ```json
 {
-  "item.mymod.shadow_blade": "Gölge Kılıcı",
-  "item.mymod.shadow_blade.desc": "Ölen yaratıkları gölge olarak kaldırır",
-  "tooltip.mymod.hold_shift": "Ayrıntılar için %s basılı tut"
+  "item.mymod.shadow_blade": "Schattenklinge",
+  "item.mymod.shadow_blade.desc": "Erhebt Gefallene als Schatten",
+  "tooltip.mymod.hold_shift": "%s halten für Details"
 }
 ```
 

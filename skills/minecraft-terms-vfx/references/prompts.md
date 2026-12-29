@@ -100,15 +100,15 @@ Show before and after at the same tick.
 ```
 **Why:** It is an ordered checklist, so the agent removes and retimes instead of adding a shader.
 
-## 8. Turkish request to precise prompt
-**Vague:** `Buz büyüsü yap, vurunca güzel dağılsın.`
+## 8. Ice spell
+**Vague:** `Make an ice spell that breaks apart nicely when it hits.`
 
-**Rewritten (Turkish works too, keep the terms in English):**
+**Rewritten:**
 ```
-Buz mızrağı için bir projectile kit yap. Shape language: uzun, keskin üçgenler, daire yok.
-Vuruşta 2 tick hit frame, sonra dissipation: mızrak 5 parçaya kırılsın (alpha fade değil, erosion).
-Parçalar 3 farklı sprite, gravity 1.0, bir kez sekip kaybolsun, ömür 14-20 tick.
-Yerde 60 tick kalan, bloğun pikselleriyle hizalı bir kırağı decal'i olsun.
-Çekirdek full-bright, parçalar dünya ışığıyla aydınlansın. Toplam bütçe 20 partikül.
+Build a projectile kit for an ice spear. Shape language: long, sharp triangles, no circles.
+On hit a 2 tick hit frame, then dissipation: the spear breaks into 5 pieces (erosion, not alpha fade).
+Pieces use 3 different sprites, gravity 1.0, bounce once and vanish, life 14-20 ticks.
+A frost decal stays on the ground for 60 ticks, lined up with the block's pixels.
+Core full-bright, pieces lit by the world. Total budget 20 particles.
 ```
-**Why:** "Güzel dağılsın" becomes *dissipation*, *erosion*, *sprite variants* and *bounce*, each with a number.
+**Why:** "Breaks apart nicely" becomes *dissipation*, *erosion*, *sprite variants* and *bounce*, each with a number.

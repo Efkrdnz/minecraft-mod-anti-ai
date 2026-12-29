@@ -119,14 +119,14 @@ with a plain BER fallback, do not add the dependency yet.`
 
 **Why:** the usual cause is named and measured, and a new library stays the user's decision.
 
-## Türkçe örnek
+## 11. An enchanting table
 
-**Belirsiz:** `Bana havalı, detaylı bir büyü masası modeli yap.`
+**Vague:** `Make me a cool, detailed enchanting table model.`
 
-**Net:** `Büyü masası, 16x12x16 piksel, en fazla 6 element. Siluet: geniş taban, dar boyun, 1 piksel
-taşan tabla. Odak noktası tek: tabladaki kristal yuvası. Yüzeyin üçte ikisi sade kalsın, çivi ve
-derzler modele değil dokuya çizilsin. Texel yoğunluğu 1:1, per-face UV, tam piksel ızgarası.
-Emissive sadece 4 kristal pikselinde, ışık seviyesi 5. Bloom, hale ve shader yok.`
+**Sharp:** `Enchanting table, 16x12x16 pixels, at most 6 elements. Silhouette: wide base, narrow neck, top
+that overhangs by 1 pixel. One focal point: the crystal socket in the top. Two thirds of the surface stay
+plain; nails and seams are painted in the texture, not modelled. Texel density 1:1, per-face UV, whole-pixel
+grid. Emissive on 4 crystal pixels only, light level 5. No bloom, no halo, no shader.`
 
-**Neden:** "Detaylı" kelimesi tek odak noktası ve küp sınırı oldu. "Havalı" kelimesinin işini siluet
-yapıyor. Parlama ise piksel ve ışık seviyesi olarak ikiye ayrıldı.
+**Why:** "detailed" became one focal point and a cube limit. The silhouette does the work of "cool". The
+glow was split into pixels and light level.

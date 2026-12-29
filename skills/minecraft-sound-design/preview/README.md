@@ -1,10 +1,5 @@
 # Before / after preview: minecraft-sound-design
 
-> **TR:** Aynı ateş büyüsü sesi, skill olmadan (yapay zekânın her zaman yaptığı
-> stereo fragman "whoosh"u) ve skill ile (kısa, mono, 4 varyantlı çıtırtı).
-> `listen/` klasöründeki dosyaları dinle, `compare.png` dalga şekillerini gösterir.
-> Sesler sentezlendi; gerçek kayıt değil, oyun içinden alınmadı.
-
 ![before / after](compare.png)
 
 **Honest note:** every sound here is synthesized with numpy (noise and tones) by

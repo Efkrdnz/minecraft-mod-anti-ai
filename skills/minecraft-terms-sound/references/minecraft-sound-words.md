@@ -6,7 +6,7 @@ Contents: SoundEvent, event alias, SoundType, hit sound, subtitle, mob voice set
 voice pitch, equip sound, UI sound, iconic sound, vibration.
 
 ### SoundEvent
-Turkish: ses olayı · `minecraft`
+`minecraft`
 - **Meaning**: a named moment ("the bellows blow"), not a file.
 - **What it changes**: "one event per moment" stops one file from serving five jobs, and
   lets resource packs replace them one by one.
@@ -17,7 +17,7 @@ Turkish: ses olayı · `minecraft`
 - **Overuse**: thirty events for one block nobody can tell apart.
 
 ### Event alias
-Turkish: olay yönlendirmesi · `minecraft`
+`minecraft`
 - **Meaning**: a `sounds.json` entry that points to another event, not to a file.
 - **What it changes**: an honest placeholder: your event, your subtitle, vanilla audio for now.
 - **Prompt line**: "Until real audio exists, alias `minecraft:block.barrel.open` at pitch
@@ -27,7 +27,7 @@ Turkish: olay yönlendirmesi · `minecraft`
   the vanilla files is not allowed at all.
 
 ### SoundType
-Turkish: blok ses grubu · `minecraft`
+`minecraft`
 - **Meaning**: the set of five sounds a block has: break, step, place, hit, fall.
 - **What it changes**: "give it the right SoundType" fixes blocks that all sound like
   stone. It is the most overlooked line in generated blocks.
@@ -38,7 +38,7 @@ Turkish: blok ses grubu · `minecraft`
 - **Overuse**: a custom set where vanilla already has the material.
 
 ### Hit sound
-Turkish: kazma sesi · `minecraft`
+`minecraft`
 - **Meaning**: the quiet tick repeated while a block is mined, separate from the break.
 - **What it changes**: it is among the most repeated sounds in a mining mod. Models reuse
   the break sound, which is far too heavy.
@@ -49,7 +49,7 @@ Turkish: kazma sesi · `minecraft`
 - **Overuse**: a characterful hit sound is unbearable after one stack of ore.
 
 ### Subtitle
-Turkish: altyazı · `minecraft`
+`minecraft`
 - **Meaning**: the short text shown for a sound, with an arrow to its direction.
 - **What it changes**: deaf and hard of hearing players get the information, and it makes
   you say what the sound means. Without one the event never appears in the captions.
@@ -60,7 +60,7 @@ Turkish: altyazı · `minecraft`
   every small layer. Wording rules: `minecraft-content-voice`.
 
 ### Mob voice set
-Turkish: mob ses seti · `minecraft`
+`minecraft`
 - **Meaning**: idle, hurt, death, step and attack or warning sounds from one creature.
 - **What it changes**: they sound like one throat. AI mobs mix a stock roar, a zombie hurt
   and a dragon death.
@@ -71,7 +71,7 @@ Turkish: mob ses seti · `minecraft`
 - **Overuse**: constant idle cries. Raise the interval for mobs that live near the base.
 
 ### Voice pitch
-Turkish: ses perdesi, yavru sesi · `minecraft`
+`minecraft`
 - **Meaning**: per-mob pitch, higher for babies.
 - **What it changes**: a herd sounds like individuals, and young ones like young ones.
 - **Prompt line**: "Adults 0.8 to 1.2, babies 1.3 to 1.7. Don't record a separate baby set."
@@ -79,7 +79,7 @@ Turkish: ses perdesi, yavru sesi · `minecraft`
 - **Overuse**: scaling pitch with size for giants turns to mud. Give the giant its own source.
 
 ### Equip sound
-Turkish: kuşanma sesi · `minecraft`
+`minecraft`
 - **Meaning**: the sound of putting on armor or a trinket.
 - **What it changes**: sells the material at the moment the player looks at the item.
 - **Prompt line**: "Equip: leather strap and one buckle, 250 ms, no magic layer."
@@ -88,7 +88,7 @@ Turkish: kuşanma sesi · `minecraft`
 - **Overuse**: a fanfare on equip is a mobile game habit.
 
 ### UI sound
-Turkish: arayüz sesi · `minecraft`
+`minecraft`
 - **Meaning**: a non-positional sound for menus.
 - **What it changes**: "use the vanilla click" is often the right answer. Models add
   hover, open, close and success sounds.
@@ -98,7 +98,7 @@ Turkish: arayüz sesi · `minecraft`
 - **Overuse**: every extra UI sound plays thousands of times.
 
 ### Iconic sound
-Turkish: simgeleşmiş oyun sesi · `general`
+`general`
 - **Meaning**: a sound players already link to one specific thing.
 - **What it changes**: as a ban list it stops the ender dragon growl on a level 1 spell.
 - **Prompt line**: "Don't use dragon, wither, warden, totem, raid horn, creeper fuse or
@@ -107,7 +107,7 @@ Turkish: simgeleşmiş oyun sesi · `general`
 - **Overuse**: reusing one is right when the meaning is the same: a real fuse may hiss like a creeper.
 
 ### Vibration, game event
-Turkish: titreşim, oyun olayı · `minecraft`
+`minecraft`
 - **Meaning**: what sculk sensors and wardens react to. It is a game event, not the audio.
 - **What it changes**: a loud ability that a warden ignores feels wrong. Models assume
   playing a sound is enough.

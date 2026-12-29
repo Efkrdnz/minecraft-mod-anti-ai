@@ -48,35 +48,35 @@ only rendering can (with partial ticks).
 
 ## The ten terms that change the most
 
-| Term (Turkish) | Say it like this | What it replaces |
+| Term | Say it like this | What it replaces |
 |---|---|---|
-| **Startup / active / recovery** (hazırlık / etkin / toparlanma) | "4 ticks startup, 1 active, 6 recovery; damage only on the active tick" | damage on the key-press tick |
-| **Hit-stop** (vuruş donması) | "2 ticks of hit-stop on the heavy hit only, attacker and target, never the world" | every hit the same, or a global freeze |
-| **Knockback curve** (geri itme eğrisi) | "one impulse of 0.6, mostly horizontal, Y at most 0.3, friction does the rest" | floating upward launches, velocity set every tick |
-| **Telegraph** (saldırı işareti) | "12-tick wind-up with its own pose and sound before the slam can hurt" | unavoidable damage |
-| **Commitment** (geri dönüşsüzlük) | "no jump, turn or item swap during recovery, except the dodge" | spam with no cost |
-| **Input buffer** (girdi tamponu) | "remember a press for 5 ticks during recovery, newest press wins" | swallowed key presses |
-| **Cancel window** (iptal aralığı) | "recovery can be cancelled into dash from tick 3 after a hit, never on a miss" | either stuck or fully spammable |
-| **Hurt immunity** (hasar dokunulmazlığı) | "space multi-hits 10 ticks apart, or send one summed hit" | five-hit combos that deal one hit |
-| **Client prediction** (istemci tahmini) | "wind-up plays on the caster's client on the press tick; server decides damage" | 100+ ms of dead air online |
-| **Feedback hierarchy** (geri bildirim sıralaması) | "light = sound + 1 sprite; heavy adds hit-stop and a 1° kick" | everything at full strength |
+| **Startup / active / recovery** | "4 ticks startup, 1 active, 6 recovery; damage only on the active tick" | damage on the key-press tick |
+| **Hit-stop** | "2 ticks of hit-stop on the heavy hit only, attacker and target, never the world" | every hit the same, or a global freeze |
+| **Knockback curve** | "one impulse of 0.6, mostly horizontal, Y at most 0.3, friction does the rest" | floating upward launches, velocity set every tick |
+| **Telegraph** | "12-tick wind-up with its own pose and sound before the slam can hurt" | unavoidable damage |
+| **Commitment** | "no jump, turn or item swap during recovery, except the dodge" | spam with no cost |
+| **Input buffer** | "remember a press for 5 ticks during recovery, newest press wins" | swallowed key presses |
+| **Cancel window** | "recovery can be cancelled into dash from tick 3 after a hit, never on a miss" | either stuck or fully spammable |
+| **Hurt immunity** | "space multi-hits 10 ticks apart, or send one summed hit" | five-hit combos that deal one hit |
+| **Client prediction** | "wind-up plays on the caster's client on the press tick; server decides damage" | 100+ ms of dead air online |
+| **Feedback hierarchy** | "light = sound + 1 sprite; heavy adds hit-stop and a 1° kick" | everything at full strength |
 
 ## From complaint to term
 
-| They say (Turkish) | Terms to use | Read |
+| They say | Terms to use | Read |
 |---|---|---|
-| "It feels weak" (vuruş hissi zayıf) | hit-stop, hit reaction, transient and tail, feedback hierarchy | `references/impact.md` |
-| "Floaty" (havada süzülüyor) | knockback curve, launch angle, hang time, fast fall | `references/impact.md`, `references/movement.md` |
-| "Spammy" (spam gibi) | recovery, commitment, whiff, attack strength scale | `references/timing.md` |
-| "Clunky, stuck" (kütük gibi, takılıyor) | cancel window, input buffer, animation lock | `references/timing.md`, `references/input.md` |
-| "It ignores my key" (tuşu yutuyor) | input buffer, denied cue, response time | `references/input.md` |
-| "Unfair, no warning" (haksız, ne olduğunu anlamadım) | telegraph, reaction window, tracking, hurtbox | `references/timing.md`, `references/defense.md` |
-| "Hits don't register" (vurmuyor) | hitbox, reach, swept hitbox, hurt immunity | `references/defense.md`, `references/netcode.md` |
-| "Laggy online" (sunucuda gecikiyor) | client prediction, server authority, grace window | `references/netcode.md` |
-| "Makes me sick" (mide bulandırıyor) | trauma, camera kick, falloff, effect scale | `references/camera.md` |
-| "The combo is boring" (kombo sıkıcı) | combo string, finisher, hit confirm, delayed attack | `references/timing.md` |
-| "The dash feels like a teleport" (dash ışınlanma gibi) | dash curve, momentum carry, FOV kick | `references/movement.md` |
-| "Enemies are damage sponges" (düşmanlar sünger) | time to kill, poise break, punish window | `references/defense.md` |
+| "It feels weak" | hit-stop, hit reaction, transient and tail, feedback hierarchy | `references/impact.md` |
+| "Floaty" | knockback curve, launch angle, hang time, fast fall | `references/impact.md`, `references/movement.md` |
+| "Spammy" | recovery, commitment, whiff, attack strength scale | `references/timing.md` |
+| "Clunky, stuck" | cancel window, input buffer, animation lock | `references/timing.md`, `references/input.md` |
+| "It ignores my key" | input buffer, denied cue, response time | `references/input.md` |
+| "Unfair, no warning" | telegraph, reaction window, tracking, hurtbox | `references/timing.md`, `references/defense.md` |
+| "Hits don't register" | hitbox, reach, swept hitbox, hurt immunity | `references/defense.md`, `references/netcode.md` |
+| "Laggy online" | client prediction, server authority, grace window | `references/netcode.md` |
+| "Makes me sick" | trauma, camera kick, falloff, effect scale | `references/camera.md` |
+| "The combo is boring" | combo string, finisher, hit confirm, delayed attack | `references/timing.md` |
+| "The dash feels like a teleport" | dash curve, momentum carry, FOV kick | `references/movement.md` |
+| "Enemies are damage sponges" | time to kill, poise break, punish window | `references/defense.md` |
 
 ## Turning a vague request into a precise one
 

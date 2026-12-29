@@ -270,25 +270,25 @@ after_chest = chest(good_items, "Ruined Watchtower")
 PW = 620; M = 24
 W = M + PW + M + PW + M
 prof_b = profile(before_blocks, before_z); prof_a = profile(after_blocks, after_z)
-rows = [("Yapı", before_struct, after_struct,
-         "9x9x9 tek blok kutu, simetrik, terrain_adaptation: none.\nYamaçta bir tarafı havada, öbür tarafı tepeye gömülü.",
-         "Karışık palet, yıkık köşe, temel; beard_thin ile yere oturuyor.\nÖnünde ateş çukuru ve odun yığını (terrain_matching)."),
-        ("Yapının yandan kesiti (aynı yamaç)", prof_b, prof_a,
-         "Alt köşesi havada (altı boş), arka duvarı tepeyi dümdüz kesiyor.\nİçi oda değil, kaydedilen hava bloklarıyla oyulmuş bir küp.",
-         "Taş temel toprağa giriyor, beard_thin altını doldurup arkasını\nyumuşatıyor; çevredeki yapı boşluğu (structure_void) araziyi bozmuyor."),
-        ("Cevher kesiti (6 chunk, y -40..96, mavi çizgiler chunk sınırı)", before_ore, after_ore,
-         "count 35, size 14, uniform -64..320, in_square yok:\nchunk sınırlarında dizilen mor damarlar, deepslate'te hiç yok, parlıyor.",
-         "Kalay: count 12, size 7, trapezoid -24..72, in_square,\nstone + deepslate; taşın içinde benek, parlamıyor."),
-        ("Sandık", before_chest, after_chest,
-         "15 slot: elmas yığınları, netherite, büyülü altın elma,\nelytra. Spawn'a iki dakika uzakta.",
-         "2-4 erzak + bazen tek iyi eşya: oklar, meşale, ekmek,\nkırıntı demir, yıpranmış yay.")]
+rows = [("Structure", before_struct, after_struct,
+         "9x9x9 box of one block, symmetric, terrain_adaptation: none.\nOn a slope one side floats, the other is buried in the hill.",
+         "Mixed palette, broken corner, foundation; sits down with beard_thin.\nFire pit and wood pile in front (terrain_matching)."),
+        ("Side section of the structure (same slope)", prof_b, prof_a,
+         "Lower corner in the air, back wall cuts straight into the hill.\nThe inside is no room, just a cube carved by saved air blocks.",
+         "Stone foundation goes into the soil, beard_thin fills below and\nsoftens behind; structure_void around it leaves the terrain alone."),
+        ("Ore section (6 chunks, y -40..96, blue lines are chunk borders)", before_ore, after_ore,
+         "count 35, size 14, uniform -64..320, no in_square:\npurple veins lined up on chunk borders, none in deepslate, glowing.",
+         "Tin: count 12, size 7, trapezoid -24..72, in_square,\nstone + deepslate; specks in the stone, no glow."),
+        ("Chest", before_chest, after_chest,
+         "15 slots: stacks of diamonds, netherite, enchanted golden\napples, elytra. Two minutes from spawn.",
+         "2-4 supplies + sometimes one good item: arrows, torches,\nbread, iron nuggets, a worn bow.")]
 H = 96
 for _, a, b, ca, cb in rows: H += 34 + max(a.height, b.height) + 54
 H += 70
 img = Image.new("RGB", (W, H), "#1f2124"); d = ImageDraw.Draw(img)
-d.text((M, 18), "minecraft-worldgen-structures: önce / sonra", font=f_t, fill="#f0f0f0")
-d.text((M, 56), "ÖNCE: skill yok (yapay zekânın tipik çıktısı)", font=f_h, fill="#ff8a7a")
-d.text((M * 2 + PW, 56), "SONRA: skill ile", font=f_h, fill="#8fd18a")
+d.text((M, 18), "minecraft-worldgen-structures: before / after", font=f_t, fill="#f0f0f0")
+d.text((M, 56), "BEFORE: no skill (typical AI output)", font=f_h, fill="#ff8a7a")
+d.text((M * 2 + PW, 56), "AFTER: with the skill", font=f_h, fill="#8fd18a")
 y = 96
 for label, a, b, ca, cb in rows:
     d.text((M, y), label, font=f_h, fill="#e0e0e0"); y += 30
@@ -299,9 +299,9 @@ for label, a, b, ca, cb in rows:
         img.paste(im, (x + (PW - im.width) // 2, y + (hh - im.height) // 2))
         d.multiline_text((x, y + hh + 8), cap, font=f_s, fill="#c8c8c8", spacing=4)
     y += hh + 58
-d.multiline_text((M, y), "Lint (worldgen_lint.py, hedef 1.21.1): önce 4 hata, 27 uyarı; sonra 0 hata, 0 uyarı.\n"
-                 "Mockup: oyun içi ekran görüntüsü değil. Bu ortama Minecraft indirilemiyor; bloklar vanilla'ya yakın düz renklerle,\n"
-                 "yapılar skill'in örnek NBT dosyalarından, cevherler placed feature ayarlarından simüle edilerek çizildi.",
+d.multiline_text((M, y), "Lint (worldgen_lint.py, target 1.21.1): before 4 errors, 27 warnings; after 0 errors, 0 warnings.\n"
+                 "Mockup, not an in-game screenshot: Minecraft can't be downloaded here. Blocks are flat colours close to vanilla,\n"
+                 "structures come from the skill's example NBT files, ores are simulated from the placed feature settings.",
                  font=f_s, fill="#9a9a9a", spacing=4)
 img.save(OUT)
 print(img.size)

@@ -29,28 +29,28 @@ shape, ground cover, scatter, border.
 
 When the user writes a vague request, do steps 1 to 5 yourself, show the
 rewritten request in a few lines, then build from it. Ask only if the choice
-changes what gets built. Users who write Turkish: keep the English term and put
-the Turkish wording from the entry beside it the first time.
+changes what gets built. Answer in the user's
+language and keep the English term.
 
 ## The terms that change the most
 
-| Term (TR) | Fixes | Paste this |
+| Term | Fixes | Paste this |
 |---|---|---|
-| Terrain adaptation (araziye uyum) | floating or cratered buildings | `terrain_adaptation: beard_thin`; test on a 6-block slope and a river bank |
-| Structure void (yapı boşluğu) | a cube of air cut into the hill | structure void outside the walls, air only inside rooms |
-| Massing (kütle düzeni) | one hollow box | 3 volumes of different height; the side wing about half the hall |
-| Relief (derinlik) | flat walls | posts 1 block in front of the wall; any wall over 5 wide has 2 depth layers |
-| Cluster versus splatter (öbekli / serpme doku) | every third block random | variants in uneven groups of 3 to 7 at base, corners and openings; large areas clean |
-| Height-graded decay (yüksekliğe göre yıpranma) | even noise on ruins | `axis_aligned_linear_pos` on y: chance 0.02 at 3 blocks rising to 0.5 at 14 |
-| Ruin logic (yıkım mantığı) | random holes, no rubble | roof gone first, walls step down 6 to 1, corners highest, rubble slope inside |
-| Spacing and separation (aralık, en az mesafe) | a structure on every hill | 36 / 12 chunks, own salt; vanilla villages use 34 / 8 |
-| Clumping (öbeklenme) | carpet of trees or flowers | noise-driven count: 8 per chunk in groves, 0 to 1 in clearings 40+ blocks wide |
-| Ecotone (geçiş kuşağı) | hard biome lines | 16 to 32 blocks where both grounds mix and trees thin to a third |
-| Stone depth and steep faces (toprak katmanı, çıplak yamaç) | grass stacked up a cliff | 1 topsoil, 3 to 4 subsoil, then stone; bare rock on steep faces |
-| Landmark (nirengi noktası) | places only found with /locate | one odd shape 20+ blocks above the canopy, seen from 150 blocks |
-| Environmental storytelling (çevreyle hikâye) | lore books, "Ancient Temple" | 3 past events in order, 2 objects for each, no text |
-| Negative space (boş alan) | detail everywhere | half of each wall plain; detail only at openings, corners, base |
-| Vernacular style (yöresel mimari) | the same medieval house in every biome | name the local block each part uses |
+| Terrain adaptation | floating or cratered buildings | `terrain_adaptation: beard_thin`; test on a 6-block slope and a river bank |
+| Structure void | a cube of air cut into the hill | structure void outside the walls, air only inside rooms |
+| Massing | one hollow box | 3 volumes of different height; the side wing about half the hall |
+| Relief | flat walls | posts 1 block in front of the wall; any wall over 5 wide has 2 depth layers |
+| Cluster versus splatter | every third block random | variants in uneven groups of 3 to 7 at base, corners and openings; large areas clean |
+| Height-graded decay | even noise on ruins | `axis_aligned_linear_pos` on y: chance 0.02 at 3 blocks rising to 0.5 at 14 |
+| Ruin logic | random holes, no rubble | roof gone first, walls step down 6 to 1, corners highest, rubble slope inside |
+| Spacing and separation | a structure on every hill | 36 / 12 chunks, own salt; vanilla villages use 34 / 8 |
+| Clumping | carpet of trees or flowers | noise-driven count: 8 per chunk in groves, 0 to 1 in clearings 40+ blocks wide |
+| Ecotone | hard biome lines | 16 to 32 blocks where both grounds mix and trees thin to a third |
+| Stone depth and steep faces | grass stacked up a cliff | 1 topsoil, 3 to 4 subsoil, then stone; bare rock on steep faces |
+| Landmark | places only found with /locate | one odd shape 20+ blocks above the canopy, seen from 150 blocks |
+| Environmental storytelling | lore books, "Ancient Temple" | 3 past events in order, 2 objects for each, no text |
+| Negative space | detail everywhere | half of each wall plain; detail only at openings, corners, base |
+| Vernacular style | the same medieval house in every biome | name the local block each part uses |
 
 ## Look up the full entry
 

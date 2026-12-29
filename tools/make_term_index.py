@@ -29,24 +29,9 @@ AREAS = [
 ]
 
 
-def split_heading(head, body):
-    """Return (English term, Turkish wording)."""
-    head = re.sub(r"\s*`(?:general|minecraft)`\s*$", "", head).strip()
-    m = re.search(r"\s*\(TR: (.*)\)$", head)                       # Term (TR: ...)
-    if m:
-        return head[:m.start()], m.group(1)
-    if " \u2014 " in head:                                         # Term - turkish
-        en, tr = head.split(" \u2014 ", 1)
-        return en, tr
-    first = "\n".join(body.strip().split("\n")[:2])
-    m = re.search(r"(?:\*\*)?(?:TR|Turkish):(?:\*\*)?\s*([^\n]+)", first)
-    if m:
-        tr = re.sub(r"\s*\u00b7\s*`(?:general|minecraft)`.*$", "", m.group(1))
-        return head, tr.strip()
-    m = re.search(r"\s*\(([^()]*(?:\([^()]*\))?[^()]*)\)$", head)  # Term (turkish)
-    if m:
-        return head[:m.start()], m.group(1)
-    return head, ""
+def term_name(head):
+    """The heading without its scope tags."""
+    return re.sub(r"(?:[\s/]*`(?:general|minecraft)`)+\s*$", "", head).strip()
 
 
 def first_sentence(body):
@@ -65,8 +50,7 @@ def entries(skill):
             parts = re.split(r"(?m)^#{2,4} (.*)$", f.read())
         for head, body in zip(parts[1::2], parts[2::2]):
             if re.search(r"\*\*Meaning", body):
-                en, tr = split_heading(head, body)
-                yield name, en.strip(), tr.strip(), first_sentence(body)
+                yield name, term_name(head), first_sentence(body)
 
 
 def cell(text):
@@ -77,17 +61,17 @@ def build():
     rows = {skill: list(entries(skill)) for skill, _ in AREAS}
     total = sum(len(r) for r in rows.values())
     out = ["# All terms", "",
-           f"{total} terms in 10 areas, with the Turkish wording and a short meaning. The link opens the",
-           "file with the full entry: what the term changes, a ready prompt line with numbers, the",
+           f"{total} terms in 10 areas, with a short meaning. The link opens the file with the",
+           "full entry: what the term changes, a ready prompt line with numbers, the",
            "Minecraft side per loader, and when the term makes things worse.", "",
            "Made by `tools/make_term_index.py` from the skills. Edit the entries, not this file.", ""]
     out += [f"- [{title}](#{re.sub(r'[^a-z0-9 -]', '', title.lower()).replace(' ', '-')}) ({len(rows[s])})"
             for s, title in AREAS]
     for skill, title in AREAS:
         out += ["", f"## {title}", "", f"Skill: [`{skill}`](../skills/{skill}/SKILL.md)", "",
-                "| Term | T\u00fcrk\u00e7e | Meaning |", "|---|---|---|"]
-        for name, en, tr, mean in rows[skill]:
-            out.append(f"| [{cell(en)}](../skills/{skill}/references/{name}) | {cell(tr)} | {cell(mean)} |")
+                "| Term | Meaning |", "|---|---|"]
+        for name, term, mean in rows[skill]:
+            out.append(f"| [{cell(term)}](../skills/{skill}/references/{name}) | {cell(mean)} |")
     return "\n".join(out) + "\n", total
 
 

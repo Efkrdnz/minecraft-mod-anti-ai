@@ -14,31 +14,31 @@ This skill supplies the **words**. `minecraft-ability-vfx` supplies the build pr
 
 ## How to use it
 
-1. Read the request and find the vague words (cool, nice, epic, magical, güzel, havalı).
+1. Read the request and find the vague words (cool, nice, epic, magical).
 2. Name the **part**: projectile kit, beam, hit spark, aura, decal, telegraph.
 3. Replace each vague word using the table below. Add a number to every term.
 4. Fill the brief below. Choose sensible values yourself and tell the user which ones you chose. Ask only if the answer changes gameplay.
 5. Take 6 to 10 terms per effect. More than that and they start to fight.
 6. Build it, then check the finished effect against the same words.
 
-If the user writes in Turkish, answer in Turkish and keep the English term in brackets the first time.
+Answer in the user's language and keep the English term.
 
 ## The 12 terms that change the most
 
-| Term | Turkish | Without it, AI does this | Say this |
-|---|---|---|---|
-| Anticipation | hazırlık | everything on the key-press tick | `4 ticks, 3 motes pull into the palm` |
-| Climax | doruk | same density from start to end | `one 16x16 hero sprite on tick 5, all else smaller and darker` |
-| Dissipation | dağılma | alpha fades to 0 all at once | `breaks into 4 chunks over 12 ticks` |
-| Primary and secondary | ana ve yan öğe | every layer equally loud | `primary: the arc. secondary: 4 sparks, half size, darker` |
-| Silhouette | siluet | round cloud in a new color | `recognizable in one flat color at 24x24` |
-| Value contrast | açık-koyu kontrastı | glowing blob, invisible on snow | `near-white core, mid body, dark rim` |
-| Drag | hava sürtünmesi | particles drift forever | `fast start, friction 0.6, stops after 1.2 blocks` |
-| Burst and rate | patlama, sürekli yayma | constant spray | `impact: burst of 8. state: 1 per 5 ticks` |
-| Emissive and world-lit | kendinden parlak, dünya ışıklı | full-bright smoke | `only core and sparks glow` |
-| Cutout | sert kenarlı saydamlık | additive neon | `cutout only, no additive` |
-| Facing mode | yönelim modu | all quads face the camera | `ring flat on the ground, sparks along velocity` |
-| Random variance | rastgele sapma | 30 particles vanish on one tick | `lifetime 8-13, size ±15%, random start frame` |
+| Term | Without it, AI does this | Say this |
+|---|---|---|
+| Anticipation | everything on the key-press tick | `4 ticks, 3 motes pull into the palm` |
+| Climax | same density from start to end | `one 16x16 hero sprite on tick 5, all else smaller and darker` |
+| Dissipation | alpha fades to 0 all at once | `breaks into 4 chunks over 12 ticks` |
+| Primary and secondary | every layer equally loud | `primary: the arc. secondary: 4 sparks, half size, darker` |
+| Silhouette | round cloud in a new color | `recognizable in one flat color at 24x24` |
+| Value contrast | glowing blob, invisible on snow | `near-white core, mid body, dark rim` |
+| Drag | particles drift forever | `fast start, friction 0.6, stops after 1.2 blocks` |
+| Burst and rate | constant spray | `impact: burst of 8. state: 1 per 5 ticks` |
+| Emissive and world-lit | full-bright smoke | `only core and sparks glow` |
+| Cutout | additive neon | `cutout only, no additive` |
+| Facing mode | all quads face the camera | `ring flat on the ground, sparks along velocity` |
+| Random variance | 30 particles vanish on one tick | `lifetime 8-13, size ±15%, random start frame` |
 
 Evidence for two of these: of Mojang's 194 official Bedrock effect files, 167 use cutout and
 none use additive, and 140 are lit by the world. More in `references/vanilla-numbers.md`.
@@ -47,16 +47,16 @@ none use additive, and 140 are lit by the world. More in `references/vanilla-num
 
 | User says | Usually means | Terms to use |
 |---|---|---|
-| epic, havalı | more contrast between small and big | climax, hierarchy, anticipation |
-| powerful, güçlü | weight and consequence | drag, debris, decal, material response, shake with falloff |
-| smooth, akıcı | better spacing, not more tweening | ease-out, frame hold, inherited velocity |
-| magical, büyülü | a shape with its own rules | shape language, attractor, lingering effect |
-| natural, doğal | not uniform, tied to the world | variance, asymmetry, world-lit, gravity |
-| clean, temiz | fewer things | noise, negative space, primary and secondary |
+| epic | more contrast between small and big | climax, hierarchy, anticipation |
+| powerful | weight and consequence | drag, debris, decal, material response, shake with falloff |
+| smooth | better spacing, not more tweening | ease-out, frame hold, inherited velocity |
+| magical | a shape with its own rules | shape language, attractor, lingering effect |
+| natural | not uniform, tied to the world | variance, asymmetry, world-lit, gravity |
+| clean | fewer things | noise, negative space, primary and secondary |
 | like vanilla | drawn, few, hard-edged | flipbook, cutout, pixel density, material response |
 | like anime | contrast in time | anticipation, hit frame, leading edge, afterimage |
 | looks AI-made | all layers equal, round and glowing | noise, silhouette, timing, world-lit, cutout |
-| laggy, kasıyor | count or stacked transparency | particle budget, overdraw, lifetime |
+| laggy | count or stacked transparency | particle budget, overdraw, lifetime |
 | can't see the fight | too loud for its importance | clarity, hierarchy, first-person clutter |
 
 ## Effect brief (fill this before coding)
@@ -99,7 +99,7 @@ Forge 1.20.1, NeoForge 1.21.1 and Fabric 1.21.1, and when it does harm. Read onl
 | Projectile kit, trail, beam, hit spark, shockwave, debris, decal, telegraph, aura, afterimage | `references/ability-parts.md` |
 | Overlays, flash, shake, clarity, first person, accessibility | `references/screen-and-readability.md` |
 | How many and how long in official effects | `references/vanilla-numbers.md` |
-| Eight vague prompts rewritten, one of them in Turkish | `references/prompts.md` |
+| Eight vague prompts rewritten | `references/prompts.md` |
 | Where facts come from and what is unconfirmed | `references/sources.md` |
 
 ## Using the words well

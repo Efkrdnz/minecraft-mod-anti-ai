@@ -13,7 +13,7 @@ risk-reward placement, loot pool roles, themed loot.
 ## Finding it
 
 ### Landmark (weenie)
-`general` · TR: nirengi noktası, uzaktan çeken yapı
+`general`
 - **Meaning**: a tall or odd shape that pulls people toward it. "Weenie" is Walt Disney's name for it.
 - **Changes**: players choose to walk there. Replaces structures you only bump into or find with `/locate`.
 - **Prompt**: "The signal tower rises 20+ blocks above the trees with one feature no tree has (a broken wheel), visible from 150 blocks."
@@ -21,7 +21,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: if every structure is a landmark, none is. One in five is plenty.
 
 ### Sightline
-`general` · TR: görüş hattı
+`general`
 - **Meaning**: the straight view from where the player stands to what matters.
 - **Changes**: the exit, boss or stair is seen at the right moment, not hidden by a pillar.
 - **Prompt**: "From the entrance the player sees the altar 18 blocks ahead, and the side stair only after 6 steps."
@@ -29,7 +29,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: seeing everything at once leaves nothing to explore.
 
 ### Occlusion and reveal
-`general` · TR: gizleme ve ortaya çıkarma
+`general`
 - **Meaning**: a hill or wall hides a thing, then shows it as the player moves. Known from the "triangle rule" of Breath of the Wild.
 - **Changes**: walking gives a series of small discoveries.
 - **Prompt**: "Hide the camp behind a low rise; from the road only the smoke is visible, and the tents appear at 30 blocks."
@@ -37,7 +37,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: hiding everything makes players miss it.
 
 ### Reward and denial
-`general` · TR: göster, sakla, ulaştır
+`general`
 - **Meaning**: show the goal, take it out of view, show it again up close.
 - **Changes**: a simple walk gains tension.
 - **Prompt**: "The vault is seen through iron bars at the start; the route goes down and around for 3 rooms before reaching it."
@@ -45,7 +45,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: more than one long detour feels like a trick.
 
 ### Breadcrumbs
-`general` · TR: ekmek kırıntısı izi
+`general`
 - **Meaning**: a chain of small similar signs along a route.
 - **Changes**: a trail to a hidden place that feels found.
 - **Prompt**: "3 to 5 cairns, 12 to 20 blocks apart, lead from the road to the cave."
@@ -53,7 +53,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: tight, bright trails feel like being herded.
 
 ### Siting
-`general` · TR: yer seçimi
+`general`
 - **Meaning**: the reason a place stands exactly there: water, view, trade, defence.
 - **Changes**: placement makes sense before anyone reads lore.
 - **Prompt**: "State in one line why it is here, then turn it into rules: mill = plains or forest biome beside river; watchtower = windswept hills."
@@ -61,7 +61,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: do not write a page of history for a well.
 
 ### Arrival
-`general` · TR: varış anı
+`general`
 - **Meaning**: how the player first enters the place.
 - **Changes**: a gate, a bend, a drop in light. Replaces a door hole in the middle of a wall.
 - **Prompt**: "Approach: worn path, 2 broken posts, a low 2-high passage, then the 7-high hall."
@@ -69,7 +69,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: a hut only needs a doorstep.
 
 ### Discovery interval
-`general` · TR: keşif aralığı
+`general`
 - **Meaning**: how long a player travels between interesting things. The Witcher 3 team aimed for something to notice about every 40 seconds.
 - **Changes**: balances all your spawn rates together, not one by one.
 - **Prompt**: "Something small (log, cairn, flower ring) every 30 to 60 seconds of walking, a small site every 5 minutes, a major site every 20 or more."
@@ -77,7 +77,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: a mod in a big pack must be rarer than alone. Offer a config value.
 
 ### Node, edge, district
-`general` · TR: düğüm, sınır, bölge
+`general`
 - **Meaning**: parts of a mental map, from city planner Kevin Lynch, together with paths and landmarks.
 - **Changes**: a village or dungeon you can draw after one visit.
 - **Prompt**: "One node (well square), 2 districts (fishers, smiths) with different roofs, the stream as edge, one landmark at the node."
@@ -87,7 +87,7 @@ risk-reward placement, loot pool roles, themed loot.
 ## Moving through it
 
 ### Prospect and refuge
-`general` · TR: açık alan ve sığınak
+`general`
 - **Meaning**: open space with a view, against covered space you can look out from.
 - **Changes**: exposure and safety take turns. Good for ambushes and arenas.
 - **Prompt**: "The yard is open 14x14 with archers above; two broken walls 1 to 2 high give cover."
@@ -95,7 +95,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: all refuge is a corridor; all prospect is a field.
 
 ### Choke point
-`general` · TR: dar geçit
+`general`
 - **Meaning**: a narrow place everyone must pass.
 - **Changes**: controls speed and makes the next room feel larger.
 - **Prompt**: "A 2-wide, 3-high passage 5 blocks long before the hall."
@@ -103,7 +103,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: one-wide corridors everywhere are the standard AI dungeon.
 
 ### Circulation and loops
-`general` · TR: dolaşım, döngüsel yol
+`general`
 - **Meaning**: circulation is how one walks through a building. A loop brings you back to a known place by another way.
 - **Changes**: no long walk back from dead ends, and mobs can go round you.
 - **Prompt**: "Every wing with more than 2 rooms returns to the hall by a ladder, broken floor or drop."
@@ -111,7 +111,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: a crypt with one dead end is fine and scarier.
 
 ### Pacing room
-`general` · TR: nefes odası, tempo
+`general`
 - **Meaning**: a calm space between hard ones.
 - **Changes**: fights stand out. Mojang added the trial chamber atrium partly as a break from tight corridors.
 - **Prompt**: "After every 2 fight rooms one quiet room: no spawner, light, a small detail to read."
@@ -121,7 +121,7 @@ risk-reward placement, loot pool roles, themed loot.
 ## Meaning
 
 ### Environmental storytelling
-`general` · TR: çevreyle hikâye anlatma
+`general`
 - **Meaning**: objects placed so that players work out what happened.
 - **Changes**: replaces lore books and "Ancient ..." names.
 - **Prompt**: "Tell this with blocks only: the miners broke into a flooded cave. Pickaxes dropped facing the exit, a half-built dam of planks, one boat, water marks 2 blocks up. No text."
@@ -129,7 +129,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: skeleton-with-a-note is worn out. Players may read it differently, and that is fine.
 
 ### Vignette
-`general` · TR: küçük sahne
+`general`
 - **Meaning**: one tiny scene, 3 to 6 objects.
 - **Changes**: small rewards for looking, cheap to build.
 - **Prompt**: "5 vignettes of 3 to 6 blocks: unfinished chess game, cat's corner, spilled barrel, failed still, letters by the window. Each house gets at most 1."
@@ -137,7 +137,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: repeats are noticed at once; keep 5+ per pool or lower the chance.
 
 ### Hero piece
-`general` · TR: vitrin parçası
+`general`
 - **Meaning**: a unique, detailed piece used once per site.
 - **Changes**: work goes to one memorable thing.
 - **Prompt**: "One hero piece: the drowned bell in the shaft. All other rooms use the standard kit."
@@ -145,7 +145,7 @@ risk-reward placement, loot pool roles, themed loot.
 - **Overuse**: build the common kit first.
 
 ### Kit and art fatigue
-`general` · TR: modüler set, tekrar yorgunluğu
+`general`
 - **Meaning**: a kit is a set of pieces that fit together on a grid. Art fatigue is when players notice the repeats.
 - **Changes**: you vary what people notice first: props and clutter, before walls.
 - **Prompt**: "Same 7x7 footprint and connector height for all rooms; 4 wall sets, 12 prop sets, mixed by jigsaw so a repeat is rare within one site."
@@ -157,7 +157,7 @@ risk-reward placement, loot pool roles, themed loot.
 Drop rates and economy belong to `minecraft-terms-systems-code`. Only placement is here.
 
 ### Risk-reward placement
-`general` · TR: risk-ödül dengesi
+`general`
 - **Meaning**: better loot where it is harder, farther or cleverer to reach.
 - **Changes**: replaces a diamond chest beside the front door.
 - **Prompt**: "3 tiers: open barrels with supplies, a chest behind the mob room, 1 hidden cache under the stair with the unique item."
@@ -165,7 +165,7 @@ Drop rates and economy belong to `minecraft-terms-systems-code`. Only placement 
 - **Overuse**: if the best chest always sits in the last room, players skip the rest.
 
 ### Loot pool roles
-`minecraft` · TR: ganimet havuzu görevleri
+`minecraft`
 - **Meaning**: each pool in a table has one job: supplies, trade goods, signature item.
 - **Changes**: chests feel packed by a person. One flat pool gives random junk.
 - **Prompt**: "Pool 1 supplies 2 to 4 rolls; pool 2 trade goods 1 roll; pool 3 signature item weight 1 against empty weight 9."
@@ -173,7 +173,7 @@ Drop rates and economy belong to `minecraft-terms-systems-code`. Only placement 
 - **Overuse**: more than 4 pools is hard to balance.
 
 ### Themed loot
-`general` · TR: yere uygun ganimet
+`general`
 - **Meaning**: the contents tell who lived there.
 - **Changes**: loot becomes part of the story.
 - **Prompt**: "Fisher's hut: string, cod, a worn rod (20 to 60% durability), a map to the wreck at 1 in 12. No ore, no enchanted books."

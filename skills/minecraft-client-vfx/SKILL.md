@@ -48,7 +48,7 @@ Targets: Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1 (Mojang names). Later vers
 | Ticks, holds, hands and moving anchors | `references/timing-and-anchors.md` |
 | Frame time, culling, budgets | `references/performance.md` |
 | Is a library worth it | `references/libraries.md` |
-| A vague request, Turkish or English | `references/prompts.md` |
+| A vague request | `references/prompts.md` |
 | What was read, what is not confirmed | `references/sources.md` |
 
 ## 4. Add an effect

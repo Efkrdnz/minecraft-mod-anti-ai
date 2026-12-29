@@ -7,7 +7,7 @@ Contents: Texel density, Mixels, Whole-pixel grid, Pivot, Bone hierarchy, Box UV
 UV, UV stretching, Mirrored UV, Inflate, Overlay layer, Cutout plane, Z-fighting, Model gaps,
 Flat shading.
 
-### Texel density (texel yoğunluğu, piksel yoğunluğu) `general`
+### Texel density `general`
 - **Meaning:** how many texture pixels cover one unit of the model.
 - **What it changes:** every pixel on the object has the same size as the pixels of the
   world around it. Replaces the 128x128 texture on a small prop, one of the clearest tells.
@@ -17,11 +17,11 @@ Flat shading.
   the same and the pixels get finer.
 - **Overuse:** a mod that chose 32x for everything is consistent too. The error is mixing, not 32x.
 
-### Mixels (mixel, karışık piksel boyutu) `general`
+### Mixels `general`
 - Same word, full entry in `../minecraft-terms-textures/references/pixel-craft.md`. In models the usual cause is
   `poseStack.scale` on one part of a mob, a cube under 1 px, or an item sprite pasted on a block face.
 
-### Whole-pixel grid (tam piksel ızgarası) `minecraft`
+### Whole-pixel grid `minecraft`
 - **Meaning:** cuboid corners sit on whole model pixels.
 - **What it changes:** edges line up with texture pixels. Replaces positions like 3.27.
 - **Prompt line:** `All from/to values are whole numbers. Allowed exceptions: 0.5 to center an odd width, and a tiny offset to stop z-fighting.`
@@ -30,7 +30,7 @@ Flat shading.
   solid cuboids, such as the lectern's.
 - **Overuse:** forcing whole numbers on a 3 px part leaves it half a pixel off center; use .5 there.
 
-### Pivot, origin (pivot noktası, dönme merkezi) `general`
+### Pivot, origin `general`
 - **Meaning:** the point a part turns around.
 - **What it changes:** doors swing on hinges and arms from shoulders. Replaces parts that
   orbit around the model's center or slide while rotating.
@@ -39,7 +39,7 @@ Flat shading.
   `[0,0,0]` as the fallback), `PartPose.offset` in Java entity models, group pivot in GeckoLib.
 - **Overuse:** static parts do not need designed pivots.
 
-### Bone hierarchy (kemik hiyerarşisi, grup yapısı) `general`
+### Bone hierarchy `general`
 - **Meaning:** parts are nested so that a child moves with its parent.
 - **What it changes:** the hand follows the arm. Also makes a model editable. Replaces a flat
   list of `cube_1` to `cube_37`.
@@ -48,7 +48,7 @@ Flat shading.
   bones in GeckoLib. Animation words belong to `minecraft-terms-animation`.
 - **Overuse:** a bone per cube on a static prop.
 
-### Box UV (box UV, kutu UV) `minecraft`
+### Box UV `minecraft`
 - **Meaning:** all six faces of a cube are unwrapped as one fixed cross from a single offset.
 - **What it changes:** mob textures get the vanilla layout and automatic 1:1 texels.
   Replaces scattered islands nobody can paint.
@@ -57,7 +57,7 @@ Flat shading.
   under 1 px gets a 0 px wide face and draws broken.
 - **Overuse:** on blocks it wastes the 16x16 sheet; use per-face UV there.
 
-### Per-face UV (yüz başına UV) `minecraft`
+### Per-face UV `minecraft`
 - **Meaning:** each face picks its own rectangle in the texture.
 - **What it changes:** blocks can reuse one 16x16 texture for many cuboids and still tile
   with neighbours. Replaces one new texture sheet per block.
@@ -66,21 +66,21 @@ Flat shading.
   game derives it from the element position, which gives exactly this continuity.
 - **Overuse:** every face on the same corner of the texture shows obvious repeats.
 
-### UV stretching (UV esnemesi) `general`
+### UV stretching `general`
 - **Meaning:** a texture area that does not have the same proportions as its face.
 - **What it changes:** square pixels stay square. Replaces smeared planks on thin sides.
 - **Prompt line:** `No UV stretching: UV width and height equal the face width and height in pixels. A 16x2 face gets a 16x2 UV.`
 - **In Minecraft:** check by eye on thin edges first; Auto UV in Blockbench fixes per-face maps.
 - **Overuse:** a face with one flat color can sample any area; no need to fix it.
 
-### Mirrored UV (aynalı UV) `general`
+### Mirrored UV `general`
 - **Meaning:** a face or limb uses the same pixels flipped.
 - **What it changes:** left and right limbs match with half the texture work.
 - **Prompt line:** `Mirror the left arm and leg UV from the right side. Keep the chest and the back unmirrored so the strap crosses once.`
 - **In Minecraft:** `.mirror()` in Java models, Mirror UV in Box UV, swapped `u1`/`u2` in JSON.
 - **Overuse:** mirrored writing, badges, or a light side that ends up on the wrong side.
 
-### Inflate, CubeDeformation (şişirme, inflate) `minecraft`
+### Inflate, CubeDeformation `minecraft`
 - **Meaning:** a cube grows evenly on all sides while its UV stays the same.
 - **What it changes:** armor, sleeves and hats sit just outside the body with no new texture
   size. Replaces a slightly larger cube with broken UV, or two cubes that flicker.
@@ -89,14 +89,14 @@ Flat shading.
   Java block/item JSON has no inflate field: Blockbench writes the grown `from`/`to`.
 - **Overuse:** large inflation visibly stretches pixels, so 1.0 is a sensible ceiling.
 
-### Overlay layer, second layer (ikinci katman) `minecraft`
+### Overlay layer, second layer `minecraft`
 - **Meaning:** a slightly larger shell with transparent pixels, like the skin hat layer.
 - **What it changes:** hair, moss, straps and torn cloth get depth without new shapes.
 - **Prompt line:** `Add one overlay layer on the head and torso only (inflate 0.25-0.5), at least half of its pixels fully transparent.`
 - **In Minecraft:** drawn with a cutout entity type such as `entityCutoutNoCull`.
 - **Overuse:** a full opaque second shell just makes the mob fatter.
 
-### Cutout plane (saydam pikselli düzlem) `minecraft`
+### Cutout plane `minecraft`
 - **Meaning:** a zero-thickness face whose shape comes from transparent pixels.
 - **What it changes:** chains, leaves, blades and fringe get a drawn edge. Replaces 20 tiny
   cubes. *Measured:* 398 of 1017 vanilla block elements have zero thickness.
@@ -105,7 +105,7 @@ Flat shading.
   is one cuboid and one plane. Needs a cutout render type.
 - **Overuse:** seen edge-on a plane disappears. Do not use it for handles or anything held close.
 
-### Z-fighting (z-fighting, yüz titremesi) `general`
+### Z-fighting `general`
 - **Meaning:** two faces at almost the same depth flicker through each other.
 - **What it changes:** naming it as an acceptance test removes a bug players notice at once.
 - **Prompt line:** `No z-fighting: no two visible faces share a plane. Delete the hidden face, or separate them by at least 0.01 px in the model.`
@@ -114,7 +114,7 @@ Flat shading.
   blocks (a working value, check it from 30 blocks away) or use a polygon-offset type.
 - **Overuse:** offsets of 0.2 px or more show as a visible gap.
 
-### Model gaps, texture bleeding (model boşlukları, doku sızması) `minecraft`
+### Model gaps, texture bleeding `minecraft`
 - **Meaning:** hairline gaps between parts, or a stray color line from the neighbouring
   texture in the atlas.
 - **What it changes:** tells apart a modelling error from a game limit, so the AI does not
@@ -124,7 +124,7 @@ Flat shading.
   Players use the Model Gap Fix mod.
 - **Overuse:** do not blame this for real 1 px holes in a model.
 
-### Flat shading, face normals (düz gölgeleme, yüz normalleri) `general`
+### Flat shading, face normals `general`
 - **Meaning:** each face has one light value, instead of a gradient across rounded edges.
 - **What it changes:** hard readable planes. Replaces the soft, plastic look of imported meshes.
 - **Prompt line:** `Cuboids only, flat shaded, one normal per face. No smooth shading, no OBJ mesh.`

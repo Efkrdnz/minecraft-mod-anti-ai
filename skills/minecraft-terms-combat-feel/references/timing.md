@@ -9,7 +9,7 @@ Cancel window · Hit confirm · Whiff and whiff punish · Combo string · Finish
 Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 
 ### Startup, active, recovery
-`general` · TR: hazırlık, etkin (vuruş anı), toparlanma
+`general`
 - **Meaning:** The three parts of any attack: before it can hit, while it can hit, and
   after, when the attacker still cannot act.
 - **Changes:** The attack gains weight and can be read and answered. Replaces the AI
@@ -21,7 +21,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** On tiny utility actions (toggle a light, open a menu). Those should be instant.
 
 ### Telegraph (tell)
-`general` · TR: saldırı işareti, önceden belli etme
+`general`
 - **Meaning:** A clear signal that a specific attack is coming, and what kind. This entry is
   for player abilities and PvP. Mob and boss attacks: `../minecraft-terms-mobs-bosses/references/combat-readability.md`.
 - **Changes:** The target saw the question before the answer. Replaces damage on the
@@ -33,12 +33,12 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** Long warnings on weak attacks make a fight slow. Longer warning = more damage.
 
 ### Reaction window
-`general` · TR: tepki süresi payı
+`general`
 - Time between the first clear sign and the damage. Full entry: `../minecraft-terms-mobs-bosses/references/combat-readability.md`.
   Never under 8 ticks; add 2-4 ticks on servers, because the target sees the attacker late.
 
 ### Commitment
-`general` · TR: geri dönüşsüzlük, hareketin bedeli
+`general`
 - **Meaning:** Once you start, you accept the risk until it ends.
 - **Changes:** Choosing when to attack matters. Replaces abilities that can be fired
   with no risk while walking backwards.
@@ -50,7 +50,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
   especially against groups.
 
 ### Animation lock
-`general` · TR: animasyon kilidi
+`general`
 - **Meaning:** The time a playing animation blocks other actions.
 - **Changes:** Naming it separates "the clip is still playing" from "I may not act".
   Agents often tie the two together and lock players for a full 1.5-second clip.
@@ -60,7 +60,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** As a design goal. It is a cost to keep small, except on heavy moves.
 
 ### Cancel window
-`general` · TR: iptal aralığı
+`general`
 - **Meaning:** A span of ticks in which one action may be cut short by another.
 - **Changes:** Fluid chains without spam. Say what can cancel, into what, and when.
 - **Prompt:** `Light attack: recovery cancels into light 2 or dash from tick 2 after a hit. On a miss nothing cancels except the dash, from tick 5.`
@@ -71,7 +71,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
   the reason to aim.
 
 ### Hit confirm
-`general` · TR: isabet onayı
+`general`
 - **Meaning:** Seeing that a hit landed before committing to the follow-up. In network
   code, the message that tells the attacker so.
 - **Changes:** Follow-ups depend on success, so a combo is earned.
@@ -81,7 +81,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** Hitmarker sounds on every tick of a beam or aura.
 
 ### Whiff and whiff punish
-`general` · TR: boşa vuruş, boşa vuruşu cezalandırma
+`general`
 - **Meaning:** An attack that hits nothing, and the opening it gives the other side.
 - **Changes:** A miss looks, sounds and costs different from a hit. Agents usually play
   the full impact effect in the air.
@@ -92,7 +92,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** Heavy whiff penalties on slow-start weapons punish twice.
 
 ### Combo string
-`general` · TR: kombo dizisi
+`general`
 - **Meaning:** A fixed set of attacks that follow each other on repeated presses.
 - **Changes:** Each press gives a different move with its own angle and timing, instead
   of one swing repeated.
@@ -105,7 +105,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
   knocked away first.
 
 ### Finisher
-`general` · TR: bitirici vuruş
+`general`
 - **Meaning:** The last, heaviest hit of a string.
 - **Changes:** Gives the string a goal and a place for the expensive feedback.
 - **Prompt:** `Only the finisher gets hit-stop (2 ticks), knockback above 0.4 and a camera kick. Hits 1 and 2 keep the target in place with knockback 0.1.`
@@ -114,12 +114,12 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** A finisher reached every 1.5 seconds is no longer special.
 
 ### Delayed attack (rhythm break)
-`general` · TR: gecikmeli vuruş, ritim kırma
+`general`
 - One hit in a pattern comes later than the beat suggests. Full entry: `../minecraft-terms-mobs-bosses/references/combat-readability.md`.
   One per pattern; several in a row look like lag.
 
 ### Attack strength scale
-`minecraft` · TR: saldırı gücü dolumu (Saldırı Göstergesi)
+`minecraft`
 - **Meaning:** Vanilla's melee recharge. Base damage is multiplied by `0.2 + 0.8 × s²`,
   where `s` goes from 0 to 1.
 - **Changes:** Reuses a rule players know instead of a second cooldown next to it.
@@ -131,7 +131,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** On ranged or magic abilities the crosshair bar confuses players.
 
 ### Upswing
-`minecraft` · TR: kalkış süresi
+`minecraft`
 - **Meaning:** Better Combat's word for startup: the share of the weapon cooldown that
   passes before damage.
 - **Changes:** Lets data-driven weapons have real startup without code.
@@ -142,7 +142,7 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 - **Overuse:** Above 0.6 on fast weapons, damage comes after the swing looks finished.
 
 ### Cooldown vs recovery
-`general` · TR: bekleme süresi ile toparlanma
+`general`
 - **Meaning:** Recovery locks the body for a moment. Cooldown locks one ability for longer.
 - **Changes:** Agents use a cooldown for both, so abilities have no weight and long waits.
 - **Prompt:** `Recovery 8 ticks (nothing else can start), cooldown 80 ticks (this ability only). Show the cooldown, let recovery be felt through the pose.`

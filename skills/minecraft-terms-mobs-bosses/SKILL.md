@@ -21,8 +21,7 @@ in `minecraft-entity-design`; the house style is in `minecraft-anti-ai-style`.
 4. Write the tables the terms ask for (goal table, attack table) **before** any code, and check them against the request.
 5. After coding, test each term in game: every term here has something you can see or count.
 
-If the user writes in Turkish, use the Turkish wording from the entry in the conversation
-and keep the English term in code comments and prompts.
+Answer in the user's language, and keep the English term in code comments and prompts.
 
 ## The five slots of a mob request
 
@@ -40,20 +39,20 @@ A boss adds: phase, phase transition, moveset coverage, adds or soft enrage, res
 
 Ranked by how much they change the result. Use these first.
 
-| # | Term (TR) | Short prompt line | Stops this AI habit |
+| # | Term | Short prompt line | Stops this AI habit |
 |---|---|---|---|
-| 1 | **Telegraph** (saldırıyı önceden belli etme) | "15 to 25 tick wind-up pose plus a sound on its first tick, damage on the hit tick" | damage on contact |
-| 2 | **Punish window** (vurma fırsatı) | "after each heavy attack, 30 to 50 ticks without turning, moving or attacking" | non-stop attacks, trading hits |
-| 3 | **Hook** (ana fikir) | "one sentence; delete abilities that do not support it" | recoloured zombie with effects |
-| 4 | **Phase** (faz) | "phase 2 removes one attack, adds one, changes the arena or movement" | "below 50%: Strength II" |
-| 5 | **Tracking cut-off** (hedefe dönmenin kesilmesi) | "stops turning 6 ticks before the hit, aim point locked" | attacks that cannot be side-stepped |
-| 6 | **Moveset coverage** (alan kapsaması) | "table: zone, range, safe spot for each attack" | four attacks that all hit in front |
-| 7 | **Goal table / goal tick rate** (goal tablosu) | "priority, goal, flags, start, stop; timers in the entity tick, not in the goal" | velocity code in `tick()`, wind-ups twice too long |
-| 8 | **Leash and reset** (takip sınırı, sıfırlama) | "home radius 24; full reset after 200 ticks with no player" | boss dragged away, left at 3% |
-| 9 | **Silhouette read** (siluet okunurluğu) | "black shape at 16 blocks, not confused with any other mob" | humanoid with spikes |
-| 10 | **Bullet sponge** (can küpü), as a ban | "3 to 5 minutes; show the damage maths, then set health" | 500 to 1000 HP |
-| 11 | **Ambient behaviour** (boşta davranış) | "three idle behaviours, one every 10 to 30 seconds" | mob stands still until it attacks |
-| 12 | **Cheese** (ucuz taktik) | "answer pillar, 1x2 hole, boat, lava, bow from outside" | boss beaten from a dirt pillar |
+| 1 | **Telegraph** | "15 to 25 tick wind-up pose plus a sound on its first tick, damage on the hit tick" | damage on contact |
+| 2 | **Punish window** | "after each heavy attack, 30 to 50 ticks without turning, moving or attacking" | non-stop attacks, trading hits |
+| 3 | **Hook** | "one sentence; delete abilities that do not support it" | recoloured zombie with effects |
+| 4 | **Phase** | "phase 2 removes one attack, adds one, changes the arena or movement" | "below 50%: Strength II" |
+| 5 | **Tracking cut-off** | "stops turning 6 ticks before the hit, aim point locked" | attacks that cannot be side-stepped |
+| 6 | **Moveset coverage** | "table: zone, range, safe spot for each attack" | four attacks that all hit in front |
+| 7 | **Goal table / goal tick rate** | "priority, goal, flags, start, stop; timers in the entity tick, not in the goal" | velocity code in `tick()`, wind-ups twice too long |
+| 8 | **Leash and reset** | "home radius 24; full reset after 200 ticks with no player" | boss dragged away, left at 3% |
+| 9 | **Silhouette read** | "black shape at 16 blocks, not confused with any other mob" | humanoid with spikes |
+| 10 | **Bullet sponge**, as a ban | "3 to 5 minutes; show the damage maths, then set health" | 500 to 1000 HP |
+| 11 | **Ambient behaviour** | "three idle behaviours, one every 10 to 30 seconds" | mob stands still until it attacks |
+| 12 | **Cheese** | "answer pillar, 1x2 hole, boat, lava, bow from outside" | boss beaten from a dirt pillar |
 
 ## Turning a vague request into a precise one
 
@@ -61,14 +60,14 @@ Vague words hide a decision. Swap them:
 
 | They say | Ask for |
 |---|---|
-| "smart", "akıllı" | line of sight, last known position, stimulus list, attack tokens. Not faster and not more accurate |
-| "hard", "zor" | shorter reaction window, delayed attack, encounter mix. Not more health |
-| "epic", "efsane" | build-up, intro, phase transition, death sequence. Not particles |
-| "scary", "korkutucu" | stimulus, line of sight, sound before sight, long stillness. Not red eyes |
-| "natural", "doğal" | niche, ambient behaviour, neutral mob, predator and prey |
-| "unique", "farklı" | hook, silhouette read, "no reskin" |
-| "balanced", "dengeli" | named gear level, hits to kill both ways, difficulty curve |
-| "a boss", "bir boss" | skill check, 2 phases, attack table, arena, reset |
+| "smart" | line of sight, last known position, stimulus list, attack tokens. Not faster and not more accurate |
+| "hard" | shorter reaction window, delayed attack, encounter mix. Not more health |
+| "epic" | build-up, intro, phase transition, death sequence. Not particles |
+| "scary" | stimulus, line of sight, sound before sight, long stillness. Not red eyes |
+| "natural" | niche, ambient behaviour, neutral mob, predator and prey |
+| "unique" | hook, silhouette read, "no reskin" |
+| "balanced" | named gear level, hits to kill both ways, difficulty curve |
+| "a boss" | skill check, 2 phases, attack table, arena, reset |
 
 Then fill this frame. Leave a line out if it does not apply.
 

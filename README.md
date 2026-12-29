@@ -26,13 +26,6 @@ mods do instead: textured, nine-slice, vanilla-consistent UI; frame-animated
 sprite particles; pixelated, uneven shaders; small hue-shifted pixel art; real timing and sound; plain
 vanilla-style wording.
 
-> **TR:** Yapay zekânın yaptığı Minecraft modlarını "yapay zekâ yapmış" gibi
-> göstermeyen Claude Code ve Codex skill seti. Siyah kutu + renkli çerçeve overlay'ler,
-> 360 partikülden halkalar, pürüzsüz parlayan shader'lar ve "✦ Ethereal Blade ✦" isimler
-> yerine: dokulu, vanilla tarzı GUI; elle çizilmiş sprite efektler; az renkli
-> piksel art; pikselli ve simetrik olmayan shader'lar; sade isimler. 30 skill, 48 hazır shader, 12 hazır sanat stili ve prompt'a eklenince
-> sonucu iyileştiren 779 modlama terimi (Türkçe karşılıklarıyla).
-
 ## See the difference
 
 Every image below is a mockup drawn from the skill's own assets: left or top is
@@ -189,7 +182,7 @@ same thing. The word a professional would use, with a number behind it, gives a 
 | "Add a natural looking ruin." | "**Massing** in 2 volumes, `beard_thin`, **ruin logic**: roof gone first, walls step down 6 to 1, rubble slope inside. Mossy blocks in **clusters** of 3 to 7 at the base." |
 
 Every entry has the meaning, what changes on screen, a prompt line to paste, the real class
-or JSON field per loader, when the term makes things worse, and the Turkish wording.
+or JSON field per loader, and when the term makes things worse.
 Start with [the 50 terms that change the most](skills/minecraft-anti-ai-style/references/top-terms.md)
 or look through [all 779 terms](docs/TERMS.md). You can paste the lines into any AI, or
 let the skills rewrite your request for you.

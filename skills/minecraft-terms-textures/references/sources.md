@@ -41,5 +41,4 @@ artwork was copied.
 - **Alpha bleed on 1.20.1 and 1.21.1**: the general mechanism is sourced; how much it shows on each vanilla-style block was not tested in game.
 - **Fusion, Continuity and Athena builds** change often: check the file list for the exact version and loader.
 - **`DyeableLeatherItem`, `dyed_color`, `RenderType.eyes`, Fabric color providers for 1.20.1 and 1.21.1** follow the existing skills in this set and were not checked again here.
-- **Turkish wording**: palette, hue shift, outline, anti-aliasing, dithering, value, tile and seam follow a Turkish course page (https://gusanmaz.github.io/comp-graphs/pixel-art/video-notes.html). The rest are our translations. Turkish modders often use the English word, so entries give both.
 - **No in-game test**: prompt lines were not run in Minecraft.

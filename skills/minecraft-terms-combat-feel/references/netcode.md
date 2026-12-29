@@ -9,13 +9,13 @@ Server authority · Client prediction · Reconciliation · Grace window · Lag c
 Interpolation delay · Broadcast to trackers
 
 ### Server authority
-`general` · TR: sunucu yetkisi
+`general`
 - The server decides what really happened. Full entry: `../minecraft-terms-systems-code/references/code-architecture.md`.
   Player movement is the exception: the client moves its own player and the server checks it.
   Do not wait for the server before showing anything: see the next entry.
 
 ### Client prediction
-`general` · TR: istemci tahmini
+`general`
 - **Meaning:** The client shows the likely result at once, without waiting for the server.
 - **Changes:** Same feel at 0 and 150 ms ping.
 - **Prompt:** `Predict only cosmetics: pose, wind-up sound, own dash. Never predict damage, deaths, item loss or knockback on others.`
@@ -24,7 +24,7 @@ Interpolation delay · Broadcast to trackers
 - **Overuse:** Predicted kills that turn out wrong look worse than a delay.
 
 ### Reconciliation (rollback of a prediction)
-`general` · TR: düzeltme, sunucuyla uzlaşma
+`general`
 - **Meaning:** What the client does when the server disagrees.
 - **Changes:** Rejected abilities end cleanly instead of playing to the end with no effect.
 - **Prompt:** `If the server rejects the cast, it sends a reject packet. The client fades the pose out over 2 ticks, stops the sound and corrects the cooldown display.`
@@ -32,7 +32,7 @@ Interpolation delay · Broadcast to trackers
 - **Overuse:** Do not build a rollback engine for a mod.
 
 ### Grace window (lag tolerance)
-`general` · TR: gecikme payı
+`general`
 - **Meaning:** The server accepts inputs that are slightly early, late or out of range.
 - **Changes:** Fewer false rejections at normal ping.
 - **Prompt:** `Accept ability requests up to 2 ticks before the cooldown ends, and melee targets up to 0.5 blocks past reach. Log rejections in debug mode.`
@@ -41,7 +41,7 @@ Interpolation delay · Broadcast to trackers
 - **Overuse:** Large grace is an exploit. Keep it under 3 ticks and 1 block.
 
 ### Lag compensation
-`general` · TR: gecikme telafisi
+`general`
 - **Meaning:** The server checks a shot against where targets were when the shooter saw them.
 - **Changes:** Knowing the word helps to decide against it. Vanilla has no such system.
 - **Prompt:** `No lag compensation. Instead make the hitbox 0.25 blocks wider than the visual and give attacks a 3-tick or longer startup.`
@@ -50,7 +50,7 @@ Interpolation delay · Broadcast to trackers
 - **Overuse:** Victims get hit behind cover. Only worth it for hitscan PvP guns.
 
 ### Interpolation delay
-`general` · TR: ara değerleme gecikmesi
+`general`
 - **Meaning:** Other entities are drawn slightly in the past so they move smoothly.
 - **Changes:** Explains why a fair 4-tick warning feels like 1 tick online.
 - **Prompt:** `Assume the target sees the attacker 100-200 ms late. Add 3 ticks to every telegraph meant for players.`
@@ -59,7 +59,7 @@ Interpolation delay · Broadcast to trackers
 - **Overuse:** Do not fix it with teleport packets every tick; motion gets jerky.
 
 ### Broadcast to trackers
-`minecraft` · TR: izleyenlere yayın
+`minecraft`
 - **Meaning:** Sending an effect to every player who can see the entity.
 - **Changes:** Other players see the attack. Forgetting it is the classic single-player bug.
 - **Prompt:** `Send the pose packet to all players tracking the caster, not to the caster. Test with two clients: B must see A's full wind-up.`

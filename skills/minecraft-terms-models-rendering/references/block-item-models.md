@@ -6,7 +6,7 @@ Contents: Parent model, Cullface, Particle texture, Occlusion shape, Outline sha
 Blockstate variants, Random variants, Multipart, uvlock, Crossed planes, Tint index,
 Display transforms, GUI light, Separate GUI and hand model, Model override, Item layers.
 
-### Parent model (üst model, parent) `minecraft`
+### Parent model `minecraft`
 - **Meaning:** a model file inherits shape and display settings from another one.
 - **What it changes:** the item sits in the hand and slot exactly like vanilla. Replaces
   copied JSON with invented display numbers.
@@ -16,7 +16,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   parents the block model.
 - **Overuse:** forcing `cube_all` on something with a clear front or top.
 
-### Cullface (cullface, gizli yüz atma) `minecraft`
+### Cullface `minecraft`
 - **Meaning:** a face is skipped when a full block covers it from that side.
 - **What it changes:** less hidden geometry, correct light on border faces, no holes.
   Replaces both extremes: none anywhere, or on every face.
@@ -25,7 +25,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   faces on the boundary have it. The field also picks which side's light the face uses.
 - **Overuse:** a cullface on an inset face makes it vanish when a neighbour is placed.
 
-### Particle texture (kırılma parçacığı dokusu) `minecraft`
+### Particle texture `minecraft`
 - **Meaning:** the texture used for breaking, running and landing particles.
 - **What it changes:** no purple-black squares when the block breaks. A small sign that
   somebody tested it.
@@ -34,7 +34,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   `builtin/entity` items need it too.
 - **Overuse:** none.
 
-### Occlusion shape, noOcclusion (örtme şekli) `minecraft`
+### Occlusion shape, noOcclusion `minecraft`
 - **Meaning:** what the game believes this block hides behind itself.
 - **What it changes:** no see-through world under a custom model and no black shading around
   it. This is the usual first bug of any non-cube block.
@@ -43,7 +43,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   `getShape` / `getOcclusionShape`. Slab-like blocks also use `useShapeForLightOcclusion`.
 - **Overuse:** on a real full cube it draws hidden faces for nothing.
 
-### Outline shape, VoxelShape (seçim kutusu, VoxelShape) `minecraft`
+### Outline shape, VoxelShape `minecraft`
 - **Meaning:** the thin black selection box and the collision box.
 - **What it changes:** the outline hugs the model. Replaces the full-cube outline around a
   thin pedestal, a sign of an unfinished block.
@@ -52,7 +52,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   `getCollisionShape` can be simpler than `getShape`.
 - **Overuse:** one box per detail makes a busy wireframe and slower collision.
 
-### Blockstate variants (blockstate varyantları) `minecraft`
+### Blockstate variants `minecraft`
 - **Meaning:** the model is chosen by the block's properties, such as `facing` or `lit`.
 - **What it changes:** the state is visible in the world: on or off, open or closed.
   Replaces chat messages and particles as status.
@@ -61,11 +61,11 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
 - **Overuse:** counters with many values multiply states. Fast-changing values belong in a
   block entity.
 
-### Random variants, weighted (rastgele varyant, ağırlıklı) `minecraft`
+### Random variants, weighted `minecraft`
 - Full entry: `../minecraft-terms-textures/references/blocks.md`. For models: rotate ground blocks 0/90/180/270 on y;
   never rotate directional textures (planks, bricks, top-lit stone).
 
-### Multipart (multipart, parçalı model) `minecraft`
+### Multipart `minecraft`
 - **Meaning:** several models are added together depending on properties.
 - **What it changes:** fences, pipes and cables connect properly from 2-3 small files.
   Replaces 64 generated variants.
@@ -74,7 +74,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   either `variants` or `multipart`, never both.
 - **Overuse:** for a block with only facing, `variants` is clearer.
 
-### uvlock (uvlock, doku kilidi) `minecraft`
+### uvlock `minecraft`
 - **Meaning:** textures keep their world direction while the model is rotated.
 - **What it changes:** wood grain and bricks run on across rotated parts. Replaces stairs
   whose planks turn with every facing.
@@ -82,7 +82,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
 - **In Minecraft:** beside `x`/`y` in the blockstate file; vanilla fence sides use it.
 - **Overuse:** on machines with a drawn front it turns the picture the wrong way.
 
-### Crossed planes (çapraz düzlem, cross model) `minecraft`
+### Crossed planes `minecraft`
 - **Meaning:** two flat textures in an X, seen from above.
 - **What it changes:** plants and crystals look native. Replaces modelled stems and leaves.
 - **Prompt line:** `Use the block/cross parent with one hand-drawn 16x16 plant, hard alpha, darker at the stem.`
@@ -90,12 +90,12 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   `ambientocclusion: false`, so both planes have equal brightness. `block/crop` uses four planes.
 - **Overuse:** solid objects such as posts and lamps look like cardboard this way.
 
-### Tint index (renk indeksi, tintindex) `minecraft`
+### Tint index (tintindex) `minecraft`
 - A face marked so that code multiplies its color. Full entries: **Biome tint** in
   `../minecraft-terms-textures/references/blocks.md` and **Tint layer** in `../minecraft-terms-textures/references/items.md`.
   Mark only the faces that change (`"tintindex": 0`); bark and metal stay untinted.
 
-### Display transforms, perspectives (display ayarları) `minecraft`
+### Display transforms, perspectives `minecraft`
 - **Meaning:** separate position, rotation and size for hand, GUI, ground, frame and head.
 - **What it changes:** a 3D item is held by the grip and fits its slot. Replaces a sword that
   floats beside the hand or covers half the screen.
@@ -105,7 +105,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   Translation is clamped to 80 and scale to 4. Preview in Blockbench Display mode.
 - **Overuse:** custom numbers on a flat `item/handheld` item; the parent is already right.
 
-### GUI light (GUI ışığı, gui_light) `minecraft`
+### GUI light `minecraft`
 - **Meaning:** whether an item icon is lit flat from the front or from the side like a block.
 - **What it changes:** a 3D item in a slot has planes that match the blocks beside it, and a
   flat item does not turn dark.
@@ -113,7 +113,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
 - **In Minecraft:** root field `gui_light`; `block/block` is `side`, `item/generated` is `front`.
 - **Overuse:** none; it is a two-way choice.
 
-### Separate GUI and hand model (envanterde 2D, elde 3D) `minecraft`
+### Separate GUI and hand model `minecraft`
 - **Meaning:** a drawn 16x16 icon in slots and a 3D model in the hand.
 - **What it changes:** a clean icon plus depth in the hand. Replaces shrunken 3D models that
   become mush in the hotbar. Vanilla does this with the spyglass and the trident.
@@ -123,7 +123,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   code. From 1.21.4 item definitions can `select` on `display_context`.
 - **Overuse:** every ingot in 3D. Keep it for a few signature tools.
 
-### Model override, item property (model override, item özelliği) `minecraft`
+### Model override, item property `minecraft`
 - **Meaning:** an item swaps its model when a value passes a threshold.
 - **What it changes:** the item itself shows charge, ammo or mode. Replaces a number in chat.
 - **Prompt line:** `Three drawn stages for the charge: from 0, from 0.65 and from 0.9, like the bow. No smooth fade.`
@@ -132,7 +132,7 @@ Display transforms, GUI light, Separate GUI and hand model, Model override, Item
   thresholds in rising order.
 - **Overuse:** ten stages nobody can tell apart in a 16 px slot.
 
-### Item layers (item katmanları, layer0 / layer1) `minecraft`
+### Item layers `minecraft`
 - **Meaning:** flat item textures stacked on each other.
 - **What it changes:** a dyed or glowing part is its own image, with crisp edges.
 - **Prompt line:** `layer0 the bottle, layer1 the liquid in gray with a tint. The cork is on layer0.`

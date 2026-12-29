@@ -53,10 +53,10 @@ can look them up. State loader and version first; it is left out here to save sp
 **Precise**: "Tell this with objects only: 3 trappers, one fell ill, two left for help and did not return. **Environmental storytelling**: 3 beds, one with a bucket and stew bowl beside it; 2 empty armour stands; a **desire path** leading out and fading after 20 blocks; a cold campfire. One **vignette** 40 blocks along the path: a dropped pack. **Themed loot**: string, 2 rabbit hides, a worn crossbow. No books, no signs, no skeletons."
 **Why**: events in order give each object a reason. The bans remove the usual shortcuts.
 
-## 11. Turkish request
-**Vague**: "Ormana doğal duran bir köy ekle."
-**Precise**: "Taiga için oduncu köyü ekle. **Siting (yer seçimi)**: dere yanında olması gerekmiyor, kesilmiş bir açıklıkta dursun. **Node (düğüm)**: ortada testere alanı. 5 ila 8 ev; **vernacular style (yöresel mimari)**: ladin, kırık taş, yosun. **Projection**: evler `rigid`, yollar `terrain_matching`. **Desire path (patika)** 1-2 blok geniş, ucu otlara karışsın. **Empty pool element** yaklaşık %40, böylece her köyün planı farklı olsun. **Spacing** 38 / 12, vanilla köylere 8 chunk **exclusion zone**. Aynı evden yan yana iki tane olmasın; en az 5 ev parçası hazırla."
-**Why**: English terms stay, because they match the JSON fields. Turkish explains them once.
+## 11. A forest village
+**Vague**: "Add a natural looking village to the forest."
+**Precise**: "Add a woodcutters' village for the taiga. **Siting**: in a felled clearing, no stream needed. **Node**: the saw yard in the middle. 5 to 8 houses; **vernacular style**: spruce, broken stone, moss. **Projection**: houses `rigid`, paths `terrain_matching`. **Desire path** 1 to 2 blocks wide, its end fading into grass. **Empty pool element** around 40%, so that each village has its own plan. **Spacing** 38 / 12, **exclusion zone** of 8 chunks to vanilla villages. Never two of the same house side by side; prepare at least 5 house pieces."
+**Why**: "natural" becomes a reason for the place, a centre and uneven paths. The terms match the JSON fields.
 
 ## Fill-in template
 

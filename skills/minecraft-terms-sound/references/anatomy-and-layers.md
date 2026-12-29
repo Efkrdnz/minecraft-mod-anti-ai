@@ -9,7 +9,7 @@ sound palette, auditory icon, earcon, high-pass and low-pass, dry and wet,
 bitcrush.
 
 ### Transient
-Turkish: vuruş anı, atak, transient · `general`
+`general`
 - **Meaning**: the sharp first moment of a sound, before you can tell its pitch.
 - **What it changes**: the action feels instant. AI files often start with silence or a
   fade-in, which reads as input lag.
@@ -19,7 +19,7 @@ Turkish: vuruş anı, atak, transient · `general`
   one-shot becomes tiring and drowns quieter sounds.
 
 ### Body
-Turkish: gövde · `general`
+`general`
 - **Meaning**: the middle part that says what the thing is and how big it is.
 - **What it changes**: forces a choice of object and size. Without it you get a click
   plus reverb, with nothing in between.
@@ -29,7 +29,7 @@ Turkish: gövde · `general`
   time between two uses.
 
 ### Tail
-Turkish: kuyruk, sönüm · `general`
+`general`
 - **Meaning**: what is left after the body: ringing, dust, air, room.
 - **What it changes**: stops the two second trailer decay that turns three casts into mush.
 - **Prompt line**: "Tail under 300 ms, fading to true silence, no reverb."
@@ -39,7 +39,7 @@ Turkish: kuyruk, sönüm · `general`
   resonant materials ring for 0.5 to 1.5 s and use them rarely.
 
 ### Envelope, ADSR
-Turkish: zarf, ses zarfı · `general`
+`general`
 - **Meaning**: how loudness moves over time: attack, decay, sustain, release.
 - **What it changes**: gives you four numbers in place of "punchy" or "soft".
 - **Prompt line**: "Envelope: attack 5 ms, decay 120 ms, no sustain, release 80 ms."
@@ -48,7 +48,7 @@ Turkish: zarf, ses zarfı · `general`
 - **Overuse**: one-shot effects rarely need sustain. A sustain on a hit sounds like a synth key.
 
 ### One-shot
-Turkish: tek seferlik ses · `general`
+`general`
 - **Meaning**: a sound that plays once and ends by itself.
 - **What it changes**: separates "plays when it happens" from "plays while it happens",
   the mix-up behind sounds restarted every tick.
@@ -58,7 +58,7 @@ Turkish: tek seferlik ses · `general`
 - **Overuse**: a one-shot every few ticks to fake a loop gives a machine gun.
 
 ### Layering
-Turkish: katmanlama · `general`
+`general`
 - **Meaning**: several short sounds played as one, each with its own job.
 - **What it changes**: gives depth without loudness, and makes the model name what each
   part is for.
@@ -71,7 +71,7 @@ Turkish: katmanlama · `general`
   layer, not another one.
 
 ### Foley
-Turkish: foley, nesneyle ses canlandırma · `general`
+`general`
 - **Meaning**: sounds performed with real objects to match an action. The object need
   not be the one on screen.
 - **What it changes**: the strongest single swap for "magic sound". Vanilla works this
@@ -82,7 +82,7 @@ Turkish: foley, nesneyle ses canlandırma · `general`
   record: it can write the foley list, layer vanilla events as a placeholder, or synthesize.
 
 ### Material
-Turkish: malzeme, malzeme sesi · `general`
+`general`
 - **Meaning**: the substance the ear identifies: oak, wet clay, thin copper.
 - **What it changes**: replaces adjectives (dark, holy, ancient) with something that has
   a known sound.
@@ -91,7 +91,7 @@ Turkish: malzeme, malzeme sesi · `general`
 - **Overuse**: three materials in one sound is no material. Pick one, hint at a second.
 
 ### Debris
-Turkish: kırıntı, döküntü sesi · `general`
+`general`
 - **Meaning**: the small pieces that fall after a break: grit, splinters, shards.
 - **What it changes**: shows scale. A big break is a normal hit with more and later
   debris, not a louder hit.
@@ -100,7 +100,7 @@ Turkish: kırıntı, döküntü sesi · `general`
 - **Overuse**: on every hit it becomes hiss. Keep it for breaks and heavy landings.
 
 ### Sweetener
-Turkish: destek katmanı · `general`
+`general`
 - **Meaning**: a quiet extra layer that adds weight or character you miss only when it is gone.
 - **What it changes**: keeps the main sound natural and puts the "special" part at low level.
 - **Prompt line**: "Sweetener: one glass partial at about 12 dB under the body."
@@ -108,7 +108,7 @@ Turkish: destek katmanı · `general`
 - **Overuse**: if you can name the sweetener on first listen, it is too loud.
 
 ### Mid-range thump
-Turkish: orta frekanslı vuruş · `general`
+`general`
 - **Meaning**: weight carried by roughly 100 to 400 Hz (wood, stone, a fist on a crate)
   in place of deep sub-bass.
 - **What it changes**: the hit is heavy on laptop speakers too. AI "power" is sub-bass
@@ -118,7 +118,7 @@ Turkish: orta frekanslı vuruş · `general`
 - **Overuse**: thump on every ability makes combat one constant drum.
 
 ### Noise burst
-Turkish: gürültü patlaması, hışırtı · `general`
+`general`
 - **Meaning**: a short piece of filtered noise: steam, air, sand, fire breath.
 - **What it changes**: an honest way to synthesize air and grit, and a softer one than a
   pure tone. In one small study the least unpleasant game sounds, the creeper hiss among
@@ -129,7 +129,7 @@ Turkish: gürültü patlaması, hışırtı · `general`
   machines had become white noise that hid everything else.
 
 ### Timbre
-Turkish: tını · `general`
+`general`
 - **Meaning**: the character that separates two sounds of the same pitch and loudness.
 - **What it changes**: lets you ask for "duller, woodier" without changing pitch or volume.
 - **Prompt line**: "Same pitch and level, duller timbre: felt mallet, not metal."
@@ -137,7 +137,7 @@ Turkish: tını · `general`
 - **Overuse**: a new timbre per item breaks the palette.
 
 ### Pitch shift and formant
-Turkish: perde kaydırma, formant · `general`
+`general`
 - **Meaning**: pitch shift moves the whole sound up or down. Formants are the resonances
   that tell the ear how large a throat or body is.
 - **What it changes**: big creatures sound big, not like slowed-down people.
@@ -148,7 +148,7 @@ Turkish: perde kaydırma, formant · `general`
 - **Overuse**: beyond about 5 semitones in game, the same file reads as a chipmunk or tape effect.
 
 ### Sound palette, sonic identity
-Turkish: ses paleti, işitsel kimlik · `general`
+`general`
 - **Meaning**: the small set of sources every sound in the mod is built from.
 - **What it changes**: the mod sounds like one author made it. Models pick a new library
   for each item.
@@ -159,7 +159,7 @@ Turkish: ses paleti, işitsel kimlik · `general`
 - **Overuse**: a palette of two sources makes every item the same. Four to six is enough.
 
 ### Auditory icon
-Turkish: işitsel simge · `general`
+`general`
 - **Meaning**: an interface or status sound taken from everyday life, so nobody has to learn it.
 - **What it changes**: a page rustle for the spell book tells more than a beep.
 - **Prompt line**: "Use auditory icons: coin clink for trade, latch for locked, cork for potion."
@@ -167,7 +167,7 @@ Turkish: işitsel simge · `general`
 - **Overuse**: do not reuse an icon with a strong vanilla meaning (totem, level-up, wither).
 
 ### Earcon
-Turkish: işitsel işaret, kısa melodik uyarı · `general`
+`general`
 - **Meaning**: a short made-up tone pattern with a learned meaning.
 - **What it changes**: works when no real object fits, such as mana full or channel lost.
 - **Prompt line**: "Earcon for 'mana full': two notes, a rising fifth, 80 ms each. The
@@ -176,7 +176,7 @@ Turkish: işitsel işaret, kısa melodik uyarı · `general`
 - **Overuse**: players remember few. Keep three to five per mod.
 
 ### High-pass and low-pass
-Turkish: yüksek geçiren, alçak geçiren filtre · `general`
+`general`
 - **Meaning**: a high-pass removes what is below a frequency, a low-pass what is above.
 - **What it changes**: high-pass clears rumble. Low-pass makes things soft, old, distant or underwater.
 - **Prompt line**: "High-pass at 60 Hz on everything. Low-pass the distant version at 2 kHz."
@@ -184,7 +184,7 @@ Turkish: yüksek geçiren, alçak geçiren filtre · `general`
 - **Overuse**: a low-pass on everything gives a muffled mod.
 
 ### Dry and wet
-Turkish: kuru, ıslak (efektsiz, efektli) · `general`
+`general`
 - **Meaning**: dry is the unprocessed sound, wet has reverb or other effects.
 - **What it changes**: one word that stops baked-in halls.
 - **Prompt line**: "Deliver dry. If a room is needed, name it: small stone cellar, 0.4 s."
@@ -192,7 +192,7 @@ Turkish: kuru, ıslak (efektsiz, efektli) · `general`
 - **Overuse**: bone-dry tones and pads can feel stuck to the screen. Allow a short room there.
 
 ### Bitcrush
-Turkish: bit düşürme, lo-fi · `general`
+`general`
 - **Meaning**: lowering bit depth or sample rate so the sound turns grainy or metallic.
 - **What it changes**: a way to rough up a clean synth so it sits beside pixel art.
 - **Prompt line**: "Light bitcrush: 12-bit, 22 kHz, mixed 30 percent. No chiptune melody."

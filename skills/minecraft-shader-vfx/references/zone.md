@@ -25,15 +25,15 @@ Sizes that have a baked sheet are fixed in the code (dome 4, danger zone 4.25, d
 
 | The request says | Recipe | Shaders |
 |---|---|---|
-| shield, ward, guard, barrier around me (kalkan, bariyer) | `references/zone-shield.md`, part A | `ward_plate` |
-| dome, bubble, protected area (kubbe, koruma alani) | `references/zone-shield.md`, part B | `ward_dome` |
-| aura, power-up, awakening, transformation (aura, guc patlamasi) | `references/zone-aura.md` | `aura_flame` |
-| portal, rift, tear, void gate (portal, yarik, bosluk) | `references/zone-rift-and-pool.md` | `void_rift`, `void_pool` |
-| magic circle, seal, cast mark (buyu cemberi, muhur) | `references/zone-ground-marks.md`, part A | `ground_sigil` |
-| danger zone, slow field, buff area (alan, tehlike bolgesi) | `references/zone-ground-marks.md`, part B | `zone_rim`, `zone_wall` |
-| domain, own world, arena (domain, alan genisletme) | `references/zone-domain.md` | `domain_shell`, `domain_sky`, `domain_floor` |
-| charge-up, gathering energy (sarj, guc toplama) | `references/zone-charge-and-summon.md`, part A | `charge_core` |
-| summon, shadow soldier, arrival (cagirma, golge asker) | `references/zone-charge-and-summon.md`, part B | `void_pool` or `ground_sigil`, `summon_curtain` |
+| shield, ward, guard, barrier around me | `references/zone-shield.md`, part A | `ward_plate` |
+| dome, bubble, protected area | `references/zone-shield.md`, part B | `ward_dome` |
+| aura, power-up, awakening, transformation | `references/zone-aura.md` | `aura_flame` |
+| portal, rift, tear, void gate | `references/zone-rift-and-pool.md` | `void_rift`, `void_pool` |
+| magic circle, seal, cast mark | `references/zone-ground-marks.md`, part A | `ground_sigil` |
+| danger zone, slow field, buff area | `references/zone-ground-marks.md`, part B | `zone_rim`, `zone_wall` |
+| domain, own world, arena | `references/zone-domain.md` | `domain_shell`, `domain_sky`, `domain_floor` |
+| charge-up, gathering energy | `references/zone-charge-and-summon.md`, part A | `charge_core` |
+| summon, shadow soldier, arrival | `references/zone-charge-and-summon.md`, part B | `void_pool` or `ground_sigil`, `summon_curtain` |
 
 ## 2. Shader or sprite
 

@@ -6,7 +6,7 @@ Launch angle and launcher · Radial falloff · Knockback resistance · Recoil (s
 Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kill confirm
 
 ### Hit-stop (hit pause, hitlag)
-`general` · TR: vuruş donması, vuruş duraksaması
+`general`
 - **Meaning:** Attacker and target freeze for a moment when a strong hit lands.
 - **Changes:** The contact becomes visible and the hit gains weight. A study of action
   game comments ranked it among the three features that shape impact most, with sound
@@ -19,7 +19,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
   Sakurai's column warns that long hit-stop with several players gives a third one a free hit.
 
 ### Hit shake (damage vibration)
-`general` · TR: hedef titremesi
+`general`
 - **Meaning:** During hit-stop the target's model vibrates while its hurtbox stays put.
 - **Changes:** Puts the shake on the thing that was hit instead of the player's camera.
 - **Prompt:** `While the 2-tick hit-stop lasts, offset the target's model 1 pixel left and right, starting large and ending at 0. Render only; position and hitbox do not move.`
@@ -28,7 +28,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** On big mobs 1 pixel is already a lot. Skip it for damage over time.
 
 ### Hit reaction (flinch)
-`general` · TR: darbe tepkisi
+`general`
 - **Meaning:** The target visibly changes pose because it was hit.
 - **Changes:** The strongest proof that a hit mattered. Vanilla gives the same red tint
   to a jab and a hammer, so custom reactions stand out.
@@ -39,7 +39,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
   doing anything. See poise in `defense.md`.
 
 ### Hitstun
-`general` · TR: vuruş sersemliği
+`general`
 - **Meaning:** The time a target cannot act after being hit.
 - **Changes:** Makes follow-ups possible. Without a limit it becomes stunlock.
 - **Prompt:** `Heavy hits interrupt the mob's current attack and block new ones for 8 ticks. The same mob cannot be stunned again for 40 ticks.`
@@ -50,7 +50,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** On players, more than about 10 ticks of lost control feels like a crash.
 
 ### Hit flash
-`general` · TR: vuruş parlaması
+`general`
 - **Meaning:** The target is tinted for an instant when hit.
 - **Changes:** Shows which target was hit in a crowd.
 - **Prompt:** `Keep the vanilla red hurt overlay. Only the parry success adds a 2-tick white overlay on the attacker.`
@@ -59,7 +59,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** A new flash color per element fights the vanilla red and hides textures.
 
 ### Knockback curve
-`general` · TR: geri itme eğrisi, savrulma
+`general`
 - **Meaning:** How push speed changes over time: a strong start that friction eats, or a
   steady slide.
 - **Changes:** Fixes the most common AI tell, targets floating upward. One impulse plus
@@ -72,7 +72,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** Strong knockback on a fast weapon pushes targets out of its own reach.
 
 ### Launch angle, launcher
-`general` · TR: fırlatma açısı, havaya kaldıran vuruş
+`general`
 - **Meaning:** The direction of the push. A launcher is a hit whose purpose is to put
   the target in the air.
 - **Changes:** Makes lift a decision per move, instead of a default `Y = 1.0`.
@@ -83,7 +83,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
   kill them for you.
 
 ### Radial falloff
-`general` · TR: merkezden uzaklaştıkça azalma
+`general`
 - **Meaning:** Area effects get weaker toward the edge.
 - **Changes:** Position matters. Agents usually give everyone in a cube the same push.
 - **Prompt:** `Damage and knockback scale by 1 - distance / 4 inside a 4-block radius, measured in a circle, not the bounding box. Blocks in the way stop it.`
@@ -92,7 +92,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** On small areas (2 blocks or less) players cannot feel the difference.
 
 ### Knockback resistance
-`minecraft` · TR: Savrulma Direnci
+`minecraft`
 - **Meaning:** Attribute from 0 to 1 that shrinks incoming knockback.
 - **Changes:** Heavy things feel heavy without extra code. A ravager has high
   resistance, an iron golem has full.
@@ -102,7 +102,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** 1.0 on every elite removes feedback. Give those a hit reaction instead.
 
 ### Recoil, self-knockback
-`general` · TR: geri tepme
+`general`
 - **Meaning:** The attacker is pushed or kicked back by their own action.
 - **Changes:** Sells the force of guns, big spells and hits on armor.
 - **Prompt:** `Full-charge shot pushes the shooter back 0.25 blocks per tick once, only on the ground, plus a 1° upward camera kick that returns in 3 ticks.`
@@ -111,13 +111,13 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** Recoil near cliffs kills players. Skip it while sneaking.
 
 ### Transient and tail
-`general` (audio) · TR: vuruş anı sesi ve uzantısı
+`general` (audio)
 - A hit sound has a sharp first instant and a longer body. Full entries: `../minecraft-terms-sound/references/anatomy-and-layers.md`.
   For a hit: `a dry crack on the active tick (volume 0.8) and a low rumble 1 tick later (volume 0.4, pitch 0.7), pitch +/-10%.`
   Tails longer than the attack interval pile up into noise.
 
 ### Feedback hierarchy
-`general` · TR: geri bildirim sıralaması
+`general`
 - **Meaning:** Stronger events get more channels, weaker ones get fewer.
 - **Changes:** Heavy hits feel heavy because light hits are plain.
 - **Prompt:** `Three tiers. Light: sound + 1 sprite. Medium: adds hit reaction. Heavy: adds 2-tick hit-stop and a 1° camera kick. At most one heavy event per second.`
@@ -126,7 +126,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** More than three tiers cannot be told apart in play.
 
 ### Juice
-`general` · TR: "juice", abartılı geri bildirim
+`general`
 - **Meaning:** Extra feedback that makes an action more satisfying without changing its rules.
 - **Changes:** Little on its own. The word is too broad, so agents answer with shake and
   particles. Use it only with a list.
@@ -136,7 +136,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
   beat both none and extreme.
 
 ### Weight (heft)
-`general` · TR: ağırlık hissi
+`general`
 - **Meaning:** The sense of mass. It comes from slow start, fast middle, and slow stop.
 - **Changes:** Tells the agent to use timing, not bigger particles.
 - **Prompt:** `Make the mace feel heavy through timing only: 7-tick startup with a 2-tick hold at the top, 1-tick strike, 10-tick recovery, walking speed 60% while raised.`
@@ -145,7 +145,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** If all weapons are heavy the mod is slow. Give each class its own speed.
 
 ### Permanence (aftermath)
-`general` · TR: kalıcı iz
+`general`
 - **Meaning:** The world keeps a trace of the hit for a while.
 - **Changes:** Impact lasts longer than one flash.
 - **Prompt:** `The slam leaves 4-6 cracked-block particles and one ground crack sprite for 60 ticks. No block changes.`
@@ -153,7 +153,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Overuse:** Permanent block damage annoys builders and breaks claims. Make it optional.
 
 ### Kill confirm
-`general` · TR: öldürme onayı
+`general`
 - **Meaning:** A distinct cue that the target is dead.
 - **Changes:** Ends the exchange clearly. The last hit is not just another hit.
 - **Prompt:** `On a kill by the ability, play one short low bell for the attacker only and skip hit-stop.`

@@ -92,6 +92,4 @@ so check a number at its page before you quote it elsewhere.
   a script.
 - **Working defaults.** Millisecond, decibel, hertz and count values in the prompt lines
   come from this skill set's own practice unless a source is named. They are starting points.
-- **Turkish wording.** No single standard glossary was found. Many Turkish modders use the
-  English word, so entries keep both.
 - No audio was produced or listened to while writing this.

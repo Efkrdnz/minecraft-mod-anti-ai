@@ -18,7 +18,7 @@ Fabric, unless a line says otherwise.
 ## Fit with the ground
 
 ### Terrain adaptation
-`minecraft` · TR: araziye uyum, zemine oturtma
+`minecraft`
 - **Meaning**: the game adds or removes ground around the structure while the terrain is being shaped. Community name for the fill under a floating building: "beard".
 - **Changes**: the building stands on ground instead of on a floating slab or inside a square crater. Replaces the AI default of leaving the field out, which means `none`.
 - **Prompt**: "Set `terrain_adaptation` to `beard_thin`, then test on flat ground, a slope of 6+ blocks and a river bank; no floating corners."
@@ -26,7 +26,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: `beard_box` under a small hut makes an obvious flat pad. On cliffs no value saves the build; choose other biomes.
 
 ### Structure void
-`minecraft` · TR: yapı boşluğu
+`minecraft`
 - **Meaning**: a marker block that means "leave whatever the world has here". Air means "delete what is here".
 - **Changes**: grass, trees and hillside stay right up to the wall. Without it the saved air cuts a cube out of the hill.
 - **Prompt**: "Fill everything outside the outer walls with structure void before saving; keep air only inside rooms and doorways."
@@ -34,7 +34,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: void inside rooms leaves dirt and stone in the living room when the piece is sunk into a hill.
 
 ### Start height and heightmap projection
-`minecraft` · TR: başlangıç yüksekliği, yükseklik haritasına oturtma
+`minecraft`
 - **Meaning**: a heightmap stores the top block of each column. Projecting the start onto it puts the building on the surface; the start height then becomes an offset from there.
 - **Changes**: the floor is level with the grass, or one step above it, instead of sitting on top like a dropped box.
 - **Prompt**: "Project to `WORLD_SURFACE_WG` with start height absolute -1 so the floor replaces the grass layer; put the door sill at ground level."
@@ -42,7 +42,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: do not project underground structures; give them a height range instead.
 
 ### Rigid and terrain-matching projection
-`minecraft` · TR: sabit parça / araziyi izleyen parça
+`minecraft`
 - **Meaning**: a rigid piece keeps its shape. A terrain-matching piece lets each column follow the ground.
 - **Changes**: paths, fields and fences roll with the hill while houses stay straight. AI output often makes both rigid, so roads become floating planks.
 - **Prompt**: "Houses use `rigid`; road, field and fence pieces use `terrain_matching` and are one block thick."
@@ -52,7 +52,7 @@ Fabric, unless a line says otherwise.
 ## Variation
 
 ### Jigsaw structure
-`minecraft` · TR: yapboz yapı (jigsaw)
+`minecraft`
 - **Meaning**: a structure put together at generation time from small saved pieces that join at jigsaw blocks.
 - **Changes**: two finds differ in outline, not only in chest contents. Replaces one big NBT that is the same everywhere.
 - **Prompt**: "Split the farm into 1 start piece with 4 connectors, 3 house pieces, 3 yard pieces and 4 path pieces; depth 3; no two copies next to each other should share an outline."
@@ -60,7 +60,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: a small shrine does not need it. Random room chains with no plan feel like a maze, see "circulation" in `level-design-terms.md`.
 
 ### Template pool and weight
-`minecraft` · TR: parça havuzu, ağırlık
+`minecraft`
 - **Meaning**: the list of pieces that can fill one connector, each with a relative chance.
 - **Changes**: common pieces feel normal and rare ones feel found.
 - **Prompt**: "House pool: 4 plain houses weight 6 each, 1 workshop weight 3, 1 burned house weight 1."
@@ -68,7 +68,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: equal weights everywhere make every village average. Ten near-identical variants cost work and nobody notices.
 
 ### Fallback pool and terminator
-`minecraft` · TR: yedek havuz, bitiş parçası
+`minecraft`
 - **Meaning**: the pool used when the chain has reached full depth or nothing fits. Terminators are the short end pieces in it.
 - **Changes**: roads fade out and corridors end in a collapse or a wall. Without them you get a corridor cut open to the void or raw stone.
 - **Prompt**: "Give the corridor pool a fallback with 3 terminators: rubble collapse, bricked-up door, half-dug tunnel."
@@ -76,7 +76,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: if most branches end after one piece, raise `size` before adding more terminators.
 
 ### Empty pool element
-`minecraft` · TR: boş parça
+`minecraft`
 - **Meaning**: a weighted "nothing" in a pool.
 - **Changes**: not every side grows an annex, so symmetry breaks by itself.
 - **Prompt**: "Side connectors draw from a pool with an `empty_pool_element` at about 40% of the total weight."
@@ -84,7 +84,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: above about 60% most copies look bare and the pieces you built go unseen.
 
 ### Pool alias
-`minecraft` · TR: havuz takma adı
+`minecraft`
 - **Meaning**: one choice made per structure that redirects a pool name everywhere inside it.
 - **Changes**: a whole site commits to one theme (all spider rooms, or all spruce) instead of mixing themes room by room.
 - **Prompt**: "Use a `random` pool alias so each camp picks one of three trades (fisher, tanner, charcoal burner) and every hut follows it."
@@ -94,7 +94,7 @@ Fabric, unless a line says otherwise.
 ## Wear and damage at placement
 
 ### Processor list
-`minecraft` · TR: işlemci listesi, yerleştirme kuralları
+`minecraft`
 - **Meaning**: rules that change blocks while a piece is being placed.
 - **Changes**: every copy weathers differently and the saved build stays clean. Replaces hand-placed random mossy blocks that repeat in each copy.
 - **Prompt**: "Three processor lists: walls, roofs, paths. Walls 25% cracked and 15% mossy; roofs lose 20%; paths turn 10% to grass."
@@ -102,7 +102,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: one list on everything gives the same grain on roof, wall and floor.
 
 ### Degradation
-`minecraft` · TR: yıpranma, bozulma
+`minecraft`
 - **Meaning**: the name vanilla uses for processors that age a structure, split by part.
 - **Changes**: damage follows the part of the building. Vanilla has separate lists for ancient city start, walls and general pieces, and for bastion ramparts, roofs and side walls.
 - **Prompt**: "Write separate degradation lists for foundation, walls and roof; the foundation is almost intact and the roof is worst."
@@ -110,7 +110,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: a building still in use should have none.
 
 ### Position predicate (height-graded decay)
-`minecraft` · TR: konuma bağlı kural, yüksekliğe göre yıpranma
+`minecraft`
 - **Meaning**: a rule whose chance changes with distance from the structure start, along one axis or in all directions.
 - **Changes**: moss thick near the ground and thinning upward, or holes that grow toward the top. Replaces even salt-and-pepper noise.
 - **Prompt**: "Remove wall blocks with chance 0.02 at 3 blocks up rising to 0.5 at 14 blocks up, using `axis_aligned_linear_pos` on y."
@@ -118,7 +118,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: distance has no sign, so blocks far below the start count as "far" too. Check cellars.
 
 ### Capped processor
-`minecraft` · TR: sınırlı işlemci
+`minecraft`
 - **Meaning**: applies another processor to at most N random blocks in the piece.
 - **Changes**: exactly a few special blocks per room instead of a percentage that gives 0 in one copy and 14 in the next.
 - **Prompt**: "Turn at most 3 gravel blocks per piece into suspicious gravel with a loot table."
@@ -126,7 +126,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: do not use it for wear. A fixed number of cracks per piece looks counted.
 
 ### Block rot and integrity
-`minecraft` · TR: blok çürümesi, sağlamlık oranı
+`minecraft`
 - **Meaning**: drops random blocks. Integrity is the share that stays.
 - **Changes**: broken edges and gaps. Missing blocks keep the world block that was there, not air.
 - **Prompt**: "Use `block_rot` at integrity 0.85 on roof pieces only, limited to a tag of planks, stairs and slabs."
@@ -134,7 +134,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: single random holes in a stone wall look like missing textures. For collapse, build a collapsed piece; see "ruin logic" in `building-style-terms.md`.
 
 ### Overlay piece
-`minecraft` · TR: üst katman parçası
+`minecraft`
 - **Meaning**: a second template placed over the first in the same slot, usually with heavy rot, so only scraps of it remain.
 - **Changes**: patches of vine, moss or scaffolding that differ per copy without redoing the base.
 - **Prompt**: "Place the clean tower, then an overgrown version of it with integrity 0.05 on top, as one list element."
@@ -144,7 +144,7 @@ Fabric, unless a line says otherwise.
 ## Rarity and place
 
 ### Spacing and separation
-`minecraft` · TR: aralık ve en az mesafe
+`minecraft`
 - **Meaning**: the world is a grid of squares `spacing` chunks wide with one try in each. `separation` is the smallest gap between neighbours.
 - **Changes**: how often a player meets it. AI output uses values like 8/4 and the map fills up.
 - **Prompt**: "Spacing 36, separation 12: about 580 blocks apart on average, never closer than 190."
@@ -152,7 +152,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: a high separation close to spacing makes a visible grid. Above about 100 most players never find it without a map.
 
 ### Salt
-`minecraft` · TR: tuz (tohum kaydırma sayısı)
+`minecraft`
 - **Meaning**: a number that shifts the random positions of one structure set.
 - **Changes**: two sets with the same salt and spacing try the same chunks and pile up. A unique salt spreads them.
 - **Prompt**: "Give each structure set its own random salt of 8+ digits; list them so none repeats."
@@ -160,7 +160,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: none, but changing it after release moves every structure in ungenerated chunks.
 
 ### Frequency
-`minecraft` · TR: sıklık çarpanı
+`minecraft`
 - **Meaning**: the chance that a grid try really runs.
 - **Changes**: leaves empty stretches, so finds feel uneven like in nature.
 - **Prompt**: "Keep spacing 32 but set frequency 0.4, so some regions have none."
@@ -168,7 +168,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: combined with a narrow biome tag it can make the structure almost impossible to find.
 
 ### Exclusion zone
-`minecraft` · TR: yasak bölge
+`minecraft`
 - **Meaning**: keeps a structure set away from another one.
 - **Changes**: a bandit camp no longer sits in the village square.
 - **Prompt**: "Exclude 6 chunks around `minecraft:villages`."
@@ -176,7 +176,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: it cannot attract, only push away.
 
 ### Biome tag for a structure
-`minecraft` · TR: yapı biyom etiketi
+`minecraft`
 - **Meaning**: the list of biomes where the structure may appear, kept as a tag.
 - **Changes**: a place that makes sense: a fishing hut by water, a sawmill in taiga. Pack makers can edit it.
 - **Prompt**: "Create `#mymod:has_structure/sawmill` with taiga and old growth taiga only; exclude ocean, river and peaks."
@@ -184,7 +184,7 @@ Fabric, unless a line says otherwise.
 - **Overuse**: one tiny biome plus high spacing equals never.
 
 ### Spawn override
-`minecraft` · TR: yapıya özel canavar doğuşu
+`minecraft`
 - **Meaning**: replaces the natural mob list inside the structure.
 - **Changes**: the place has its own inhabitants all the time, not only when the chunk loads. An empty list makes a safe place.
 - **Prompt**: "Override `monster` in the piece boxes only: skeleton weight 3, stray weight 1, groups of 1 to 2."

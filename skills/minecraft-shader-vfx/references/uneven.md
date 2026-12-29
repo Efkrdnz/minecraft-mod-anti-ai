@@ -107,7 +107,7 @@ It draws the effect with 4 seeds and reports both failures: too regular (`turns`
 | Seed, age and aim from Java, and the batching trap | `references/uneven-seeds.md` |
 | Drawing masks, erosion, noise textures | `references/uneven-masks.md` |
 | The measurements, and how the lint can use them | `references/uneven-how-much.md` |
-| Vague prompt to exact prompt, Turkish terms | `references/prompts.md` |
+| Vague prompt to exact prompt | `references/prompts.md` |
 | Sources and open points | `references/sources.md` |
 
 The five example effects are short. Read the one nearest your effect before writing your own. They are building blocks, not

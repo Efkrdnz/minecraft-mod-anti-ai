@@ -8,7 +8,7 @@ sound accent, telegraph sound, layer sync, retrigger interval, instance cap, com
 filtering, predicted sound, entity-bound sound.
 
 ### Variation set
-Turkish: varyasyon, ses çeşitlemesi · `general`
+`general`
 - **Meaning**: several different takes of the same sound, one chosen on each play.
 - **What it changes**: removes the machine gun effect, the fake feel of one identical
   sample fired again and again.
@@ -20,7 +20,7 @@ Turkish: varyasyon, ses çeşitlemesi · `general`
   because it is recognized. One odd take among good ones also stands out: drop it.
 
 ### Round robin
-Turkish: sıralı örnekleme, round robin · `general`
+`general`
 - **Meaning**: stepping through the takes, in order or shuffled, so none repeats back to back.
 - **What it changes**: helps the fastest sounds, where even a random double is audible.
 - **Prompt line**: "Shuffle the 5 swing sounds so the same one never plays twice in a row."
@@ -30,7 +30,7 @@ Turkish: sıralı örnekleme, round robin · `general`
 - **Overuse**: rarely worth the extra events. Add takes and pitch randomization first.
 
 ### Weighted variation
-Turkish: ağırlıklı varyasyon · `minecraft`
+`minecraft`
 - **Meaning**: some takes are common, others are rare.
 - **What it changes**: a rare creak or voice surprises the player after an hour of
   play. Equal odds make every take ordinary.
@@ -40,7 +40,7 @@ Turkish: ağırlıklı varyasyon · `minecraft`
 - **Overuse**: do not hide needed information in a rare variant.
 
 ### Pitch randomization
-Turkish: rastgele perde · `general`
+`general`
 - **Meaning**: a small random pitch change on every play.
 - **What it changes**: the cheapest fix for repetition once there are real takes.
 - **Prompt line**: "Pitch 0.92 to 1.08 for metal, 0.8 to 1.2 for creatures."
@@ -50,7 +50,7 @@ Turkish: rastgele perde · `general`
   use pitch steps. Layers of one sound must share the same random value.
 
 ### Pitch step, pitch ladder
-Turkish: perde basamağı, yükselen perde · `general`
+`general`
 - **Meaning**: each success in a row plays one note higher in a scale.
 - **What it changes**: the player hears progress without a counter. Peggle does this:
   peg hits climb a scale that fits the music.
@@ -62,7 +62,7 @@ Turkish: perde basamağı, yükselen perde · `general`
   and counters only, not normal attacks.
 
 ### Loop
-Turkish: döngü, loop · `general`
+`general`
 - **Meaning**: a sound that repeats without a gap until it is told to stop.
 - **What it changes**: one voice for a running machine or held beam, not twenty restarts a second.
 - **Prompt line**: "One 8 s loop while channelling, started once, stopped by the ability."
@@ -73,7 +73,7 @@ Turkish: döngü, loop · `general`
   one-shots for idle blocks.
 
 ### Loop seam and crossfade
-Turkish: döngü ek yeri, çapraz geçiş · `general`
+`general`
 - **Meaning**: the seam is where the end meets the start. A crossfade overlaps the two
   so the join is not heard.
 - **What it changes**: removes the click or jump that exposes a loop in seconds.
@@ -83,7 +83,7 @@ Turkish: döngü ek yeri, çapraz geçiş · `general`
 - **Overuse**: a crossfade cannot hide a loud, distinct event. Move it to a separate one-shot.
 
 ### Start, loop, stop
-Turkish: başlangıç, döngü, bitiş · `general`
+`general`
 - **Meaning**: three files for one machine: spin-up, running, spin-down.
 - **What it changes**: the machine has weight. A loop that appears and vanishes sounds like a switch.
 - **Prompt line**: "Start 600 ms, loop 6 s, stop 800 ms. Fade the loop in over 10 ticks
@@ -94,7 +94,7 @@ Turkish: başlangıç, döngü, bitiş · `general`
 - **Overuse**: not needed for quick on and off blocks such as levers.
 
 ### Parameter-driven sound
-Turkish: parametreye bağlı ses · `general`
+`general`
 - **Meaning**: pitch or volume follows a game value such as speed, heat or charge.
 - **What it changes**: the player hears the state. The warden is the vanilla model: its
   heartbeat goes from 30 to 120 beats a minute as anger rises.
@@ -104,7 +104,7 @@ Turkish: parametreye bağlı ses · `general`
 - **Overuse**: pitch jumping each tick wobbles. Smooth it, and tie one sound to one value.
 
 ### Sound accent
-Turkish: ses vurgusu · `general`
+`general`
 - **Meaning**: a short sound tied to one frame of an animation, on top of a quiet loop.
 - **What it changes**: moving parts sound attached to what you see. Factorio's foundry
   runs one main sound plus twelve accents.
@@ -114,7 +114,7 @@ Turkish: ses vurgusu · `general`
 - **Overuse**: accents on every frame turn into a rattle. Two or three per cycle.
 
 ### Telegraph sound
-Turkish: uyarı sesi, saldırı habercisi · `general`
+`general`
 - **Meaning**: a sound that comes before danger and can be told apart from every other one.
 - **What it changes**: attacks feel fair. AI mobs sound only on impact.
 - **Prompt line**: "20 ticks before the slam: a rising stone groan heard to 32 blocks.
@@ -125,7 +125,7 @@ Turkish: uyarı sesi, saldırı habercisi · `general`
   the attack itself: `minecraft-terms-combat-feel`.
 
 ### Layer sync
-Turkish: katman eşzamanı · `general`
+`general`
 - **Meaning**: the layers, the particles and the hit line up on purpose.
 - **What it changes**: a hit reads as one event. A few ticks of drift reads as two.
 - **Prompt line**: "Transient on the damage tick. Debris 2 ticks later. Tail last."
@@ -133,7 +133,7 @@ Turkish: katman eşzamanı · `general`
 - **Overuse**: everything on the same tick can also hide the details. Offset on purpose.
 
 ### Retrigger interval
-Turkish: yeniden tetikleme aralığı · `general`
+`general`
 - **Meaning**: the shortest time before the same sound may play again.
 - **What it changes**: fast attacks and area damage stay readable.
 - **Prompt line**: "Impact at most once every 3 ticks per player. Extra hits are silent."
@@ -141,7 +141,7 @@ Turkish: yeniden tetikleme aralığı · `general`
 - **Overuse**: too long, and real hits seem to miss.
 
 ### Instance cap, sound aggregation
-Turkish: örnek sınırı, seslerin birleştirilmesi · `general`
+`general`
 - **Meaning**: a limit on copies of one sound. Extra copies are skipped or made quieter.
 - **What it changes**: twenty machines hum like a room, not like twenty machines.
 - **Prompt line**: "Play the hum for the 4 nearest machines only. Stop the rest."
@@ -150,7 +150,7 @@ Turkish: örnek sınırı, seslerin birleştirilmesi · `general`
 - **Overuse**: a cap of one makes sounds jump between machines as the player walks. Fade the swap.
 
 ### Comb filtering
-Turkish: tarak filtre etkisi · `general`
+`general`
 - **Meaning**: the hollow, thin sound of two copies of one sound playing almost together.
 - **What it changes**: explains why a sound played on both client and server is loud and
   odd. In perfect time, two copies add 6 dB.
@@ -159,7 +159,7 @@ Turkish: tarak filtre etkisi · `general`
 - **Overuse**: a bug word, not a goal.
 
 ### Predicted sound
-Turkish: istemci tahminli ses · `minecraft`
+`minecraft`
 - **Meaning**: the acting player's client plays at once, the server tells everybody else.
 - **What it changes**: your own action has no network delay, and you do not hear it twice.
 - **Prompt line**: "Play on both sides with the player as first argument, so the server
@@ -169,7 +169,7 @@ Turkish: istemci tahminli ses · `minecraft`
 - **Overuse**: if the server may refuse the action, predicting gives a sound for nothing.
 
 ### Entity-bound sound
-Turkish: varlığa bağlı ses · `minecraft`
+`minecraft`
 - **Meaning**: a one-shot that moves with the entity while it plays.
 - **What it changes**: a dash or a flying projectile no longer leaves its sound behind.
 - **Prompt line**: "Bind the 1.2 s dash sound to the player, don't leave it at the start point."

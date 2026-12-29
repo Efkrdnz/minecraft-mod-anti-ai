@@ -44,7 +44,3 @@ Read on 27 December 2026. Everything here is in our own words. No code, text or 
 - Riot's original 2017 PDF could not be opened, so its points come from the summary above.
 - Whether an effect is easier to read on your players' screens. No number replaces looking at it in game.
 - Entries without a named source (such as overlay counts, decal limits or shake length) are our working defaults, not rules from a document.
-
-## Turkish wording
-The Turkish terms are our own everyday translations, not an official glossary. Keep the English
-word in the prompt when in doubt. It is the one the documentation uses.

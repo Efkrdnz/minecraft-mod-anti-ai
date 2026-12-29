@@ -31,7 +31,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 [Display entities](#display-entity-interpolation-minecraft)
 
 ### Partial tick `minecraft`
-- **Turkish:** kısmi tick, tick arası ara değer
 - **Meaning:** how far we are between two game ticks, 0 to 1. Logic runs 20 times a second, drawing far more often.
 - **What it changes:** code-driven motion is smooth at any frame rate. Replaces stutter at 20 steps per second.
 - **Prompt line:** "Keep `openness` and `openness0`. Update them once per client tick, render with `Mth.lerp(partialTick, openness0, openness)`. Angles use `Mth.rotLerp`."
@@ -40,7 +39,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** sprite frames and pixel UI should not be smoothed. They step.
 
 ### Tick grid (snapping) `minecraft`
-- **Turkish:** tick ızgarası, 20 fps'e oturtma
 - **Meaning:** keyframes sit on multiples of 0.05 s, one game tick.
 - **What it changes:** the hit frame in the clip and the damage tick in code can be the same number. Replaces keys at 0.33 s and 0.4167 s that match no tick.
 - **Prompt line:** "Snapping 20. Every key is a multiple of 0.05 s. Give the hit frame both as seconds and as a tick: 0.40 s = tick 8."
@@ -48,7 +46,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** settling keys and drag offsets may sit between ticks. Only gameplay frames must be on the grid.
 
 ### Catmull-Rom (smooth) `general`
-- **Turkish:** yumuşak eğri (smooth) ara değerleme
 - **Meaning:** a curve that passes through every key and rounds the corners, using the neighbours on both sides.
 - **What it changes:** good for breathing, tails, swimming, flying. Replaces zigzag loops.
 - **Prompt line:** "Catmull-Rom only on idle, tail and flight. Linear on the strike and on every hold."
@@ -56,7 +53,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** on everything it is the "floaty" look. The curve can swing past your keys, so feet sink into the floor and holds drift.
 
 ### Step, linear, bezier `general`
-- **Turkish:** kademeli, doğrusal, bezier ara değerleme
 - **Meaning:** step holds until the next key, linear moves at constant speed, bezier follows handles you drag.
 - **What it changes:** one word per phase replaces "make it smooth".
 - **Prompt line:** "Per segment: wind-up smooth, strike linear, hold step, recovery smooth. Write the mode next to each key."
@@ -64,7 +60,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** bezier handles in a file meant for a game format that ignores them.
 
 ### AnimationDefinition and KeyframeAnimations `minecraft`
-- **Turkish:** vanilla keyframe animasyonu
 - **Meaning:** Mojang's own keyframe system in Java code, used by the Warden, Frog, Camel, Sniffer, Breeze, Armadillo and (since 1.20.3) the Bat.
 - **What it changes:** real keyframes with no library. Replaces 60 lines of `sin` in `setupAnim`, or GeckoLib for one idle clip.
 - **Prompt line:** "Vanilla keyframes, no library: `AnimationDefinition.Builder.withLength(3.0F).looping()`, one `AnimationChannel` per bone and target, `KeyframeAnimations.degreeVec` for rotation, `posVec` for pixels."
@@ -72,7 +67,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** many layered attacks with sounds and easing. That is GeckoLib's job.
 
 ### AnimationState `minecraft`
-- **Turkish:** animasyon durumu (vanilla sayaç)
 - **Meaning:** a small stopwatch on the entity that says whether a vanilla clip runs and since when.
 - **What it changes:** clips start once and at the right moment. Replaces restarts on every tick.
 - **Prompt line:** "One `AnimationState` per clip. Idle: `animateWhen(!moving, tickCount)`. Attack: `start(tickCount)` on the entity event, `stop()` when the timer ends."
@@ -80,7 +74,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** calling `start` every tick freezes the clip on its first frame.
 
 ### Molang `minecraft`
-- **Turkish:** Molang ifadesi
 - **Meaning:** a small formula language inside the animation file.
 - **What it changes:** endless loops and reactions without extra keys. Replaces 30 hand-made keys for a sine.
 - **Prompt line:** "Tail yaw is one Molang key: `math.sin(query.anim_time * 180) * 6`. Degrees, not radians. 2-second loop."
@@ -88,7 +81,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** attacks written as formulas. No one can retime them.
 
 ### GeckoLib RawAnimation and default names `minecraft`
-- **Turkish:** GeckoLib animasyon zinciri ve standart adlar
 - **Meaning:** the list of clips a controller plays in order, and the naming scheme GeckoLib's helpers expect.
 - **What it changes:** intro, loop and outro are chained instead of being timed by hand.
 - **Prompt line:** "`RawAnimation.begin().thenPlay(\"attack.charge\").thenLoop(\"attack.charge_hold\")`. Name clips `misc.idle`, `move.walk`, `move.run`, `attack.slam`, `misc.die`."
@@ -96,7 +88,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** GeckoLib for a static sword.
 
 ### PlayerAnimator and Player Animation Library `minecraft`
-- **Turkish:** oyuncu animasyon kütüphaneleri
 - **Meaning:** two libraries that play keyframe clips on the vanilla player without replacing its model.
 - **What it changes:** the caster's whole body acts. Replaces particles from a player who stands still.
 - **Prompt line:** "Use PlayerAnimator (Forge 1.20.1). `ModifierLayer` registered once, clips in `assets/<modid>/player_animation/`, faded in over 2 ticks. Bones: `torso` for the chest, `body` for the whole player."
@@ -104,7 +95,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** a 40-tick showpiece for a move used every 2 seconds. When you bundle the library use Jar-in-Jar or `include`; its README forbids shading.
 
 ### First-person mode `minecraft`
-- **Turkish:** birinci şahıs görünümü
 - **Meaning:** what the player sees of their own clip in first person.
 - **What it changes:** the caster sees the cast. Replaces abilities that only look good on other players.
 - **Prompt line:** "Set the first-person mode to `THIRD_PERSON_MODEL`, both arms visible, and check at FOV 70 and 90 that nothing covers the crosshair."
@@ -112,7 +102,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** full body spins in first person. Give first person a calmer arm version.
 
 ### Hand transform (viewmodel animation) `general`
-- **Turkish:** birinci şahıs el ve eşya animasyonu
 - **Meaning:** moving the held item and arm on the player's own screen.
 - **What it changes:** the item answers in the hand it is held in. Replaces a glued-on item with a particle on top.
 - **Prompt line:** "Wind-up: item moves 0.08 back and 0.05 down, pitch +12°, 3 ticks. Release: 0.12 forward in 1 tick. Settle over 5 ticks."
@@ -120,7 +109,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** motion over the screen center. Stay in the lower right and under about 30°.
 
 ### Arm pose `minecraft`
-- **Turkish:** kol duruşu
 - **Meaning:** how a humanoid holds its arms with a given item, for as long as it is held or used.
 - **What it changes:** the item looks held. Replaces two-handed hammers carried like a stick.
 - **Prompt line:** "Two-handed arm pose: right arm pitch -50°, left arm crosses to the handle, both follow the head's pitch at 50%."
@@ -128,7 +116,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** a new pose for every item. Five weapon families need five poses at most.
 
 ### Swing `minecraft`
-- **Turkish:** kol sallama
 - **Meaning:** vanilla's basic hit animation, 6 ticks long.
 - **What it changes:** cheap, familiar feedback that every player reads. Replaces nothing at all, or a full custom clip for a tiny act.
 - **Prompt line:** "On use, `swing(hand, true)` on the server side. For the custom attack, suppress the vanilla swing so the two do not mix."
@@ -136,7 +123,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** the vanilla chop on a spear thrust or a spell.
 
 ### Re-equip animation `minecraft`
-- **Turkish:** eşyanın elde inip kalkması
 - **Meaning:** the item dips and rises when the game thinks you hold something new.
 - **What it changes:** a steady hand. Replaces the item that bobs nonstop because its data changes every tick.
 - **Prompt line:** "Charge is stored on the player, not on the stack. The held item must not re-equip while charging."
@@ -144,7 +130,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** turning it off when the item really changes, such as a mode switch, where the dip is good feedback.
 
 ### Pivot point `general`
-- **Turkish:** dönme noktası, eklem
 - **Meaning:** the point a bone turns around: shoulder, hip, hinge.
 - **What it changes:** limbs swing from the joint. Replaces arms that spin around their middle.
 - **Prompt line:** "Pivots before animation: shoulder 2 px below the top of the arm, knee at the seam, lid at the back edge. Test each with a 45° turn; no gap over 1 px."
@@ -152,7 +137,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** none, but do not fix a wrong pivot with position keys.
 
 ### Root bone and helper bone `general`
-- **Turkish:** kök kemik ve yardımcı kemik
 - **Meaning:** one parent for the whole model, and empty bones that exist only to be animated.
 - **What it changes:** breathing, body bob and attack each get their own bone and stop fighting. Replaces one body bone that three clips write to.
 - **Prompt line:** "Hierarchy: root > hips > chest_breathe > chest > head, arm_right > hand_right > weapon. Idle keys only `chest_breathe`, attacks only `chest`."
@@ -160,7 +144,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** 40 bones on a rat.
 
 ### Texture animation (frametime) `minecraft`
-- **Turkish:** doku animasyonu
 - **Meaning:** the block or item texture itself has frames, listed in a `.mcmeta` file.
 - **What it changes:** machines, portals and lava live without any code. Replaces a block entity renderer for a blinking lamp.
 - **Prompt line:** "4 frames, `frametime` 6, custom order 0,1,2,3,2,1, `interpolate` false."
@@ -168,7 +151,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** `interpolate` true on pixel art smears it into a crossfade. It suits slow fluids and glows.
 
 ### Block entity animation `minecraft`
-- **Turkish:** blok animasyonu (kapak, piston, çark)
 - **Meaning:** moving parts of a block, drawn by a renderer because a baked model cannot move.
 - **What it changes:** a press goes slowly down, hits, waits, returns. Replaces an endless constant spin.
 - **Prompt line:** "The press idles still. When working: 10 ticks down with ease-in, 2-tick hold with dust, 14 ticks up. Speeds up over 20 ticks when power arrives, does not start at full speed."
@@ -176,7 +158,6 @@ Contents: [Partial tick](#partial-tick-minecraft) · [Tick grid](#tick-grid-snap
 - **Overuse:** a renderer on a decoration block that people place 500 times.
 
 ### Display entity interpolation `minecraft`
-- **Turkish:** display entity ara değerleme
 - **Meaning:** item, block and text display entities can glide to a new transformation by themselves.
 - **What it changes:** smooth props, circles and cutscene pieces without a client mod. Replaces teleporting an armor stand every tick.
 - **Prompt line:** "Set `start_interpolation` 0 and `interpolation_duration` 8 together with the new `transformation`; next key 8 ticks later. For movement, `teleport_duration` 3."

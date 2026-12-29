@@ -8,7 +8,7 @@ Each pair shows which words do the work. Copy the shape, change the numbers.
 - *sidegrade* stops the three-step ladder. *Orthogonal* stops three recolors. *Hits to kill* shows whether the stat differences are real.
 
 ## 2. "Make a magic mod"
-> Plan first, no code. Give me 3 **design pillars**, the **core loop** in 4 verbs, and a **progression gate** for each stage (iron age, Nether, after the dragon). Then plan one **vertical slice**: one spell, finished with texture, sound, recipe, advancement, both languages and a game test. **No feature creep**: other ideas go to IDEAS.md, one line each.
+> Plan first, no code. Give me 3 **design pillars**, the **core loop** in 4 verbs, and a **progression gate** for each stage (iron age, Nether, after the dragon). Then plan one **vertical slice**: one spell, finished with texture, sound, recipe, advancement, lang keys and a game test. **No feature creep**: other ideas go to IDEAS.md, one line each.
 
 - *Pillars* and *core loop* give the mod an identity. *Vertical slice* gives one finished spell instead of 20 half ones.
 
@@ -43,10 +43,10 @@ Each pair shows which words do the work. Copy the shape, change the numbers.
 ## 9. "Add support for other mods"
 > Use **common tags** (`c:` on Fabric and NeoForge 1.21.1, `forge:` on Forge 1.20.1) in every recipe first. Then add **JEI** as a **soft dependency** in `compat/jei/`. Start the game with and without it and show both logs. No other integrations.
 
-## 10. Turkish example: "moda yeni eşyalar ekle"
-> Moda 4 yeni eşya ekle. **Vanilla-plus** olsun. Her eşya **çok amaçlı** (multi-purpose) olsun, kendi tarif zinciri dışında en az 2 kullanımı bulunsun. Her birinin hangi **ilerleme kapısının** (progression gate) arkasında olduğunu yaz. İsimler malzeme + nesne, en fazla 3 kelime. Önce tabloyu göster, onaylayınca kodla.
+## 10. "Add some new items"
+> Add 4 new items. Keep them **vanilla-plus**. Each item is **multi-purpose**, with at least 2 uses outside its own recipe chain. Name the **progression gate** each one sits behind. Names are material + object, at most 3 words. Show the table first and write code after my OK.
 
-- Keep the English term in brackets. Agents know the English words best, and the Turkish keeps the request clear to you.
+- *Multi-purpose* stops items that exist for one recipe. *Progression gate* stops a pile of items that all arrive at once.
 
 ## Pattern
 1. Loader and Minecraft version.

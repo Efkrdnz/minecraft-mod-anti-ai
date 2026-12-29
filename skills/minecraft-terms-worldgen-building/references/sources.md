@@ -1,8 +1,6 @@
 # Sources
 
-Read on 27 December 2026. Text in this skill is in our own words. The Turkish
-wordings are ours, chosen to be clear to Turkish modders; they are not official
-translations. Prompt numbers (sizes, chances, counts) are starting points, not
+Read on 27 December 2026. Text in this skill is in our own words. Prompt numbers (sizes, chances, counts) are starting points, not
 facts from a source, unless the entry says "vanilla".
 
 The Minecraft Wiki pages were read in a November 2025 copy of the wiki, so they

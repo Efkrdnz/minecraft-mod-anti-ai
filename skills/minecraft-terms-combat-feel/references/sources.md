@@ -1,9 +1,6 @@
 # Sources
 
-Read on 2026-12-27. Everything is written in our own words. Turkish wording: option and
-attribute names marked with capitals (Hasar Sarsıntısı, Savrulma Direnci, Saldırı
-Göstergesi) are the official ones from Minecraft's `tr_tr.json`. The rest are plain
-translations, because Turkish players mostly use the English word.
+Read on 2026-12-27. Everything is written in our own words.
 
 ## Loader and vanilla code (primary)
 
@@ -19,7 +16,7 @@ translations, because Turkish players mostly use the English word.
 | `ENTITY_REACH`, `BLOCK_REACH`, `ENTITY_GRAVITY`, `STEP_HEIGHT_ADDITION` | [ForgeMod 1.20.1](https://raw.githubusercontent.com/MinecraftForge/MinecraftForge/1.20.1/src/main/java/net/minecraftforge/common/ForgeMod.java) |
 | 1.20.1 server entity-attack distance (6 blocks) | [Forge 1.20.1 packet listener patch](https://raw.githubusercontent.com/MinecraftForge/MinecraftForge/1.20.1/patches/minecraft/net/minecraft/server/network/ServerGamePacketListenerImpl.java.patch) |
 | `canDisableShield`, `getSweepHitBox` | [IItemExtension](https://raw.githubusercontent.com/neoforged/NeoForge/1.21.1/src/main/java/net/neoforged/neoforge/common/extensions/IItemExtension.java) |
-| 1.21.1 attribute list, `no_knockback` tag (in 1.21.1, not in 1.20.1), option names in English and Turkish | [misode/mcmeta](https://github.com/misode/mcmeta) (generated vanilla data) |
+| 1.21.1 attribute list, `no_knockback` tag (in 1.21.1, not in 1.20.1), option names | [misode/mcmeta](https://github.com/misode/mcmeta) (generated vanilla data) |
 | Attack key callback rules, damage events | [ClientPreAttackCallback](https://raw.githubusercontent.com/FabricMC/fabric/1.21.1/fabric-events-interaction-v0/src/client/java/net/fabricmc/fabric/api/event/client/player/ClientPreAttackCallback.java), [ServerLivingEntityEvents](https://raw.githubusercontent.com/FabricMC/fabric/1.21.1/fabric-entity-events-v1/src/main/java/net/fabricmc/fabric/api/entity/event/v1/ServerLivingEntityEvents.java) |
 | Mojang and Yarn names | [Options](https://mappings.dev/1.21.1/net/minecraft/client/Options.html), [Player](https://mappings.dev/1.21.1/net/minecraft/world/entity/player/Player.html), [LivingEntity](https://mappings.dev/1.21.1/net/minecraft/world/entity/LivingEntity.html) |
 | Damage event order | [NeoForge docs, living entities](https://docs.neoforged.net/docs/1.21.8/entities/livingentity) (1.21.8 page) |

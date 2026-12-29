@@ -7,7 +7,7 @@ listener-relative, reverb, occlusion, SoundSource, mix hierarchy, loudness match
 dynamic range, frequency masking, ducking, voice limit, ear fatigue, contrast.
 
 ### Mono and stereo
-Turkish: mono, stereo · `general`
+`general`
 - **Meaning**: one channel or two. Only mono can be placed at a point in the world.
 - **What it changes**: the most common technical fault in AI and stock sounds: a stereo
   file is as loud at 15 blocks as beside you, then simply cuts out.
@@ -18,7 +18,7 @@ Turkish: mono, stereo · `general`
 - **Overuse**: mono music at the listener sounds small. Leave music in stereo.
 
 ### Attenuation, falloff
-Turkish: mesafeyle azalma, sönümlenme · `general`
+`general`
 - **Meaning**: how loudness drops as you move away.
 - **What it changes**: sounds help you find things. Without it a base is one flat noise.
 - **Prompt line**: "Fade to silence at 8 blocks for the idle hum, 16 for the working sound."
@@ -28,7 +28,7 @@ Turkish: mesafeyle azalma, sönümlenme · `general`
 - **Overuse**: a value of 3 or 4 makes sounds pop in and out as you walk.
 
 ### Audible range
-Turkish: duyulma menzili · `minecraft`
+`minecraft`
 - **Meaning**: how many blocks away a player still gets the sound.
 - **What it changes**: importance becomes distance, not loudness. A boss is heard early,
   and it does not hurt up close.
@@ -43,7 +43,7 @@ Turkish: duyulma menzili · `minecraft`
   slider (MC-255436). Keep it for rare, important sounds.
 
 ### Distant layer
-Turkish: uzak katman · `general`
+`general`
 - **Meaning**: a second version for far away: no transient, dull, longer.
 - **What it changes**: scale. A far explosion is a low roll, not the same sound turned down.
 - **Prompt line**: "Two files: close (crack and debris) up to 24 blocks, distant (low
@@ -54,7 +54,7 @@ Turkish: uzak katman · `general`
 - **Overuse**: only for loud events: bosses, meteors, big machines.
 
 ### Distance delay
-Turkish: mesafe gecikmesi · `minecraft`
+`minecraft`
 - **Meaning**: far sounds arrive later than the flash.
 - **What it changes**: big outdoor events gain size at no cost.
 - **Prompt line**: "Delay the meteor boom by distance, like thunder."
@@ -62,7 +62,7 @@ Turkish: mesafe gecikmesi · `minecraft`
 - **Overuse**: never on combat feedback. Late hits feel broken.
 
 ### Listener-relative sound, 2D sound
-Turkish: dinleyiciye bağlı ses, 2B ses · `general`
+`general`
 - **Meaning**: a sound with no place in the world, played "in the head".
 - **What it changes**: interface and personal status sounds do not pan when the camera turns.
 - **Prompt line**: "Low-mana warning is listener-relative and only that player hears it."
@@ -70,7 +70,7 @@ Turkish: dinleyiciye bağlı ses, 2B ses · `general`
 - **Overuse**: a 2D sound for a world event hides where the danger is.
 
 ### Reverb
-Turkish: yankılanım, reverb · `general`
+`general`
 - **Meaning**: the build-up of reflections that tells you the size of the room.
 - **What it changes**: mostly useful as a limit: "no baked-in reverb".
 - **Prompt line**: "No reverb in the files. The player may use a reverb mod."
@@ -79,7 +79,7 @@ Turkish: yankılanım, reverb · `general`
 - **Overuse**: a long tail on frequent sounds is the trailer sound this set avoids.
 
 ### Occlusion
-Turkish: engellenme, duvar arkası boğukluk · `general`
+`general`
 - **Meaning**: a sound behind a wall is duller and quieter.
 - **What it changes**: machines behind a wall stop competing with the room you are in.
 - **Prompt line**: "If blocks stand between the player and the generator, halve the loop volume."
@@ -88,7 +88,7 @@ Turkish: engellenme, duvar arkası boğukluk · `general`
 - **Overuse**: raycasting for every sound each tick costs performance and fights sound mods.
 
 ### SoundSource, sound category
-Turkish: ses kategorisi · `minecraft`
+`minecraft`
 - **Meaning**: the volume slider a sound belongs to.
 - **What it changes**: players can turn down your machines without losing footsteps.
 - **Prompt line**: "Machine: BLOCKS. Boss: HOSTILE. Player spell: PLAYERS. Biome loop: AMBIENT."
@@ -98,7 +98,7 @@ Turkish: ses kategorisi · `minecraft`
 - **Overuse**: `MASTER` for everything means "cannot be turned down". Only for UI before 1.21.6.
 
 ### Mix hierarchy
-Turkish: miks önceliği, ses hiyerarşisi · `general`
+`general`
 - **Meaning**: a ranked list of what must be heard first.
 - **What it changes**: the model stops making each sound the star.
 - **Prompt line**: "Rank: danger warning, own hit, own cast, other players, machines,
@@ -108,7 +108,7 @@ Turkish: miks önceliği, ses hiyerarşisi · `general`
 - **Overuse**: more than six levels cannot be heard.
 
 ### Loudness match, reference level
-Turkish: ses düzeyi eşleme, referans ses · `general`
+`general`
 - **Meaning**: setting a sound against a known one with the same role.
 - **What it changes**: the mod sits beside vanilla. AI and stock files are usually
   mastered much louder.
@@ -119,7 +119,7 @@ Turkish: ses düzeyi eşleme, referans ses · `general`
 - **Overuse**: matching everything to the same number removes the hierarchy. Match by role.
 
 ### Headroom
-Turkish: tepe payı · `general`
+`general`
 - **Meaning**: space left between the loudest peak and the point of distortion.
 - **What it changes**: ten sounds at once do not crackle.
 - **Prompt line**: "Peaks at -3 dBFS or lower, no limiter on the master."
@@ -127,7 +127,7 @@ Turkish: tepe payı · `general`
 - **Overuse**: too much gives quiet files the player cannot turn up past 100 percent.
 
 ### Dynamic range, crest factor
-Turkish: dinamik aralık, tepe-ortalama farkı · `general`
+`general`
 - **Meaning**: the gap between peaks and average level.
 - **What it changes**: "keep the peak, lower the body" gives punch. Limiting gives a loud, flat brick.
 - **Prompt line**: "No heavy compression. Peaks at least 12 dB above the average."
@@ -136,7 +136,7 @@ Turkish: dinamik aralık, tepe-ortalama farkı · `general`
 - **Overuse**: large jumps between files send players to the volume slider.
 
 ### Frequency masking
-Turkish: frekans maskelemesi · `general`
+`general`
 - **Meaning**: two sounds in the same frequency range hide each other.
 - **What it changes**: you fix an unheard sound by moving it, not by turning it up.
 - **Prompt line**: "Boss warning sits at 1 to 2 kHz. Keep the battle loop below 500 Hz there."
@@ -144,7 +144,7 @@ Turkish: frekans maskelemesi · `general`
 - **Overuse**: carving every sound makes all of them thin.
 
 ### Ducking, sidechain
-Turkish: arka planı kısma, ducking · `general`
+`general`
 - **Meaning**: background gets quieter while something important plays.
 - **What it changes**: the key moment is clear without being louder.
 - **Prompt line**: "While the boss charges, fade our own aura loops to 40 percent over 5
@@ -155,7 +155,7 @@ Turkish: arka planı kısma, ducking · `general`
 - **Overuse**: ducking on every hit makes the background pump.
 
 ### Voice limit
-Turkish: eşzamanlı ses sınırı · `general`
+`general`
 - **Meaning**: how many sounds can play at once.
 - **What it changes**: explains missing sounds in big fights and farms.
 - **Prompt line**: "No more than 6 voices from this ability, even with 30 targets."
@@ -165,7 +165,7 @@ Turkish: eşzamanlı ses sınırı · `general`
 - **Overuse**: do not stream short effects, and do not stream one loop per machine.
 
 ### Ear fatigue
-Turkish: kulak yorgunluğu · `general`
+`general`
 - **Meaning**: tiredness from long, loud or harsh sound.
 - **What it changes**: sets a test: "would you accept this 500 times an hour?"
 - **Prompt line**: "Heard every 2 seconds: soft transient, nothing sharp at 2.5 to 5.5
@@ -175,7 +175,7 @@ Turkish: kulak yorgunluğu · `general`
 - **Overuse**: sanding every edge off makes hits weak. Rare sounds may be sharp.
 
 ### Contrast
-Turkish: karşıtlık, kontrast · `general`
+`general`
 - **Meaning**: a sound seems big because of what came before.
 - **What it changes**: power without loudness. Models only know "louder".
 - **Prompt line**: "Cut our charge loop 4 ticks before the blast. Then the blast, then 1 s

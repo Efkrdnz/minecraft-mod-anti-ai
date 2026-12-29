@@ -32,7 +32,7 @@ the book item only exists when Patchouli is installed.
   beats a paragraph describing the recipe.
 - **No lists of numbers** unless the page is a reference table the player will
   come back to (a fuel table). Then make it a table that fits the page width.
-- Turkish and other languages: same page count. If a translation overflows, cut
+- Other languages: same page count. If a translation overflows, cut
   words; never shrink text.
 
 ## Patchouli specifics
@@ -42,7 +42,7 @@ Folder layout (resource-pack books, the supported way on 1.20+):
 data/<modid>/patchouli_books/<book>/book.json
 assets/<modid>/patchouli_books/<book>/en_us/categories/<category>.json
 assets/<modid>/patchouli_books/<book>/en_us/entries/<category>/<entry>.json
-assets/<modid>/patchouli_books/<book>/tr_tr/...         (same structure, translated)
+assets/<modid>/patchouli_books/<book>/de_de/...         (same structure, translated)
 ```
 See `examples/patchouli/` for a small working set.
 

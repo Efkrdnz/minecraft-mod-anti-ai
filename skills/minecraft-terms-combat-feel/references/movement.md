@@ -8,7 +8,7 @@ Dash curve · Momentum carry · Coyote time · Jump buffer · Hang time · Fast 
 Air control · Landing recovery · Corner correction
 
 ### Dash curve
-`general` · TR: atılma eğrisi
+`general`
 - **Meaning:** Speed over time in a dash: instant peak, short hold, quick decay.
 - **Changes:** Feels like a push, not a teleport or a slow glide.
 - **Prompt:** `Dash: 1 tick lean, 3 ticks at 1.1 blocks per tick, then release to normal friction. 4-5 blocks in total. Direction from movement keys, forward if none.`
@@ -17,7 +17,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** Holding full speed past 5 ticks makes it flight.
 
 ### Momentum carry
-`general` · TR: momentum taşıma
+`general`
 - **Meaning:** Speed from one move goes into the next.
 - **Changes:** Chains feel smooth. Agents call `setDeltaMovement(0,0,0)` at the end of an
   ability and the player stops dead.
@@ -27,7 +27,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** Uncapped chains beat the elytra and break maps.
 
 ### Coyote time
-`general` · TR: çakal süresi (kenardan sonra zıplama payı)
+`general`
 - **Meaning:** You can still jump for a moment after running off an edge.
 - **Changes:** Late jumps work, so players blame themselves less often.
 - **Prompt:** `Allow the ability jump for 3 ticks after leaving the ground, only if the player walked off (vertical speed not positive). One use until landing.`
@@ -36,7 +36,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** Above 4 ticks people visibly jump from the air. It can also trip anti-cheat.
 
 ### Jump buffer
-`general` · TR: zıplama tamponu
+`general`
 - **Meaning:** A jump pressed just before landing happens on landing.
 - **Changes:** Same idea as the input buffer, for landing.
 - **Prompt:** `A leap pressed up to 3 ticks before landing fires on the landing tick.`
@@ -45,7 +45,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** Together with a long general buffer it causes unwanted second leaps.
 
 ### Hang time
-`general` · TR: havada asılı kalma
+`general`
 - **Meaning:** Falling is softer near the top of a jump.
 - **Changes:** Time to aim an air attack, without slow falling all the way.
 - **Prompt:** `While vertical speed is between -0.1 and 0.1 and the key is held, halve gravity, for at most 6 ticks per leap.`
@@ -54,7 +54,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** This is the "floaty" complaint when applied to the whole jump.
 
 ### Fast fall (plunge)
-`general` · TR: hızlı düşüş
+`general`
 - **Meaning:** The way down is faster than the way up.
 - **Changes:** Slams gain weight.
 - **Prompt:** `Slam: rise 6 ticks, hang 2 ticks, then fall at 1.4 blocks per tick straight down. Impact on the ground-contact tick, not on a timer.`
@@ -63,7 +63,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** No warning above other players. Pair it with a ground mark.
 
 ### Air control
-`general` · TR: havada kontrol
+`general`
 - **Meaning:** How much you can steer in the air.
 - **Changes:** Full control makes leaps safe, none makes them a commitment.
 - **Prompt:** `During the leap air control is 30% of normal and returns to normal on landing.`
@@ -71,7 +71,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** Zero control over lava or the void is cruel.
 
 ### Landing recovery (landing lag)
-`general` · TR: iniş toparlanması
+`general`
 - **Meaning:** A short pause after touching the ground.
 - **Changes:** Landing has a moment of its own. Big air attacks can be punished.
 - **Prompt:** `Normal leap landing: no lock, only a 3-tick knee bend. Slam landing: 10 ticks recovery, dash allowed from tick 6.`
@@ -79,7 +79,7 @@ Air control · Landing recovery · Corner correction
 - **Overuse:** On ordinary jumps it ruins vanilla movement.
 
 ### Corner correction (ledge forgiveness)
-`general` · TR: köşe düzeltme
+`general`
 - **Meaning:** The game moves you slightly when you clip an edge.
 - **Changes:** A dash does not die on a single block.
 - **Prompt:** `During dash ticks raise step height to 1.0 so a one-block ledge does not stop it. Restore it on the last dash tick and on interruption.`

@@ -17,7 +17,6 @@ the prompt lines are our starting points unless a source is named next to them.
 - Smear and exaggerated frames, dropping anticipation for response: https://gamedeveloper.com/design/5-tips-to-make-your-game-animations-better
 - Held poses without interpolation in Guilty Gear Xrd (video subtitles): https://amara.org/subtitles/bDmpkclvfB5I/en/1/download/The%20Animation%20of%20Guilty%20Gear%20Xrd%20%20Dragon%20Ball%20FighterZ.en.dfxp
 - Few keyframes plus code (summary of David Rosen's GDC talk): https://gamedeveloper.com/design/video-an-indie-approach-to-procedural-animation
-- Turkish names of the principles: https://dergipark.org.tr/tr/download/article-file/5137572 and https://dergipark.org.tr/tr/download/article-file/3433813. The two articles differ, so the entries use the wording that is easiest to understand. Turkish wording for the other terms is ours.
 
 ## Minecraft Java
 

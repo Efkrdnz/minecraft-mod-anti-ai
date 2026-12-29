@@ -32,22 +32,22 @@ once, and build from it. Do not quiz them term by term.
 
 ## The terms that change the most
 
-| Term | Turkish | Kills this AI habit | Say it like this |
-|---|---|---|---|
-| Nine-slice | dokuz dilim | stretched or `fill()` panels | "nine-slice panel, 32x32 source, 4px border, tiled center" |
-| Bevel / inset | kabartma / çökük kenar | flat box with a 1px neon outline | "raised panel, light top-left, dark bottom-right; slots inset" |
-| Pips | birim ikonları | one smooth bar with `73/100` on it | "10 pips, 9x9 on an 8px pitch, full/half/empty" |
-| Anchoring | sabitleme | floating box in a corner | "anchor to the hotbar's right edge, `guiWidth/2 + 91`" |
-| Contextual HUD | duruma bağlı HUD | everything visible all the time | "hide 60 ticks after full, show the tick it changes" |
-| Sprite swap | sprite değiştirme | sine pulse, fading alpha | "swap to `_blink` sprite, 3 ticks on, 3 off, 20 ticks total" |
-| Damage ghost | hasar izi | bar that jumps with no trace | "keep the lost part in a pale sprite for 20 ticks, then drop it" |
-| Cooldown sweep | bekleme perdesi | `Dash: 3.2s` text | "overlay on the 16x16 icon that shrinks 1px at a time" |
-| Feedforward | ön gösterim | player learns the cost by paying it | "blink the 3 pips this spell would spend while it is selected" |
-| Widget states | bileşen durumları | one button sprite tinted by code | "3 sprites: normal, highlighted, disabled. No runtime tint" |
-| Blocked state with a reason | nedenli engel | grayed button, no clue why | "blocked arrow sprite plus one tooltip line with the reason" |
-| Visual hierarchy | görsel hiyerarşi | every element equally loud | "one loud element: the output slot. Rest stays panel gray" |
-| Progressive disclosure | kademeli bilgi | 9-line tooltip | "1 gray line; 2 more behind Shift" |
-| Diegetic UI | dünya içi arayüz | a screen for one number | "show fuel as embers on the block model, no screen" |
+| Term | Kills this AI habit | Say it like this |
+|---|---|---|
+| Nine-slice | stretched or `fill()` panels | "nine-slice panel, 32x32 source, 4px border, tiled center" |
+| Bevel / inset | flat box with a 1px neon outline | "raised panel, light top-left, dark bottom-right; slots inset" |
+| Pips | one smooth bar with `73/100` on it | "10 pips, 9x9 on an 8px pitch, full/half/empty" |
+| Anchoring | floating box in a corner | "anchor to the hotbar's right edge, `guiWidth/2 + 91`" |
+| Contextual HUD | everything visible all the time | "hide 60 ticks after full, show the tick it changes" |
+| Sprite swap | sine pulse, fading alpha | "swap to `_blink` sprite, 3 ticks on, 3 off, 20 ticks total" |
+| Damage ghost | bar that jumps with no trace | "keep the lost part in a pale sprite for 20 ticks, then drop it" |
+| Cooldown sweep | `Dash: 3.2s` text | "overlay on the 16x16 icon that shrinks 1px at a time" |
+| Feedforward | player learns the cost by paying it | "blink the 3 pips this spell would spend while it is selected" |
+| Widget states | one button sprite tinted by code | "3 sprites: normal, highlighted, disabled. No runtime tint" |
+| Blocked state with a reason | grayed button, no clue why | "blocked arrow sprite plus one tooltip line with the reason" |
+| Visual hierarchy | every element equally loud | "one loud element: the output slot. Rest stays panel gray" |
+| Progressive disclosure | 9-line tooltip | "1 gray line; 2 more behind Shift" |
+| Diegetic UI | a screen for one number | "show fuel as embers on the block model, no screen" |
 
 ## From vague to precise
 

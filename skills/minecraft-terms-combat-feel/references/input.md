@@ -5,7 +5,7 @@ Response time · Input buffer · Denied cue · Hold and release · Charge stages
 Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Edge and level trigger
 
 ### Response time (responsiveness)
-`general` · TR: tepki süresi, tuşa cevap verme
+`general`
 - **Meaning:** The time from key press to the first visible or audible answer.
 - **Changes:** Separates "slow attack" from "slow answer". A heavy attack may land after
   10 ticks, but something must happen on the first.
@@ -16,7 +16,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Do not remove startup in the name of responsiveness.
 
 ### Input buffer
-`general` · TR: girdi tamponu, tuş hafızası
+`general`
 - **Meaning:** A press that comes slightly too early is remembered and used as soon as
   it is allowed.
 - **Changes:** Combos flow and presses are not lost. Players describe the missing buffer
@@ -27,7 +27,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Windows above 6-8 ticks fire actions the player no longer wants. Never queue two.
 
 ### Denied cue
-`general` · TR: reddedildi uyarısı
+`general`
 - **Meaning:** A small, dull answer when an action is not available.
 - **Changes:** Silence feels like a bug. Chat text feels like a plugin.
 - **Prompt:** `Pressed on cooldown: one low quiet click and the HUD slot shifts 1 px for 2 ticks. At most once per 10 ticks. No chat, no action bar.`
@@ -35,7 +35,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Loud error sounds on a key people hold down.
 
 ### Hold and release (negative edge)
-`general` · TR: basılı tut, bırakınca ateşle
+`general`
 - **Meaning:** The action fires when the key goes up.
 - **Changes:** Player picks the exact moment. Fighting games call input on release
   negative edge.
@@ -46,7 +46,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** For instant utility it adds delay for nothing.
 
 ### Charge stages
-`general` · TR: şarj kademeleri
+`general`
 - **Meaning:** Charging has clear steps, not a smooth percentage.
 - **Changes:** Players can tell the state without reading a bar.
 - **Prompt:** `Three stages at 6, 12 and 20 ticks. Each step: same sound with pitch 0.8, 1.0, 1.25 and one pose change. Damage ×1, ×1.5, ×2.2.`
@@ -55,7 +55,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** More than three stages. If full charge is always best, there is only one.
 
 ### Tap and hold
-`general` · TR: dokun / basılı tut ayrımı
+`general`
 - **Meaning:** One key does a quick action on tap and a strong one on hold.
 - **Changes:** Fewer keybinds. Replaces six default keys.
 - **Prompt:** `One key: released before 5 ticks = quick slash, held longer = charged slash. Start the shared wind-up pose on press so there is no wait.`
@@ -63,7 +63,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Do not add double tap as well. Double-tap forward already sprints.
 
 ### Aim assist
-`general` · TR: nişan yardımı
+`general`
 - **Meaning:** The game quietly helps a near miss become a hit. Kinds: slowing the turn
   near a target, bending the shot, or a wider hit test.
 - **Changes:** Naming the kind avoids forced camera turns.
@@ -73,7 +73,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Homing projectiles for everything. They remove aiming and look cheap.
 
 ### Lunge (melee magnetism)
-`general` · TR: hamle, hedefe atılma
+`general`
 - **Meaning:** A short step toward the target during startup, so the hit connects.
 - **Changes:** Melee works while both sides move, without longer reach.
 - **Prompt:** `On startup tick 2 move the attacker 0.35 blocks per tick forward for 2 ticks, stop at 1.2 blocks from the target, only on the ground, not off ledges.`
@@ -81,7 +81,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** On light attacks it slides players around while they build or mine.
 
 ### Input forgiveness
-`general` · TR: hata payı, affedicilik
+`general`
 - **Meaning:** Rules bend a few ticks or pixels in the player's favour. Coyote time, buffers
   and corner correction all belong here.
 - **Changes:** Gets the agent to look for all the near misses at once.
@@ -90,7 +90,7 @@ Tap and hold · Aim assist · Lunge (melee magnetism) · Input forgiveness · Ed
 - **Overuse:** Too much and players stop believing the visuals.
 
 ### Edge and level trigger
-`general` (code) · TR: kenar / seviye tetikleme
+`general` (code)
 - **Meaning:** Edge fires once when the key changes. Level is true for as long as it is held.
 - **Changes:** Prevents an ability firing 20 times a second from one press.
 - **Prompt:** `Edge-triggered: while (KEY.consumeClick()) once per client tick. Use isDown() only for charge and channel.`

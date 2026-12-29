@@ -20,20 +20,20 @@ models are different, they interpolate.
 
 ## The 12 terms with the most effect
 
-| Term | Turkish | Say it like this | Cures |
-|---|---|---|---|
-| **Overlapping action** | örtüşen hareket | "hips tick 0, torso +1, arm +2, weapon +3; no shared peaks" | robot: every bone keyed on the same tick |
-| **Anticipation** | beklenti, hazırlık | "4 ticks back before the 2-tick strike" | hits with no force |
-| **Timing contrast** | zamanlama farkı | "wind-up 4, strike 2, recovery 7 ticks" | even, sleepy motion |
-| **Hold** | poz bekletme | "hold the wound-up pose 2 ticks, the end pose 3" | a blur nobody can read |
-| **Follow-through, settle** | devamlılık, yerine oturma | "goes 25° past the hit, then rests" | dead stops |
-| **Easing per phase** | faza göre ivme | "smooth, then linear strike, then smooth" | floaty: one curve everywhere |
-| **Lead with the hips** | kalçadan başlatma | "4 bones or more take part, not only the arm" | puppet arms |
-| **No twinning** | simetriyi kır | "left arm 40% of the right, 2 ticks later" | mirrored ±30° arms |
-| **Speed-driven walk, no foot sliding** | hıza bağlı yürüyüş | "driven by distance; stride matches speed" | treadmill legs |
-| **Breathing idle on the chest** | nefes alma | "chest 0.5 px and 1°, root and feet still" | the whole body bobbing |
-| **Layering with a bone list** | katmanlama | "attack owns torso, head, arms; no keys on legs" | frozen legs, flicker |
-| **Cross-fade in ticks** | yumuşak geçiş | "idle to walk 4, into attack 1, back 5" | poses that pop |
+| Term | Say it like this | Cures |
+|---|---|---|
+| **Overlapping action** | "hips tick 0, torso +1, arm +2, weapon +3; no shared peaks" | robot: every bone keyed on the same tick |
+| **Anticipation** | "4 ticks back before the 2-tick strike" | hits with no force |
+| **Timing contrast** | "wind-up 4, strike 2, recovery 7 ticks" | even, sleepy motion |
+| **Hold** | "hold the wound-up pose 2 ticks, the end pose 3" | a blur nobody can read |
+| **Follow-through, settle** | "goes 25° past the hit, then rests" | dead stops |
+| **Easing per phase** | "smooth, then linear strike, then smooth" | floaty: one curve everywhere |
+| **Lead with the hips** | "4 bones or more take part, not only the arm" | puppet arms |
+| **No twinning** | "left arm 40% of the right, 2 ticks later" | mirrored ±30° arms |
+| **Speed-driven walk, no foot sliding** | "driven by distance; stride matches speed" | treadmill legs |
+| **Breathing idle on the chest** | "chest 0.5 px and 1°, root and feet still" | the whole body bobbing |
+| **Layering with a bone list** | "attack owns torso, head, arms; no keys on legs" | frozen legs, flicker |
+| **Cross-fade in ticks** | "idle to walk 4, into attack 1, back 5" | poses that pop |
 
 If there is room for one sentence only, use: *"Offset the bones in time, give it 4 ticks of
 anticipation, a 2-tick linear strike, a 2-tick hold, and let the weapon settle last."*

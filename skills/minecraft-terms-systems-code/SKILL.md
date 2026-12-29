@@ -22,8 +22,7 @@ skill holds the words for game systems and for the code under them.
    hard to change after release.
 6. **Prove it.** End with a table, a test result or a log, not with "it should work".
 
-If the user wrote in Turkish, answer in Turkish and keep the English term in brackets the first
-time. Every entry has the Turkish wording.
+Answer in the user's language and keep the English term.
 
 ## The words that change the most
 
@@ -55,7 +54,7 @@ time. Every entry has the Turkish wording.
 | **event before mixin** | `@Overwrite`, `@Redirect` | then `@WrapOperation`, smallest injection |
 | **tick budget** | scanning blocks every tick | 50 ms shared by everything; cache and stagger |
 | **YAGNI** | `AbstractAbilityManagerFactory` | no interface with one implementation |
-| **definition of done** | "compiled, done" | server, 2 players, relog, death, both languages |
+| **definition of done** | "compiled, done" | server, 2 players, relog, death, lang keys |
 
 ## Making a vague request precise
 
@@ -87,7 +86,7 @@ Example. The user says "add a frost staff" (a full bow draw is 6 damage in about
 > through a codec. No mana bar, no manager class. Show a stats table first, then game tests for
 > slow, water and fire.
 
-More pairs, including a Turkish one: [references/prompts.md](references/prompts.md)
+More pairs: [references/prompts.md](references/prompts.md)
 
 ## Where to look
 

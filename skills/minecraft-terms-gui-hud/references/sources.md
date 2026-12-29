@@ -79,5 +79,3 @@ Vanilla numbers were measured from sprite sizes, `.mcmeta` files and pixel color
   be read, so those two entries rest on general knowledge.
 - **Our own rules of thumb**, not from a source: hide after 60 ticks, 12px dead zone, ghost for 20 ticks
   outside hearts, 12x12 minimum hit area, 30% text slack, 30-tick hold, 4 to 5 visible markers, 3 key hints.
-- **Turkish wording**: common usage among Turkish players and developers where one exists, a plain
-  translation otherwise. No glossary was found to check it against.

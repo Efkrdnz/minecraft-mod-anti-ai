@@ -1,6 +1,6 @@
 ---
 name: minecraft-content-voice
-description: "Player-facing text for a Minecraft mod: item, block, mob, effect and ability names, en_us.json and tr_tr.json lang entries, tooltips, lore, advancements, chat, action bar and title messages, config comments, CurseForge and Modrinth pages. Plain vanilla wording."
+description: "Player-facing text for a Minecraft mod: item, block, mob, effect and ability names, en_us.json and other lang entries, tooltips, lore, advancements, chat, action bar and title messages, config comments, CurseForge and Modrinth pages. Plain vanilla wording."
 ---
 
 # Player-facing text that doesn't read as AI
@@ -58,9 +58,9 @@ description: "Player-facing text for a Minecraft mod: item, block, mob, effect a
 | Tooltip: `⚔ Damage: 12 ⚡ Speed: 1.6 ✦ Crit: 15%` | vanilla attribute lines, plus `§7Critical hits freeze the target` |
 | Mod page: "🔥 Embark on an epic journey of power! 🔥" | "Adds frost magic: 3 staves, 5 spells, and a frozen temple structure." |
 
-## Turkish and other languages
-Same rules in every language file. In `tr_tr.json`, use natural Turkish game
-terms (for example "Buz Asası", not a word-by-word translation of an English
+## Other languages
+Same rules in every language file. In `de_de.json`, use natural German game
+terms (for example "Froststab", not a word-by-word translation of an English
 epic name), and keep the same short length.
 
 ## See also

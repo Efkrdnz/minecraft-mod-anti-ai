@@ -14,7 +14,7 @@ noise caves and carvers.
 ## Shape
 
 ### Density function
-`minecraft` · TR: yoğunluk fonksiyonu
+`minecraft`
 - **Meaning**: a formula that gives a number for each position. Terrain, caves and climate are all built from them.
 - **Changes**: terrain becomes data you can combine, instead of a Java loop over `Math.sin` or one Perlin height.
 - **Prompt**: "Describe the terrain as density functions in JSON: a base height spline, a 3D noise added near the surface, a top and bottom fade."
@@ -22,7 +22,7 @@ noise caves and carvers.
 - **Overuse**: a full custom router is weeks of tuning. For one odd valley use a structure or feature.
 
 ### Final density and noise router
-`minecraft` · TR: son yoğunluk, gürültü yönlendirici
+`minecraft`
 - **Meaning**: the router names which function does what job. `final_density` decides solid or empty: above 0 is stone, otherwise air or fluid.
 - **Changes**: a change goes to the right place: hills in `final_density`, biome layout in the climate fields.
 - **Prompt**: "Copy vanilla `overworld` noise settings, change only `final_density`, and keep `depth`, `continents`, `erosion` and `ridges` matching so biomes still line up with the land."
@@ -30,7 +30,7 @@ noise caves and carvers.
 - **Overuse**: if land and climate fields drift apart you get beaches on mountain tops.
 
 ### Continentalness, erosion, peaks and valleys
-`minecraft` · TR: karasallık, erozyon, zirve-vadi değeri
+`minecraft`
 - **Meaning**: three large maps. Continentalness: how far inland. Erosion: how flat. Peaks and valleys (made from "weirdness", the `ridges` field): local highs and lows.
 - **Changes**: big readable regions (coast, plain, foothill, range) instead of the same bumps everywhere.
 - **Prompt**: "High continentalness and low erosion give one long range; everywhere else erosion is high, so at least half the land is walkable plain."
@@ -38,7 +38,7 @@ noise caves and carvers.
 - **Overuse**: adding extremes to all three makes every place dramatic, so none is.
 
 ### Spline
-`minecraft` · TR: eğri (spline)
+`minecraft`
 - **Meaning**: a curve that turns a noise value into a height, with flat parts and steep parts where you want them.
 - **Changes**: plateaus, shelves and sudden cliffs. Raw noise only gives soft rolling hills.
 - **Prompt**: "Use a spline from continentalness to height: -0.2 to y 40, -0.1 to y 62, 0.0 to 0.3 almost flat at y 66 to 72, 0.5 to y 120."
@@ -46,7 +46,7 @@ noise caves and carvers.
 - **Overuse**: many tight points make terraces that look like stairs.
 
 ### 3D noise and overhangs
-`general` · TR: üç boyutlu gürültü, çıkıntı
+`general`
 - **Meaning**: noise that also changes with height, so land can curl over itself.
 - **Changes**: overhangs, arches and undercut cliffs. A height map alone can never make these.
 - **Prompt**: "Add 3D noise only between 20 blocks below and 30 above the surface, and only where erosion is low; overhangs on cliffs, none on plains."
@@ -54,7 +54,7 @@ noise caves and carvers.
 - **Overuse**: strong 3D noise everywhere makes floating crumbs, the most common AI "floating island" look.
 
 ### Octaves (fractal noise, fBm)
-`general` · TR: oktav, katmanlı gürültü
+`general`
 - **Meaning**: several noises added together, each finer and weaker.
 - **Changes**: large hills with small roughness. One octave looks like smooth jelly.
 - **Prompt**: "4 octaves, each half as strong and twice as fine as the one before."
@@ -62,7 +62,7 @@ noise caves and carvers.
 - **Overuse**: detail smaller than 2 to 3 blocks only makes single-block noise that is annoying to walk on.
 
 ### Domain warping
-`general` · TR: alan bükme
+`general`
 - **Meaning**: shifting the coordinates with one noise before reading another.
 - **Changes**: borders, ridges and rivers bend and fold instead of forming round blobs.
 - **Prompt**: "Warp x and z by up to 30 blocks with a low-frequency noise before sampling the ridge noise."
@@ -70,7 +70,7 @@ noise caves and carvers.
 - **Overuse**: strong warp makes marble swirls that look like an effect, not land.
 
 ### Ridged noise
-`general` · TR: sırt gürültüsü
+`general`
 - **Meaning**: the absolute value of a noise turned upside down, which gives sharp lines.
 - **Changes**: connected mountain ridges or canyon networks instead of separate cones.
 - **Prompt**: "Build the range from ridged noise so peaks join along a crest 200+ blocks long, with 2 passes."
@@ -80,7 +80,7 @@ noise caves and carvers.
 ## Surface
 
 ### Surface rule
-`minecraft` · TR: yüzey kuralı
+`minecraft`
 - **Meaning**: the ordered list that decides which block covers the stone: grass, sand, gravel, bare rock.
 - **Changes**: a biome with its own ground. Replaces "same grass, other sky colour" or a flat sheet of one custom block.
 - **Prompt**: "Surface rules for the fen: mud on 30% of the floor in noise patches, grass elsewhere, mud 3 deep under water, bare stone on steep faces."
@@ -88,7 +88,7 @@ noise caves and carvers.
 - **Overuse**: more than about 3 surface blocks in one biome reads as noise.
 
 ### Stone depth (soil layers)
-`minecraft` · TR: yüzey derinliği, toprak katmanı
+`minecraft`
 - **Meaning**: how many blocks below the surface a rule still applies.
 - **Changes**: cliffs and holes show topsoil, subsoil, then rock. AI output often has one block of cover right on stone.
 - **Prompt**: "1 block podzol, 3 to 4 blocks coarse dirt, then stone; no grass on cave floors."
@@ -96,7 +96,7 @@ noise caves and carvers.
 - **Overuse**: very deep custom soil hides ores and annoys miners.
 
 ### Noise threshold patches
-`minecraft` · TR: gürültü eşiği, yama yama yüzey
+`minecraft`
 - **Meaning**: use block A where a noise lies between two values, block B elsewhere.
 - **Changes**: ground cover in connected patches with soft shapes, not single random blocks.
 - **Prompt**: "Coarse dirt where the surface noise is above 0.2, so patches are 5 to 15 blocks wide and cover about a third."
@@ -104,7 +104,7 @@ noise caves and carvers.
 - **Overuse**: a very fine noise turns back into salt and pepper.
 
 ### Steep slope exposure
-`general` · TR: dik yamaçta çıplak kaya
+`general`
 - **Meaning**: soil cannot stay on steep faces, so rock shows.
 - **Changes**: cliffs read as cliffs. Replaces grass blocks stacked up a vertical wall.
 - **Prompt**: "Faces that rise 3+ blocks in 1 show stone and andesite; grass only on ledges 2+ wide."
@@ -112,7 +112,7 @@ noise caves and carvers.
 - **Overuse**: on low hills it leaves grey scars.
 
 ### Vertical gradient
-`minecraft` · TR: dikey geçiş
+`minecraft`
 - **Meaning**: a random mix between two heights, from always A to always B.
 - **Changes**: a snow line, moss line or stone change that fades. A hard Y line is a typical script mark.
 - **Prompt**: "Change stone to deepslate between y 8 and y 0; start the ash layer fully at y 90 and fade it out by y 104."
@@ -120,7 +120,7 @@ noise caves and carvers.
 - **Overuse**: a fade over 40 blocks looks like static.
 
 ### Strata
-`general` · TR: kaya katmanları
+`general`
 - **Meaning**: visible layers of different rock.
 - **Changes**: a cliff gets a history and a sense of scale.
 - **Prompt**: "Bands of 2 to 6 blocks: stone, tuff, stone, calcite 1 block, andesite; every band drifts 1 to 3 blocks up or down along the cliff."
@@ -128,7 +128,7 @@ noise caves and carvers.
 - **Overuse**: equal thickness and strong contrast make a striped sweater. Keep neighbours close in brightness.
 
 ### Scree (talus)
-`general` · TR: yamaç molozu, döküntü
+`general`
 - **Meaning**: broken rock gathered at the foot of a cliff.
 - **Changes**: the cliff meets the ground through a slope instead of a clean right angle.
 - **Prompt**: "At cliff feet add a gravel and cobble slope 3 to 6 blocks long, less steep than the cliff, larger boulders at the bottom edge."
@@ -138,7 +138,7 @@ noise caves and carvers.
 ## Underground
 
 ### Noise caves and carvers
-`minecraft` · TR: gürültü mağaraları, oyucular
+`minecraft`
 - **Meaning**: noise caves come from the density itself: "cheese" (big rooms), "spaghetti" (long tunnels), "noodle" (thin tunnels). Carvers are the older dug tunnels and ravines.
 - **Changes**: naming the type gives the right space: a hall for a boss, a crawl for tension.
 - **Prompt**: "In this dimension keep cheese caves with pillars, remove canyons, and keep noodle caves only below y 0."

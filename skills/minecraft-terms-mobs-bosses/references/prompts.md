@@ -82,15 +82,15 @@ Numbers fit the example. Change them for your mob.
 
 **Why:** the set is designed as a set. Asking four times for one enemy gives four soldiers.
 
-## 9. The same in Turkish
+## 9. A scary cave creature
 
-**Belirsiz:** "Mağaraya korkutucu bir yaratık ekle."
+**Vague:** "Add a scary creature to the cave."
 
-**Net:**
-> Derin mağaraya bir yaratık ekle. **Hook (ana fikir):** kör, sese gelir; ışık onu yavaşlatır. **Stimulus (uyaran):** 12 blok içinde blok kırma, koşma ve kapı sesi. Ses gelince 20 tick donup kafasını çevirir, sonra **last known position**'a (sesin geldiği yere) yürür. **Silhouette read (siluet):** uzun ve dar, kollar yere değiyor, zombiyle karışmasın. Gözü yok, parlayan yeri yok.
-> Saldırı: **telegraph** 22 tick (geri çekilir, nefes sesi), son 6 tick **tracking** yok, **punish window** 40 tick. Üç blok içinde meşale varsa yarı hızda yürür. **Leash** 32 blok. Sohbet mesajı ve efekt yağmuru yok.
+**Rewritten:**
+> Add one creature to the deep caves. **Hook:** it is blind and hunts by sound; light slows it. **Stimulus:** breaking blocks, sprinting and doors within 12 blocks. On a sound it freezes for 20 ticks and turns its head, then walks to the **last known position** (where the sound came from). **Silhouette read:** tall and narrow, arms reach the ground, not confused with a zombie. No eyes, nothing that glows.
+> Attack: **telegraph** of 22 ticks (it pulls back, with a breath sound), no **tracking** in the last 6 ticks, **punish window** of 40 ticks. Within three blocks of a torch it walks at half speed. **Leash** 32 blocks. No chat message and no shower of effects.
 
-**Neden:** Korku; sessizlik, beklemek ve sebebi anlaşılan tepkiden gelir. Terimler İngilizce kalabilir, model onları daha net tanır; açıklamayı Türkçe yazmak sorun olmaz.
+**Why:** fear comes from silence, waiting and a reaction the player can explain.
 
 ## Quick add-ons
 

@@ -6,7 +6,7 @@ Contents: Solid, Cutout, Cutout mipped, Translucent, Translucency sorting, No-cu
 Neighbour face culling, Emissive, Emissive mask, Light level, Lightmap, Overlay coordinates,
 Ambient occlusion, Directional face shading, Additive blending.
 
-### Solid (solid, opak) `minecraft`
+### Solid `minecraft`
 - **Meaning:** every pixel is drawn, alpha is ignored.
 - **What it changes:** the cheapest path and no sorting errors. Replaces "translucent for
   everything, just in case".
@@ -14,7 +14,7 @@ Ambient occlusion, Directional face shading, Additive blending.
 - **In Minecraft:** the fallback when nothing is set; `RenderType.solid()`, `entitySolid`.
 - **Overuse:** a texture with holes shows black or garbage there.
 
-### Cutout (cutout, delikli) `minecraft`
+### Cutout `minecraft`
 - **Meaning:** a pixel is either there or not.
 - **What it changes:** hard pixel edges on grates, plants and glass. Replaces soft alpha
   edges, which look like a web PNG.
@@ -25,7 +25,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   others fully opaque in the world. Entities: `entityCutout`, `entityCutoutNoCull`.
 - **Overuse:** a full cube without holes gains nothing from it.
 
-### Cutout mipped (cutout mipped, uzakta küçültülen) `minecraft`
+### Cutout mipped `minecraft`
 - **Meaning:** cutout with smaller texture copies for distance.
 - **What it changes:** dense leaves and grass stop sparkling far away.
 - **Prompt line:** `Leaves: cutout_mipped. Bars, rails and thin lines: plain cutout, so they do not vanish at distance.`
@@ -33,7 +33,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   disappear in the small copies.
 - **Overuse:** thin wires and one-pixel details.
 
-### Translucent (yarı saydam, translucent) `minecraft`
+### Translucent `minecraft`
 - **Meaning:** pixels mix with what is behind them.
 - **What it changes:** colored glass, slime, ice, ghosts. Replaces a faded solid.
 - **Prompt line:** `Translucent only on the glass panes, with two alpha levels: 90 for the pane, 200 for the frame highlight. The frame is a separate cutout model.`
@@ -41,7 +41,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   It is the slowest block layer. NeoForge lets a composite model mix types.
 - **Overuse:** whole machines at 80% alpha. Overlapping see-through layers sort badly.
 
-### Translucency sorting (saydamlık sıralaması) `general`
+### Translucency sorting `general`
 - **Meaning:** see-through faces only look right when drawn from far to near.
 - **What it changes:** explains why water, a shield and a ghost make each other vanish.
 - **Prompt line:** `Avoid nested translucency: at most one translucent shell per object, inner parts cutout or solid, drawn before the shell.`
@@ -49,7 +49,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   can still be in the wrong order. Test in front of water, stained glass and in Fabulous.
 - **Overuse:** no custom sorting code; reduce the number of layers instead.
 
-### Backface culling, no-cull (arka yüz atma, çift taraflı) `general`
+### Backface culling, no-cull `general`
 - **Meaning:** faces pointing away from the camera are skipped; no-cull draws both sides.
 - **What it changes:** capes, wings and planes are visible from behind. Replaces a wing that
   disappears when the mob turns.
@@ -58,7 +58,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   opposite faces instead.
 - **Overuse:** no-cull on closed boxes with holes shows their inside.
 
-### Neighbour face culling (komşu yüzü gizleme) `minecraft`
+### Neighbour face culling `minecraft`
 - **Meaning:** two touching blocks of the same kind hide the faces between them.
 - **What it changes:** a glass wall looks like one pane. Replaces the grid of inner faces.
 - **Prompt line:** `Adjacent blocks of this glass hide their shared faces.`
@@ -67,7 +67,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   Drawn-over borders are "connected textures": see `minecraft-terms-textures`.
 - **Overuse:** on leaves or grates it removes wanted depth.
 
-### Emissive, fullbright (emissive, karanlıkta parlayan) `general`
+### Emissive, fullbright `general`
 - **Meaning:** pixels keep full brightness in the dark. They do not light the room.
 - **What it changes:** a small ember or a status lamp reads at night. Replaces glow made of
   particles, bloom or a whole bright block.
@@ -81,7 +81,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   - Set `"shade": false` and AO off on that face too, or it is still darkened by direction.
 - **Overuse:** over about 5-10% of the surface it stops being an accent.
 
-### Emissive mask, eyes layer (parlama maskesi, glowmask) `minecraft`
+### Emissive mask, eyes layer `minecraft`
 - **Meaning:** a second texture that holds only the glowing pixels.
 - **What it changes:** precise glow on a mob or animated block, with no shader.
 - **Prompt line:** `Add an emissive mask, same size as the texture, only the two 1x2 px eyes filled, everything else fully transparent.`
@@ -91,7 +91,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   `<name>_glowmask.png`. Resource packs with OptiFine-style support use `_e.png`.
 - **Overuse:** glowing eyes on every mob. Rules: `minecraft-entity-design`.
 
-### Light level, block light (ışık seviyesi, blok ışığı) `minecraft`
+### Light level, block light `minecraft`
 - **Meaning:** the light a block gives to the world, 0-15.
 - **What it changes:** surroundings really get brighter, and hostile spawning is affected.
   Replaces "glowing" as one vague wish: look (emissive) and light (level) are two choices.
@@ -101,7 +101,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   beacon 15. Light falls by 1 per block. A block that emits light also loses AO by default.
 - **Overuse:** 15 on decoration flattens a whole build. Changing it often forces light updates.
 
-### Lightmap, packed light (ışık haritası, packedLight) `minecraft`
+### Lightmap, packed light `minecraft`
 - **Meaning:** block light and sky light handed to a renderer as one number.
 - **What it changes:** custom-rendered parts darken in caves and at night like everything
   else. Replaces an item on a pedestal that glows in the dark by accident.
@@ -110,14 +110,14 @@ Ambient occlusion, Directional face shading, Additive blending.
   that position with `LevelRenderer.getLightColor(level, pos.above())`.
 - **Overuse:** none. Black renders usually mean the light was read inside a solid block.
 
-### Overlay coordinates (overlay, hasar kızarması) `minecraft`
+### Overlay coordinates `minecraft`
 - **Meaning:** the value that adds the red hurt tint or the white creeper flash.
 - **What it changes:** custom layers react to damage together with the body.
 - **Prompt line:** `Extra layers use LivingEntityRenderer.getOverlayCoords(entity, 0) so the hurt tint covers them. Blocks and items use OverlayTexture.NO_OVERLAY.`
 - **In Minecraft:** the `packedOverlay` argument. The wrong value tints a block red.
 - **Overuse:** no painted red flash on top; the engine already has one.
 
-### Ambient occlusion, smooth lighting (ortam gölgesi, AO) `general`
+### Ambient occlusion, smooth lighting `general`
 - **Meaning:** corners and creases get darker.
 - **What it changes:** a block looks set into the world. Knowing the switch also fixes dirty
   dark patches on small models.
@@ -128,7 +128,7 @@ Ambient occlusion, Directional face shading, Additive blending.
 - **Overuse:** AO painted into the texture as well gives double-dark edges that show the grid
   on a tiled wall. Turning it off on a stone block makes it look pasted in.
 
-### Directional face shading (yöne göre yüz gölgesi, shade) `minecraft`
+### Directional face shading `minecraft`
 - **Meaning:** the game darkens faces by direction: top 100%, north and south 80%, east and
   west 60%, bottom 50%.
 - **What it changes:** boxes read as 3D without any drawn shadow. Replaces side textures that
@@ -138,7 +138,7 @@ Ambient occlusion, Directional face shading, Additive blending.
   glowing parts. Entities use two light directions in the shader instead, with 40% ambient.
 - **Overuse:** `shade: false` on solid blocks makes them flat and glowing.
 
-### Additive blending (toplamalı karışım, additive) `general`
+### Additive blending `general`
 - **Meaning:** the pixel's color is added to the background, so black is invisible and
   overlaps get brighter.
 - **What it changes:** the right choice for sparks, lightning and energy, at small size.

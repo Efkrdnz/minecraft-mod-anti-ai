@@ -6,7 +6,7 @@ Super armor · Poise · Stagger · Parry window · Guard break · Punish window 
 Time to kill
 
 ### Hitbox and hurtbox
-`general` · TR: vuruş kutusu, hasar alma kutusu
+`general`
 - **Meaning:** The hitbox is the area that deals damage, the hurtbox the area that can be hurt.
 - **Changes:** Two shapes, two sizes, chosen on purpose. Agents use one big
   `inflate(5)` cube for everything, which also hits things behind the player.
@@ -16,7 +16,7 @@ Time to kill
 - **Overuse:** Pixel-exact shapes. Slightly generous for players, slightly small for enemies.
 
 ### Swept hitbox
-`general` · TR: taranan vuruş alanı
+`general`
 - **Meaning:** The check covers the path between two ticks, not just the end points.
 - **Changes:** Fast dashes and projectiles no longer pass through targets.
 - **Prompt:** `During the dash, test the box from last tick's position to this one's each tick. Each target can be hit once per dash.`
@@ -26,7 +26,7 @@ Time to kill
 - **Overuse:** For slow or standing attacks a single check is enough.
 
 ### Hit arc (cleave angle)
-`general` · TR: vuruş yayı
+`general`
 - **Meaning:** The angle in front of the attacker that a swing covers.
 - **Changes:** Weapon identity: wide and weak, or narrow and strong.
 - **Prompt:** `Axe 60° and one target, greatsword 140° and up to 4 targets with -15% damage per extra target, spear 25° and long.`
@@ -36,7 +36,7 @@ Time to kill
 - **Overuse:** 360° on normal attacks removes positioning.
 
 ### Reach
-`minecraft` · TR: erişim mesafesi
+`minecraft`
 - **Meaning:** How far a player can hit. Vanilla survival value: 3 blocks.
 - **Changes:** Uses the attribute, so other mods, the server check and the crosshair agree.
 - **Prompt:** `The spear adds +1.0 entity reach through the vanilla attribute on the item. Do not write a custom raycast.`
@@ -45,7 +45,7 @@ Time to kill
 - **Overuse:** Above about 4.5 mobs cannot fight back and PvP breaks.
 
 ### Hurt immunity (damage cooldown)
-`minecraft` · TR: hasar dokunulmazlığı
+`minecraft`
 - **Meaning:** After a hit, a vanilla entity ignores equal or weaker damage for 10 ticks.
   Stronger damage only deals the difference.
 - **Changes:** Explains most "my combo only hits once" bugs. Fast multi-hits must be
@@ -59,7 +59,7 @@ Time to kill
   other source on that target too.
 
 ### I-frames (invincibility frames)
-`general` · TR: dokunulmazlık kareleri
+`general`
 - **Meaning:** A short part of a dodge during which nothing can hurt you.
 - **Changes:** Dodging is about timing. Not the same as hurt immunity, which comes after damage.
 - **Prompt:** `Roll: 10 ticks long, i-frames on ticks 1-4 only, ticks 5-10 are vulnerable recovery. Melee and projectiles only; fall, void and fire still hurt.`
@@ -70,7 +70,7 @@ Time to kill
   player is never in danger.
 
 ### Super armor (hyper armor)
-`general` · TR: süper zırh, bölünmeme
+`general`
 - **Meaning:** During part of an attack hits still hurt but do not interrupt.
 - **Changes:** Slow weapons become usable against groups.
 - **Prompt:** `Heavy slam has super armor from startup tick 4 to the active tick: full damage taken, no knockback, no stun. Show it with a held pose, not an aura.`
@@ -79,7 +79,7 @@ Time to kill
 - **Overuse:** On bosses all the time, player hits feel like nothing. Limit it to named attacks.
 
 ### Poise
-`general` · TR: denge, sarsılmazlık
+`general`
 - **Meaning:** A hidden meter that heavy hits drain. While it holds, the target does not flinch.
 - **Changes:** Replaces both extremes: enemies stunned by every hit, or by none.
 - **Prompt:** `Ogre poise 40. Light hits remove 5, heavy 15. At 0 it staggers for 40 ticks and refills. It starts to refill 100 ticks after the last hit.`
@@ -88,12 +88,12 @@ Time to kill
 - **Overuse:** On ordinary mobs that die in three hits. Keep it for elites and bosses.
 
 ### Stagger (poise break)
-`general` · TR: sendeleme, dengenin kırılması
+`general`
 - The long, clear opening after poise runs out. Full entry: `../minecraft-terms-mobs-bosses/references/combat-readability.md`.
   Poise must not drop again until the target stands up.
 
 ### Parry window
-`general` · TR: savuşturma aralığı
+`general`
 - **Meaning:** The few ticks in which a block turns into a parry.
 - **Changes:** A defensive move with timing and a cost for guessing.
 - **Prompt:** `Parry window is the first 4 ticks of blocking. Success: no damage, attacker staggers 15 ticks, 2-tick hit-stop. Each extra press within 30 ticks cuts the window by 1 tick.`
@@ -103,7 +103,7 @@ Time to kill
 - **Overuse:** Under 3 ticks is unfair online. Tell the user what ping the window assumes.
 
 ### Guard break
-`general` · TR: savunma kırma
+`general`
 - **Meaning:** An attack or limit that beats blocking.
 - **Changes:** Blocking stops being the answer to everything.
 - **Prompt:** `Only the charged axe breaks guard: shield disabled 60 ticks and a distinct wood crack. Normal hits never do.`
@@ -112,18 +112,18 @@ Time to kill
 - **Overuse:** If most enemies break guard, shields are useless.
 
 ### Punish window
-`general` · TR: karşı saldırı fırsatı
+`general`
 - The time after an attack in which the attacker is open. Full entry, with tick values for
   bosses: `../minecraft-terms-mobs-bosses/references/combat-readability.md`. For a player's own heavy attack the same idea is
   recovery with no cancel: see `timing.md`.
 
 ### Tracking
-`general` · TR: hedefi takip etme
+`general`
 - How long an attack keeps turning toward the target. Full entry: `../minecraft-terms-mobs-bosses/references/combat-readability.md`.
   Lock the direction for at least the last 6 ticks of the wind-up and build the hitbox from it.
 
 ### Time to kill (TTK)
-`general` · TR: öldürme süresi
+`general`
 - How long a normal fight against one target lasts. Full entry: `../minecraft-terms-systems-code/references/design-balance.md`.
   Decide it first, then derive health from it. Never raise health to make a fight harder.
 

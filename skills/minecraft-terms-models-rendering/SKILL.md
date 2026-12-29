@@ -25,29 +25,29 @@ This skill supplies the words. The procedures are in `minecraft-item-block-textu
 When the agent works on a vague request by itself, it does steps 1-4 silently, states the
 chosen values in one or two lines, then builds. When the user asks for a prompt, return the
 finished prompt and one short reason per term. Answer in the user's language and keep the
-English term; the Turkish wording is in every entry.
+English term.
 
 ## The terms that change the most
 
 Ranked by how much the output improves.
 
-| # | Term (Turkish) | Say it like this | Habit it replaces |
+| # | Term | Say it like this | Habit it replaces |
 |---|---|---|---|
-| 1 | Silhouette (siluet) | recognisable in solid black from front, side and GUI angle | a box known only by its glow |
-| 2 | Element count (küp sayısı) | at most 6 elements; vanilla blocks rarely pass 8 | 40 tiny cubes |
-| 3 | Texel density (texel yoğunluğu) | 1 texture pixel = 1 model pixel on every face | 128x texture on a small prop |
-| 4 | Painted detail (dokuya çizilmiş detay) | model only what changes the outline | cube rivets and cube teeth |
-| 5 | Primary / secondary / tertiary (ana / ikincil / üçüncül form) | 1-2 big, 2-3 medium, 2 small | same-sized boxes everywhere |
-| 6 | Areas of rest (sade yüzey) | two thirds of the surface plain | detail on every side |
-| 7 | Inset and overhang (girinti, çıkıntı) | body 1 px behind the frame, top 1 px over | flat crate with a drawn front |
-| 8 | Emissive vs light level (parlama / ışık seviyesi) | 4 emissive pixels, light level 7 | whole block at 15 with bloom |
-| 9 | 22.5 degree step (22,5 derece adımı) | one part, one axis, 22.5 or 45 | curves from rotated cubes |
-| 10 | Pivot (pivot noktası) | lid pivot on the back hinge edge | parts that orbit the center |
-| 11 | Directional shading and AO (yön gölgesi, ortam gölgesi) | same ramp on top and sides; the engine shades | sides painted almost black |
-| 12 | Display transforms (display ayarları) | start from the nearest vanilla numbers | sword floating beside the hand |
-| 13 | Random variants (rastgele varyant) | 4 rotations for ground, none for bricks | visible grid on floors |
-| 14 | Static / dynamic split (sabit / hareketli parça) | body baked, only the fan in the BER | everything redrawn each frame |
-| 15 | Shader pack compatibility (shader uyumu) | vanilla render types, or a vanilla fallback | effect vanishes with Iris |
+| 1 | Silhouette | recognisable in solid black from front, side and GUI angle | a box known only by its glow |
+| 2 | Element count | at most 6 elements; vanilla blocks rarely pass 8 | 40 tiny cubes |
+| 3 | Texel density | 1 texture pixel = 1 model pixel on every face | 128x texture on a small prop |
+| 4 | Painted detail | model only what changes the outline | cube rivets and cube teeth |
+| 5 | Primary / secondary / tertiary | 1-2 big, 2-3 medium, 2 small | same-sized boxes everywhere |
+| 6 | Areas of rest | two thirds of the surface plain | detail on every side |
+| 7 | Inset and overhang | body 1 px behind the frame, top 1 px over | flat crate with a drawn front |
+| 8 | Emissive vs light level | 4 emissive pixels, light level 7 | whole block at 15 with bloom |
+| 9 | 22.5 degree step | one part, one axis, 22.5 or 45 | curves from rotated cubes |
+| 10 | Pivot | lid pivot on the back hinge edge | parts that orbit the center |
+| 11 | Directional shading and AO | same ramp on top and sides; the engine shades | sides painted almost black |
+| 12 | Display transforms | start from the nearest vanilla numbers | sword floating beside the hand |
+| 13 | Random variants | 4 rotations for ground, none for bricks | visible grid on floors |
+| 14 | Static / dynamic split | body baked, only the fan in the BER | everything redrawn each frame |
+| 15 | Shader pack compatibility | vanilla render types, or a vanilla fallback | effect vanishes with Iris |
 
 ## Measured in vanilla 1.21.1
 
