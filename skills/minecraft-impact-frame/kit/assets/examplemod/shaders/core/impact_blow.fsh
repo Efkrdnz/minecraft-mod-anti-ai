@@ -1,7 +1,5 @@
 #version 150
 
-#moj_import <examplemod:drawn_shape.glsl>
-
 // What a heavy hit does to the finished picture, in one pass: a shock ring that bends it, streaks away from the hit, and
 // red and blue pulled apart along the blow. Everything moves by whole big pixels. Each part is off at 0.
 
@@ -19,6 +17,43 @@ uniform float Push;
 
 in vec2 texCoord;
 out vec4 fragColor;
+
+// ---- uneven pieces: the same helpers as drawn_shape.glsl of minecraft-shader-vfx, copied so that this kit needs no other file
+uint asy_mix(uint h) {
+    h ^= h >> 16; h *= 0x85ebca6bu;
+    h ^= h >> 13; h *= 0xc2b2ae35u;
+    return h ^ (h >> 16);
+}
+
+// 0 <= result < 1
+float asy_rand(int n, uint seed) {
+    return float(asy_mix(uint(n) * 0x9e3779b1u + asy_mix(seed)) >> 8) / 16777216.0;
+}
+
+float asy_turn(vec2 d) {
+    if (dot(d, d) < 1e-6) return 0.0;
+    return fract(atan(d.y, d.x) / 6.28318530718);
+}
+
+// Cuts the circle into `count` pieces of UNEQUAL width.
+// jitter 0 = even clock steps, 0.8 = clearly uneven. Keep it at 0.9 or less.
+// Returns x: piece number, y: position inside the piece 0..1, z: its width in turns.
+vec3 asy_sector(float turn, int count, float jitter, uint seed) {
+    float x = fract(turn) * float(count);
+    int i = int(floor(x));
+    float lo = float(i) + jitter * (asy_rand(i % count, seed) - 0.5);
+    float hi = float(i + 1) + jitter * (asy_rand((i + 1) % count, seed) - 0.5);
+    if (x < lo) {
+        hi = lo;
+        i -= 1;
+        lo = float(i) + jitter * (asy_rand((i + count) % count, seed) - 0.5);
+    } else if (x >= hi) {
+        lo = hi;
+        i += 1;
+        hi = float(i + 1) + jitter * (asy_rand((i + 1) % count, seed) - 0.5);
+    }
+    return vec3(float((i + count) % count), (x - lo) / (hi - lo), (hi - lo) / float(count));
+}
 
 vec3 pick(vec2 at, ivec2 size) {
     return texelFetch(SceneSampler, clamp(ivec2(floor(at)), ivec2(0), size - 1), 0).rgb;

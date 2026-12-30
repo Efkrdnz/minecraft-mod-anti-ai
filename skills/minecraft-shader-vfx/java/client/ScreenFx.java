@@ -111,7 +111,7 @@ public final class ScreenFx {
         WORLD.clear();
     }
 
-    /** True at most once per second, and never when the player turned flashes off. Ask it once per hit, also for HeavyScreen's pages. */
+    /** True at most once per second, and never when the player turned flashes off. Ask it once per hit. */
     public static boolean mayFlash() {
         if (!flashes || Minecraft.getInstance().options.hideLightningFlash().get()) return false;
         if (clock - lastFlash < FLASH_GAP) return false;

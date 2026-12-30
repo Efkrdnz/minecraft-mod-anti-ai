@@ -6,7 +6,7 @@
 |---|---|---|
 | Crack | flat on the ground, 64x64 or 96x96 texels, 0.02 above it | `ground_crack` |
 | Dust front | flat, 96x96 (6 blocks), 0.05 above the ground | `slam_wave`, ramp `dust` |
-| Debris | 10 to 14 block particles of the block that was hit, upwards | `BlockParticleOption`, thrown as in `../minecraft-game-feel/references/heavy-hit.md` |
+| Debris | 10 to 14 block particles of the block that was hit, upwards | `BlockParticleOption`, thrown as in `../minecraft-impact-frame/references/how-it-works.md` |
 | Big star | only for a heavy slam, billboard 40x40 at the fist | `impact_burst` |
 
 The dust front is lit by the world and the crack is too once it has cooled. Only fresh cracks glow, and only

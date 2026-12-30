@@ -17,7 +17,7 @@ Go down the list and stop at the first line that fits.
 | The view bends around a point for the whole screen | `screen_shockwave` | yes |
 | The whole world changes palette | `screen_palette` | yes |
 | The scene becomes a drawing for 2 ticks | `screen_impact` | yes |
-| The one heavy hit of a fight: still picture, two flat pages, then the blow | `screen_contrast`, `screen_blow`: `references/screen-heavy-hit.md` | yes |
+| The one heavy hit of a fight: still picture, two flat pages, then the blow | not here: `minecraft-impact-frame`, ready to install | yes |
 | The scene gets big pixels | `screen_lowres` or the post chain `low_res` | yes |
 
 The test: **does the effect have to read the finished picture?** If not, a texture does the job,
@@ -68,7 +68,7 @@ step 4. The HUD stays readable in both. Details and reasons: `references/screen-
 - **Never fade a full-screen effect in or out with alpha.** Grow it from the edge, spread it as a broken
   front, or cut. Three strength steps look better than a slider.
 - **Flat tones.** At most 5 ramp colours for a palette, 3 for an impact frame. No blur, bloom, chromatic
-  aberration, film grain, scan lines or lens dirt. One exception: `screen_blow`, for 7 ticks after a heavy hit.
+  aberration, film grain, scan lines or lens dirt. One exception: `minecraft-impact-frame`, for 7 ticks after a heavy hit.
 - **Dither off by default.** A screen-locked dither crawls over the world when the camera moves. If the
   steps are too hard, use 0.25, not 1.
 - **Leave the middle alone.** Edge effects stay out of the middle 60 percent of the screen.
@@ -121,7 +121,7 @@ Numbers and reasons: `references/screen-comfort.md`.
 Each full-screen effect is one copy plus one pass over every pixel, and it is paid even if the effect
 looks small. Two or three at once are fine on a normal graphics card; at 4K on integrated graphics each
 one hurts. Cut it down in this order: run fewer at once, put the effect on a world quad so only its
-pixels are paid, or replace it with a texture. Only `screen_blow` loops, over 8 samples.
+pixels are paid, or replace it with a texture. None of the screen shaders here loops.
 Not measured on a real graphics card.
 
 ## 9. What breaks after 1.21.1
@@ -140,7 +140,6 @@ vanilla `creeper.json` of 1.21.1, 1.21.2, 1.21.4, 1.21.5, 1.21.6 and 1.21.11.
 | File | Content |
 |---|---|
 | `references/screen-effects.md` | the seven shader effects: uniforms, palette, ticks, what breaks the symmetry, fallback |
-| `references/screen-heavy-hit.md` | the pages and the blow of a heavy hit: masks from depth, hooks, values per tick |
 | `references/screen-overlays.md` | frost, hit marker and tint without a shader |
 | `references/screen-scene-copy.md` | hooks per loader, copying colour and depth, world quads, traps |
 | `references/screen-post-chain.md` | vanilla post JSON, running your own chain, what Fabric needs |
@@ -148,7 +147,6 @@ vanilla `creeper.json` of 1.21.1, 1.21.2, 1.21.4, 1.21.5, 1.21.6 and 1.21.11.
 | `assets/examplemod/shaders/core/` | seven `screen_` and two `world_` programs |
 | `assets/examplemod/shaders/post/`, `assets/examplemod/shaders/program/` | post chain versions `low_res` and `dark_world` |
 | `java/client/ScreenFx.java`, `java/client/ScreenShaders.java` | manager, one method per effect. `VfxShaderEvents` hooks them up |
-| `java/client/HeavyScreen.java` | still picture, pages, depth copies and the blow. You hook it up yourself |
-| `preview/screens.png`, `preview/heavy_hit.png` | how they look. The second one is from the running game |
+| `preview/screens.png` | how they look |
 
 The core shaders import `drawn_shape.glsl` and `pixel_look.glsl`: copy both along.

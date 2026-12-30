@@ -1,9 +1,7 @@
 #version 150
 
-#moj_import <examplemod:drawn_shape.glsl>
-
 // High-contrast impact frame for a heavy hit: two flat tones and the colour of the blade. One dark page, then one light page, 1.5 ticks
-// each, over a held picture. Never flip back and forth. For a smaller hit use screen_impact.
+// each, over a held picture. Never flip back and forth.
 // Bodies, the hand and the slash come from depth copies, so they stay whole whatever stands behind them, and a halo of
 // page colour keeps the speed wedges off them. Without the copies (Masks = 0) brightness has to do.
 
@@ -18,7 +16,9 @@ uniform vec2 Center;              // the hit, 0..1
 uniform vec2 Way;                 // the blade's way on the screen
 uniform float Seed;
 uniform float Clear;              // big pixels without wedges around the hit
+uniform float Quiet;              // 1 = no page: the picture stays, only the smear of the blade gets the accent
 uniform float Light;              // 0 = dark page with light figures, 1 = light page with dark figures
+uniform float Lines;              // share of speed lines, 0 = none
 uniform float Zoom;               // 1.05 = the picture jumps a little towards the hit
 uniform vec3 Ink;
 uniform vec3 Paper;
@@ -26,6 +26,43 @@ uniform vec3 Accent;
 
 in vec2 texCoord;
 out vec4 fragColor;
+
+// ---- uneven pieces: the same helpers as drawn_shape.glsl of minecraft-shader-vfx, copied so that this kit needs no other file
+uint asy_mix(uint h) {
+    h ^= h >> 16; h *= 0x85ebca6bu;
+    h ^= h >> 13; h *= 0xc2b2ae35u;
+    return h ^ (h >> 16);
+}
+
+// 0 <= result < 1
+float asy_rand(int n, uint seed) {
+    return float(asy_mix(uint(n) * 0x9e3779b1u + asy_mix(seed)) >> 8) / 16777216.0;
+}
+
+float asy_turn(vec2 d) {
+    if (dot(d, d) < 1e-6) return 0.0;
+    return fract(atan(d.y, d.x) / 6.28318530718);
+}
+
+// Cuts the circle into `count` pieces of UNEQUAL width.
+// jitter 0 = even clock steps, 0.8 = clearly uneven. Keep it at 0.9 or less.
+// Returns x: piece number, y: position inside the piece 0..1, z: its width in turns.
+vec3 asy_sector(float turn, int count, float jitter, uint seed) {
+    float x = fract(turn) * float(count);
+    int i = int(floor(x));
+    float lo = float(i) + jitter * (asy_rand(i % count, seed) - 0.5);
+    float hi = float(i + 1) + jitter * (asy_rand((i + 1) % count, seed) - 0.5);
+    if (x < lo) {
+        hi = lo;
+        i -= 1;
+        lo = float(i) + jitter * (asy_rand((i + count) % count, seed) - 0.5);
+    } else if (x >= hi) {
+        lo = hi;
+        i += 1;
+        hi = float(i + 1) + jitter * (asy_rand((i + 1) % count, seed) - 0.5);
+    }
+    return vec3(float((i + count) % count), (x - lo) / (hi - lo), (hi - lo) / float(count));
+}
 
 const float EPS = 0.0000004;
 
@@ -67,6 +104,13 @@ void main() {
     bool light = Light > 0.5;
     vec3 page = light ? Paper : Ink, figure = light ? Ink : Paper;
     int me = kind(q);
+    if (Quiet > 0.5) {
+        float l = luma(q);
+        vec3 shown = texelFetch(SceneSampler, ivec2(gl_FragCoord.xy), 0).rgb;
+        if (me == 2 && l < 0.52) shown = l > 0.33 ? Accent : (l > 0.16 ? Accent * 0.72 : Accent * 0.45);
+        fragColor = vec4(shown, 1.0);
+        return;
+    }
 
     vec3 color;
     if (me == 3) {
@@ -99,7 +143,7 @@ void main() {
         // more and longer wedges along the way of the blade
         float along = abs(dot(normalize(p), Way));
         float start = Clear * mix(1.0, 3.4, asy_rand(k, seed + 1u)) * mix(1.35, 0.7, along);
-        bool wedge = asy_rand(k, seed + 2u) < mix(0.15, 0.46, along * along) && length(p) > start;
+        bool wedge = asy_rand(k, seed + 2u) < Lines * mix(0.15, 0.46, along * along) && length(p) > start;
         if (wedge) {
             // halo: nothing of the page's drawing touches a figure
             bool near = false;

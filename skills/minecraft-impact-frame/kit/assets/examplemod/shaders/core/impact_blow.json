@@ -1,7 +1,7 @@
 {
   "blend": {"func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha"},
-  "vertex": "examplemod:screen_quad",
-  "fragment": "examplemod:screen_blow",
+  "vertex": "examplemod:impact_quad",
+  "fragment": "examplemod:impact_blow",
   "attributes": [ "Position" ],
   "samplers": [ { "name": "SceneSampler" } ],
   "uniforms": [

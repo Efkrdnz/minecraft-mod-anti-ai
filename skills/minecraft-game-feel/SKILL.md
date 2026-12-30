@@ -1,6 +1,6 @@
 ---
 name: minecraft-game-feel
-description: "Make a Minecraft mod ability, attack, weapon, dash or leap feel weighty: wind-up and recovery, hit-stop, knockback, camera shake, FOV, player animations (PlayerAnimator, GeckoLib), cooldown and charge feedback, keybinds, input buffering, client/server sync."
+description: "Make a Minecraft mod ability, attack, weapon, dash or leap feel weighty: wind-up, recovery, hit-stop, knockback, camera shake, FOV, player animations, cooldown and charge feedback, keybinds, input buffering, client/server sync."
 ---
 
 # Game feel: timing, impact, animation and sync
@@ -48,7 +48,7 @@ ping as in single player.
 - **Impact comes from layering, not strength.** One leading channel per beat:
   sound + sprite on every hit, add 2-3 ticks of hit-stop on heavy hits, add a
   small camera nudge only on the heaviest. HUD changes only when state changes.
-- **For the one heaviest hit, everything runs on one clock**, in the order of `references/heavy-hit.md`. Do not pile the parts on the hit tick.
+- **For the one heaviest hit, install `minecraft-impact-frame`**: freeze frame, hit-stop, shake, FOV, sound and follow-through on one clock, tuned in one file. Do not pile those parts on the hit tick yourself.
 - **Knockback is one impulse**, mostly horizontal, through `LivingEntity.knockback`
   (respects knockback resistance), with `hurtMarked = true` so players receive it.
 - **Camera is borrowed, never taken.** Nudges ≤ 1.5°, ≤ 6 ticks, stepped decay,
@@ -117,7 +117,7 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 - [ ] Caster hears their own sound once (server sound excludes the caster).
 - [ ] Knockback through `knockback()`, mostly horizontal, reaches players.
 - [ ] Hit-stop only on heavy hits, ≤ 3 ticks seen live, nothing global.
-- [ ] Camera nudge only for big events, ≤ 1.5° (more only in `references/heavy-hit.md`), stepped, scaled by the vanilla slider, 0 = off.
+- [ ] Camera nudge only for big events, ≤ 1.5° (more only in `minecraft-impact-frame`), stepped, scaled by the vanilla slider, 0 = off.
 - [ ] Cooldown readable without chat; a "ready" cue exists; held item does not bob.
 - [ ] Press during recovery is buffered, not lost; charge releases on key up.
 - [ ] Default keys don't collide with vanilla; `IN_GAME` context; own category.
@@ -127,8 +127,6 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 ## Files
 - `references/timing-and-impact.md`: three phases, hit-stop, knockback numbers,
   camera, feedback layering.
-- `references/heavy-hit.md`: the heaviest hit of a fight, sixteen parts on one clock: freeze frame,
-  hit-stop, shake, FOV, follow-through, layered sound, wiring, poses.
 - `references/animation.md`: PlayerAnimator, GeckoLib items, vanilla arm poses,
   `UseAnim`, swing, first person, re-equip bob.
 - `references/input-and-feedback.md`: keybinds, buffering, charge, cooldown and
@@ -141,11 +139,12 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 - `examples/ability-timelines.md`: tick-by-tick timelines for 5 abilities.
 - `examples/before-after.md`: AI versions vs hand-made versions.
 - `examples/AbilityTimeline.java`, `examples/CameraNudge.java`,
-  `examples/DashAbility.java`, `examples/HeavyBlow.java`, `examples/HeavyClock.java`: loader-neutral
+  `examples/DashAbility.java`: loader-neutral
   code (Mojang mappings).
 
 ## See also
 
 - `minecraft-slash-vfx`: a weapon slash whose damage lands on the tick the edge arrives.
-- `minecraft-shader-vfx` and `minecraft-client-vfx`: slashes, impacts, afterimages and the screen of a heavy hit for the same ticks.
+- `minecraft-impact-frame`: the heaviest hit of a fight as a finished kit.
+- `minecraft-shader-vfx` and `minecraft-client-vfx`: slashes, impacts and afterimages for the same ticks.
 - `minecraft-terms-combat-feel` and `minecraft-terms-animation`: exact words for hits, timing, camera and motion.

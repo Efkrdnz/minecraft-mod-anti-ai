@@ -133,6 +133,7 @@ a smooth, polished glow.
 
 ## See also
 
+- `minecraft-impact-frame`: the impact frame of the heaviest hit, ready to install.
 - `minecraft-slash-vfx`: the layered weapon slash, crits and claws, with damage on the tick the edge arrives.
 - `minecraft-client-vfx`: code for quads, ribbons, decals, the effect manager and packets.
 - `minecraft-shader-vfx`: pixelated, uneven core shaders for abilities, screens, mobs and items, with fallback sheets.

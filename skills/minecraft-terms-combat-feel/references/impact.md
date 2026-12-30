@@ -25,8 +25,8 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Changes:** The eye gets time to read the contact pose. Hit-stop holds the fighters, this holds the picture.
 - **Prompt:** `Freeze frame on the finisher only: the attacker's screen holds the picture of the contact for 3 ticks. Shake, blur and FOV start on the first live tick after it, not under it.`
 - **In Minecraft:** Copy the frame after the hand, before the HUD, and draw the copy again. The game runs on
-  underneath, for this player too. Never stop the tick. Code: `HeavyScreen` in
-  `../minecraft-shader-vfx/references/screen-heavy-hit.md`.
+  underneath, for this player too. Never stop the tick. Ready code:
+  `minecraft-impact-frame`.
 - **Overuse:** On more than one hit in many it reads as stutter. With pages it is a flash: once per second, off with
   Hide Lightning Flashes.
 
@@ -162,7 +162,7 @@ Transient and tail · Feedback hierarchy · Juice · Weight · Permanence · Kil
 - **Changes:** Impact lasts longer than one flash.
 - **Prompt:** `The slam leaves 4-6 cracked-block particles and one ground crack sprite for 60 ticks. No block changes.`
 - **In Minecraft:** `BlockParticleOption` with the block under the hit, or a flat sprite entity. Block particles
-  ignore the speed you pass; throwing them: `../minecraft-game-feel/references/heavy-hit.md`.
+  ignore the speed you pass; throwing them: `../minecraft-impact-frame/references/how-it-works.md`.
 - **Overuse:** Permanent block damage annoys builders and breaks claims. Make it optional.
 
 ### Kill confirm

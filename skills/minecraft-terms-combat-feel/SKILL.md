@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-combat-feel
-description: "Combat and game-feel vocabulary for Minecraft mods: hit-stop, startup, recovery, cancel window, input buffer, i-frames, poise, knockback, screen shake, dash, parry. Use to prompt or build attacks and abilities, or when a hit feels weak, floaty, spammy or laggy."
+description: "Combat and game-feel vocabulary for Minecraft mods: hit-stop, startup, recovery, cancel window, input buffer, i-frames, poise, knockback, screen shake, dash, parry. Use to prompt or build attacks, or when a hit feels weak, floaty or laggy."
 ---
 
 # Combat feel terms
@@ -66,7 +66,7 @@ only rendering can (with partial ticks).
 | They say | Terms to use | Read |
 |---|---|---|
 | "It feels weak" | hit-stop, hit reaction, transient and tail, feedback hierarchy | `references/impact.md` |
-| "The finisher is still too weak" | freeze frame, speed ramp, all parts on one clock | `../minecraft-game-feel/references/heavy-hit.md` |
+| "The finisher is still too weak" | freeze frame, speed ramp, all parts on one clock | `minecraft-impact-frame` |
 | "Floaty" | knockback curve, launch angle, hang time, fast fall | `references/impact.md`, `references/movement.md` |
 | "Spammy" | recovery, commitment, whiff, attack strength scale | `references/timing.md` |
 | "Clunky, stuck" | cancel window, input buffer, animation lock | `references/timing.md`, `references/input.md` |

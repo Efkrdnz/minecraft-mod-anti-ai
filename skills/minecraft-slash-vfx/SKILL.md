@@ -120,6 +120,7 @@ check list at the end of `references/hookup.md`.
 
 ## See also
 
+- `minecraft-impact-frame`: impact frame, hit-stop and sound for the crit or the last swing of a combo.
 - `minecraft-game-feel`: wind-up, hit-stop, shake and input buffering for the same swing.
 - `minecraft-sound-design`: the swing on tick 0, the hit on the tick of the impact line.
 - `minecraft-vfx-style-kits`: shapes and colours per element and anime style.

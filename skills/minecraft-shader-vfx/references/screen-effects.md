@@ -109,7 +109,7 @@ screen is the most typical AI choice here and also the one with the highest flas
 | `Clear` | 40: no wedges near the hit |
 | Life | 2 ticks, once, then cut back to the normal picture |
 
-**An accent for a good hit, not for the heaviest one.** In the game it was too weak for that: `references/screen-heavy-hit.md`.
+**An accent for a good hit, not for the heaviest one.** In the game it was too weak for that: use `minecraft-impact-frame`.
 
 - **Reads as:** a drawn panel: three tones, ink lines at strong edges, some wedges pointing at the hit.
 - **Asymmetry:** 67 uneven wedges, about a quarter of them drawn, own start distance, some ink, some paper.

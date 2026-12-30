@@ -40,7 +40,7 @@ its own textures at every draw.
 
 1. **Do it before the hand.** The game clears depth right before it draws the hand, and once more before the HUD. So at
    `RenderGuiEvent.Pre` the depth is empty, without the hand too. Only right after the hand, where the Fabric mixin sits, does it hold
-   the hand and nothing else. To know what is hand, copy it there: `references/screen-heavy-hit.md`.
+   the hand and nothing else. To know what is hand, copy it there: `../minecraft-impact-frame/references/how-it-works.md`.
 2. **Formats must be equal.** On Forge and NeoForge another mod can call `enableStencil()` on the main
    target, which changes its depth format. Then the copy needs `enableStencil()` too.
 3. **`copyDepthFrom` leaves no target bound.** Bind main again.

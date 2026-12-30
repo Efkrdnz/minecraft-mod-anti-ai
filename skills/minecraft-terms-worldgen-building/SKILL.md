@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-worldgen-building
-description: "Worldgen and building vocabulary for Minecraft: terrain, features, biomes, structures, dungeons, palettes, ruins, landmarks, loot placement. Use to prompt or plan structures, biomes, dimensions or builds, or when a place looks random, flat, boxy or AI-made."
+description: "Worldgen and building vocabulary for Minecraft: terrain, features, biomes, structures, dungeons, palettes, ruins, landmarks, loot placement. Use to plan structures, biomes or builds, or when a place looks random, flat, boxy or AI-made."
 ---
 
 # Worldgen and building terms

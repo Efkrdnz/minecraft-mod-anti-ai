@@ -31,7 +31,7 @@ At 20 ticks per second a picture that alternates every 2 ticks flashes 5 times p
   leaves a thin shade line. If even that is unwanted, skip the effect at 0.
 - No constant wobble. Vanilla nausea is the only effect that bends the view for long, and it has the slider.
 - Do not add camera shake, FOV change and screen distortion to the same event. Pick one. The exception is the heavy hit
-  (`references/screen-heavy-hit.md`): all three for 7 ticks, each on its vanilla slider, on one hit in many.
+  (`minecraft-impact-frame`): all three for 7 ticks, each on its vanilla slider, on one hit in many.
 
 ## Vanilla settings to respect
 

@@ -6,8 +6,7 @@ import net.minecraft.world.phys.Vec3;
 public final class ScreenShaders {
     /** Names of the JSON files under assets/examplemod/shaders/core/. */
     public static final String[] SCREEN = {
-        "screen_shockwave", "screen_palette", "screen_edge", "screen_impact", "screen_lowres",
-        "screen_contrast", "screen_blow"};                                                        // POSITION
+        "screen_shockwave", "screen_palette", "screen_edge", "screen_impact", "screen_lowres"};   // POSITION
     public static final String[] WORLD = {"world_ripple", "world_rift"};                          // POSITION_TEX
 
     private ScreenShaders() {}
@@ -59,7 +58,7 @@ public final class ScreenShaders {
         });
     }
 
-    /** 2 ticks, at most once per second, skipped when flashes are off. For the one heavy hit of a fight use HeavyScreen instead. */
+    /** 2 ticks, at most once per second, skipped when flashes are off. For the one heavy hit of a fight use the kit of minecraft-impact-frame instead. */
     public static void impactFrame(Vec3 hit, boolean dark, int seed) {
         ScreenFx.screen(ScreenFx.Slot.IMPACT, "screen_impact", 2, (s, age) -> {
             float[] c = ScreenFx.project(hit);

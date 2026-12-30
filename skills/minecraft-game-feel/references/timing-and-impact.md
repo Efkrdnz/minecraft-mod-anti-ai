@@ -52,7 +52,7 @@ How (details in `../minecraft-ability-vfx/references/motion-and-timing.md`):
 - **Victim's client**: nothing special; the vanilla hurt flash already plays.
 
 Hit-stop holds the fighters, a freeze frame holds the picture, a speed ramp bends the time of the swing.
-All three, and all the rest, in one order: `heavy-hit.md`.
+All three, and all the rest, in one order and ready to install: `minecraft-impact-frame`.
 
 ## 3. Knockback
 
@@ -97,7 +97,7 @@ Scale every nudge by `options.screenEffectScale().get()` and FOV by
 `getFovEffectScale()`), plus a mod config toggle. At 0, nothing moves.
 Vanilla's own hurt tilt (`GameRenderer#bobHurt`, Yarn `tiltViewWhenHurt`) already
 plays when the player is damaged; don't add a second shake on top for being hit.
-Larger values, for the heaviest hit only: `heavy-hit.md`.
+Larger values, for the heaviest hit only: `minecraft-impact-frame`.
 
 Hooks: Forge 1.20.1 / NeoForge 1.21.1 `ViewportEvent.ComputeCameraAngles` and
 `ComputeFovModifierEvent`; Fabric 1.21.1 a mixin into `Camera#setup` (Yarn

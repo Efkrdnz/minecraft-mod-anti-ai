@@ -1,7 +1,7 @@
 {
   "blend": {"func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha"},
-  "vertex": "examplemod:screen_quad",
-  "fragment": "examplemod:screen_contrast",
+  "vertex": "examplemod:impact_quad",
+  "fragment": "examplemod:impact_pages",
   "attributes": [ "Position" ],
   "samplers": [ { "name": "SceneSampler" }, { "name": "WorldDepth" }, { "name": "BodyDepth" }, { "name": "LevelDepth" }, { "name": "HandDepth" } ],
   "uniforms": [
@@ -11,7 +11,9 @@
     {"name": "Way", "type": "float", "count": 2, "values": [-1.0, 0.0]},
     {"name": "Seed", "type": "float", "count": 1, "values": [7.0]},
     {"name": "Clear", "type": "float", "count": 1, "values": [34.0]},
+    {"name": "Quiet", "type": "float", "count": 1, "values": [0.0]},
     {"name": "Light", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Lines", "type": "float", "count": 1, "values": [1.0]},
     {"name": "Zoom", "type": "float", "count": 1, "values": [1.0]},
     {"name": "Ink", "type": "float", "count": 3, "values": [0.05, 0.04, 0.08]},
     {"name": "Paper", "type": "float", "count": 3, "values": [0.93, 0.9, 0.82]},

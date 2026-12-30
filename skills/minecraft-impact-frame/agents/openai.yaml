@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft impact frame"
+  short_description: "Add a heavy-hit impact frame to a mod and tune it in one file"
+  default_prompt: "Use $minecraft-impact-frame to add an impact frame to my sword's crit."

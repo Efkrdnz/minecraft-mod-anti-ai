@@ -19,6 +19,7 @@ choices and what a human modder does instead. The other skills in this set go de
 | Abilities, spells, particles, projectiles, beams (the rules, sprite effects) | `minecraft-ability-vfx` |
 | Effects drawn in the world by code: quads, trails, decals, packets, FPS | `minecraft-client-vfx` |
 | A weapon slash, combo, crit or claw attack | `minecraft-slash-vfx` |
+| An impact frame, a hit that should feel heavy, a finisher; or changing one | `minecraft-impact-frame` |
 | Custom shaders: beam, shield, rift, dissolve, screen effects | `minecraft-shader-vfx` |
 | A finished effect in a given style, element or anime look | `minecraft-vfx-style-kits` |
 | Timing, hit-stop, knockback, camera, animation of an action | `minecraft-game-feel` |

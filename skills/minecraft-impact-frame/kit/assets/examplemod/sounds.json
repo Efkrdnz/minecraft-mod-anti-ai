@@ -1,0 +1,48 @@
+{
+  "impact.gather": {
+    "subtitle": "subtitles.examplemod.impact.gather",
+    "sounds": [
+      "examplemod:impact/gather1",
+      "examplemod:impact/gather2"
+    ]
+  },
+  "impact.swing": {
+    "subtitle": "subtitles.examplemod.impact.swing",
+    "sounds": [
+      "examplemod:impact/swing1",
+      "examplemod:impact/swing2",
+      "examplemod:impact/swing3"
+    ]
+  },
+  "impact.crack": {
+    "subtitle": "subtitles.examplemod.impact.crack",
+    "sounds": [
+      "examplemod:impact/crack1",
+      "examplemod:impact/crack2",
+      "examplemod:impact/crack3"
+    ]
+  },
+  "impact.body": {
+    "subtitle": "subtitles.examplemod.impact.body",
+    "sounds": [
+      "examplemod:impact/body1",
+      "examplemod:impact/body2",
+      "examplemod:impact/body3"
+    ]
+  },
+  "impact.ring": {
+    "subtitle": "subtitles.examplemod.impact.ring",
+    "sounds": [
+      "examplemod:impact/ring1",
+      "examplemod:impact/ring2"
+    ]
+  },
+  "impact.debris": {
+    "subtitle": "subtitles.examplemod.impact.debris",
+    "sounds": [
+      "examplemod:impact/debris1",
+      "examplemod:impact/debris2",
+      "examplemod:impact/debris3"
+    ]
+  }
+}

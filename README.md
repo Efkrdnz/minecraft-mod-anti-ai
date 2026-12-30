@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  30 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
+  31 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
@@ -28,7 +28,7 @@ vanilla-style wording.
 
 ## See the difference
 
-Every image below, except the heavy hit from the running game, is a mockup drawn from the skill's own assets: left or top is
+Every image below, except the impact frame from the running game, is a mockup drawn from the skill's own assets: left or top is
 what AI usually makes, right or bottom is the same thing with the skill.
 
 ### 12 art styles, one kit
@@ -75,7 +75,7 @@ A few hand-drawn, frame-animated sprites instead of a 360-particle ring or a smo
 
 <img src="skills/minecraft-shader-vfx/preview/before_after.gif" alt="Shaders for abilities: before and after" width="100%">
 
-Pixelated, uneven, few colours, stepped in ticks: 48 core shaders for slashes, beams, shields, rifts, domains, screens, mobs and items, each with a drawn fallback for shader packs. Skill: [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) · [still](skills/minecraft-shader-vfx/preview/before_after.png) · [all of them](skills/minecraft-shader-vfx/preview/all_shaders.png)
+Pixelated, uneven, few colours, stepped in ticks: 46 core shaders for slashes, beams, shields, rifts, domains, screens, mobs and items, each with a drawn fallback for shader packs. Skill: [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) · [still](skills/minecraft-shader-vfx/preview/before_after.png) · [all of them](skills/minecraft-shader-vfx/preview/all_shaders.png)
 
 <p>
   <img src="skills/minecraft-shader-vfx/preview/scene_slash.gif" alt="slash" width="32%">
@@ -84,12 +84,15 @@ Pixelated, uneven, few colours, stepped in ticks: 48 core shaders for slashes, b
 </p>
 <img src="skills/minecraft-shader-vfx/preview/zone_effects.gif" alt="shield, aura, rift, void pool, danger zone, domain" width="100%">
 
-<img src="skills/minecraft-shader-vfx/preview/heavy_hit.png" alt="A heavy hit in the running game: wind-up, two impact pages, hit-stop, release" width="100%">
-
-The last picture is from the running game: a heavy hit, made of wind-up, freeze frame, hit-stop, shake, follow-through and layered sound on one
-clock ([how](skills/minecraft-game-feel/references/heavy-hit.md)). The others are drawn outside the game, in a small test scene. The effects of this and the next two skills also ran in the real game on
+These pictures are drawn outside the game, in a small test scene. The effects of this skill, the slashes and the quads also ran in the real game on
 29 December 2026, in a test mod for NeoForge 1.21.1 and Forge 1.20.1. Not tried yet: Fabric, shader packs (Iris, Oculus), a real
 graphics card (the test used a software renderer) and multiplayer.
+
+#### Impact frame
+
+<img src="skills/minecraft-impact-frame/preview/impact_frame.png" alt="An impact frame in the running game: wind-up, dark page, light page, hit-stop, release" width="100%">
+
+From the running game. Wind-up, silence, freeze frame with two contrast pages, hit-stop, shake, follow-through and layered sound on one clock. One script puts it into a Forge 1.20.1 or NeoForge 1.21.1 mod, one file holds every number. Ask for "an impact frame on my sword's crits", then for "harder", "red" or "no flash". Skill: [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md)
 
 #### Weapon slashes
 
@@ -251,7 +254,7 @@ descriptions, so it can miss a skill that fits. Do one of these:
   omit_skill_descriptions = false
   ```
 
-Checked on 29 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 30
+Checked on 29 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 31
 skills from these folders.
 
 Sources: [Codex skills](https://learn.chatgpt.com/docs/build-skills),
@@ -283,6 +286,7 @@ mod's look). The rest load by themselves when the work matches.
 | [`minecraft-client-vfx`](skills/minecraft-client-vfx/SKILL.md) | Effects drawn in the world by code: quads, billboards, trails, beams, decals, effect manager, packets, performance, libraries. Java for Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1. | [preview](skills/minecraft-client-vfx/preview/before_after.png), [gif](skills/minecraft-client-vfx/preview/ground_slam.gif) |
 | [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) | Pixelated, uneven core shaders for attacks, zones, screens, mobs, items and icons, with fallback sheets, a preview tool and a style lint. | [preview](skills/minecraft-shader-vfx/preview/before_after.png), [gif](skills/minecraft-shader-vfx/preview/before_after.gif) |
 | [`minecraft-slash-vfx`](skills/minecraft-slash-vfx/SKILL.md) | Weapon slashes, combos, crits and claws in layers: sweep, erosion, hot edge, wind, sparks, impact line, with the server hit test. | [gif](skills/minecraft-slash-vfx/preview/slash.gif), [layers](skills/minecraft-slash-vfx/preview/layers.png) |
+| [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md) | Impact frame for a heavy hit, crit or finisher, ready to install in Forge 1.20.1 and NeoForge 1.21.1, tuned in one file. | [picture](skills/minecraft-impact-frame/preview/impact_frame.png) |
 | [`minecraft-vfx-style-kits`](skills/minecraft-vfx-style-kits/SKILL.md) | Finished effects per style, element (fire, ice, lightning, void, holy, blood) and anime ability, with particle sheets. | [preview](skills/minecraft-vfx-style-kits/examples/before-after.png) |
 | [`minecraft-game-feel`](skills/minecraft-game-feel/SKILL.md) | Wind-up, hit-stop, knockback, camera shake and FOV, player animations, cooldown feel. | [preview](skills/minecraft-game-feel/preview/slam_before_after_keyframes.png), [gif](skills/minecraft-game-feel/preview/slam_before_after.gif) |
 | [`minecraft-sound-design`](skills/minecraft-sound-design/SKILL.md) | sounds.json, ability, block, mob and UI sounds, subtitles, layering vanilla sounds. | [preview](skills/minecraft-sound-design/preview/compare.png), [listen](skills/minecraft-sound-design/preview/listen/) |

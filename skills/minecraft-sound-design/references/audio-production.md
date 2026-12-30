@@ -69,7 +69,7 @@ A gap of 2 or 3 ticks before the contact makes the same hit sound louder. Two wa
    there again afterwards. Never pass 0: that stops every sound for good.
 
 For the second way, turn it back up on every way out: contact, a miss, pause, logout, another world. Only for the attacker, only when
-something stands in the way, and only for the heaviest hit. Code: `HeavyClock` in `minecraft-game-feel`. Heard in a recording of the
+something stands in the way, and only for the heaviest hit. Code: `ImpactSounds` in `minecraft-impact-frame`. Heard in a recording of the
 running game, both loaders.
 
 ### Foley you can record with a phone

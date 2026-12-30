@@ -46,7 +46,7 @@ Targets: Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1. Later versions need chang
 | The main swing of a weapon, a combo, a crit, a claw | the skill `minecraft-slash-vfx` | `slash_stroke`, `slash_wind`, there |
 | Small one-quad slash, draw-cut, projectile and trail, beam, lightning, dash, impact, ground slam | `references/attack.md`, then the `attack-` file | `slash_arc`, `cut_line`, `orb_core`, `trail`, `beam`, `bolt`, `dash_streaks`, `afterimage`, `impact_burst`, `ground_crack`, `slam_wave` |
 | Shield, aura, rift, void pool, magic circle, danger zone, domain, charge-up, summon | `references/zone.md`, then the `zone-` file | `ward_plate`, `ward_dome`, `aura_flame`, `void_rift`, `void_pool`, `ground_sigil`, `zone_rim`, `zone_wall`, `domain_shell`, `domain_sky`, `domain_floor`, `charge_core`, `summon_curtain` |
-| Shockwave, impact frame, the pages of a heavy hit, palette shift, frost edge, low resolution, bent space | `references/screen.md` | `screen_shockwave`, `screen_impact`, `screen_contrast`, `screen_blow`, `screen_palette`, `screen_edge`, `screen_lowres`, `world_ripple`, `world_rift` |
+| Shockwave, small impact accent, palette shift, frost edge, low resolution, bent space | `references/screen.md` | `screen_shockwave`, `screen_impact`, `screen_palette`, `screen_edge`, `screen_lowres`, `world_ripple`, `world_rift` |
 | Mob dissolve, hit flash, frost, burning, shadow takeover, item shine, charged blade, glowing block, cooldown icon | `references/model.md` | `entity_dissolve`, `entity_flash`, `entity_frost`, `entity_burn`, `entity_shadow`, `item_glint`, `item_charge`, `block_veins`, `gui_cooldown` |
 | A small first example | `references/pipeline.md` | `scar` |
 | Your own shape from building blocks | `references/uneven.md` | `broken_ring`, `ragged_burst`, `leaning_orb`, `shard_scatter`, `mask_erosion` |
@@ -125,7 +125,6 @@ A pass means nothing obvious is wrong. It does not mean the effect is good: look
 
 **Ran in the real game on 2026-12-29:** a test mod made of this skill and its two sisters was built and started on NeoForge 21.1.269 (1.21.1) and
 Forge 47.4.0 (1.20.1). All core programs loaded, and every effect was drawn, once with its shader and once with its baked sheet.
-On 2026-12-30 the heavy hit (`screen_contrast`, `screen_blow`, `HeavyScreen`) was filmed there on both loaders.
 
 **Not tried:** the post chain and GeckoLib classes, Fabric, a shader pack (Iris, Oculus), a real graphics card (it ran on a software renderer), two players or a dedicated
 server, night, uneven ground, frame time. Say that to the user when you use it. Sources and the open list:
@@ -137,5 +136,6 @@ server, night, uneven ground, frame time. Say that to the user when you use it. 
 - `minecraft-client-vfx`: the effect manager, quads, packets and performance this skill builds on.
 - `minecraft-ability-vfx`: the rules, and drawn sprite effects, which are still the first choice.
 - `minecraft-vfx-style-kits`: shapes, ramps and beats per style and element.
-- `minecraft-game-feel`: wind-up, hit-stop and shake for the same attack, and the clock of a heavy hit.
+- `minecraft-impact-frame`: the impact frame of a heavy hit, ready to install. Use it for "add an impact frame", not `screen_impact`.
+- `minecraft-game-feel`: wind-up, hit-stop and shake for the same attack.
 - `minecraft-pixel-art`: drawing the masks and ramps.

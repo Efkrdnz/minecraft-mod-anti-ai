@@ -89,7 +89,7 @@ Seen in the running game on 2026-12-30, NeoForge 21.1.269 and Forge 47.4.0, soft
 | # | Fact | Used in |
 |---|---|---|
 | S8 | The depth buffer is empty at `RenderGuiEvent.Pre`, the hand is not in it either | minecraft-shader-vfx/references/screen-scene-copy.md |
-| S9 | `ParticleTypes.BLOCK` ignores the speed it is given; `setParticleSpeed` on the created particle works | minecraft-game-feel/references/heavy-hit.md |
+| S9 | `ParticleTypes.BLOCK` ignores the speed it is given; `setParticleSpeed` on the created particle works | minecraft-impact-frame/references/how-it-works.md |
 | S10 | `updateSourceVolume(MASTER, ...)` turns everything down for some ticks and back, without touching the options | minecraft-sound-design/references/audio-production.md |
 
 ## Still unconfirmed (verify notes kept)

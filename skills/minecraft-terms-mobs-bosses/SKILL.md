@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-mobs-bosses
-description: "Mob and boss vocabulary for Minecraft mods: telegraph, punish window, phases, adds, leash, attack tokens, goals or brain, spawn rules, silhouette. Use to prompt, plan or review a mob's design, AI, attacks or boss fight with exact tick and block values."
+description: "Mob and boss vocabulary for Minecraft mods: telegraph, punish window, phases, adds, leash, attack tokens, goals or brain, spawn rules, silhouette. Use to prompt, plan or review a mob's design, AI, attacks or boss fight."
 ---
 
 # Mob and boss terms
