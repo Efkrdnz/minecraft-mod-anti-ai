@@ -84,6 +84,14 @@ Read in the public sources of the loaders, Iris and Oculus. None of it was run i
 | S6 | `RegisterShadersEvent` (Forge, NeoForge) and `CoreShaderRegistrationCallback` (Fabric) register core shaders and run again on reload | minecraft-shader-vfx/references/pipeline.md | same repositories |
 | S7 | Photon 2 is CC BY-NC-SA 4.0 with extra terms, Photon 1 is GPL-3.0 | minecraft-client-vfx/references/libraries.md | `LICENSE` in https://github.com/Low-Drag-MC/Photon, branches 1.21 and 1.20.1 |
 
+Seen in the running game on 2026-12-30, NeoForge 21.1.269 and Forge 47.4.0, software renderer:
+
+| # | Fact | Used in |
+|---|---|---|
+| S8 | The depth buffer is empty at `RenderGuiEvent.Pre`, the hand is not in it either | minecraft-shader-vfx/references/screen-scene-copy.md |
+| S9 | `ParticleTypes.BLOCK` ignores the speed it is given; `setParticleSpeed` on the created particle works | minecraft-game-feel/references/heavy-hit.md |
+| S10 | `updateSourceVolume(MASTER, ...)` turns everything down for some ticks and back, without touching the options | minecraft-sound-design/references/audio-production.md |
+
 ## Still unconfirmed (verify notes kept)
 
 - **U1. Armor model inflation 1.0 (outer, layer_1) / 0.5 (inner, layer_2).** mappings.dev shows

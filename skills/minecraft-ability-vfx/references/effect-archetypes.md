@@ -56,7 +56,7 @@ entity or client render from synced data.
   `ground_crack` 32x32, 3 frames (fresh, dusty, faint).
 - **Spawn**: 1 ring (flat, scale 2-4 blocks), 1 crack decal, 10-14
   `new BlockParticleOption(ParticleTypes.BLOCK, groundState)` (`count 12, spread
-  1.2/0.1/1.2, speed 0.15`), 2-3 dust/smoke puffs at t4.
+  1.2/0.1/1.2`; block particles ignore the speed, see `../minecraft-game-feel/references/heavy-hit.md`), 2-3 dust/smoke puffs at t4.
 - **Render**: flat particle for the ring (cosmetic), decal entity or flat particle
   with long lifetime for the crack. See "Flat ground decal" below.
 - **Sound**: `GENERIC_EXPLODE` (Holder in 1.21, v 0.5, p 0.6) + `ANVIL_LAND`

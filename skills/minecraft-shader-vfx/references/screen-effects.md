@@ -109,9 +109,12 @@ screen is the most typical AI choice here and also the one with the highest flas
 | `Clear` | 40: no wedges near the hit |
 | Life | 2 ticks, once, then cut back to the normal picture |
 
+**An accent for a good hit, not for the heaviest one.** In the game it was too weak for that: `references/screen-heavy-hit.md`.
+
 - **Reads as:** a drawn panel: three tones, ink lines at strong edges, some wedges pointing at the hit.
 - **Asymmetry:** 67 uneven wedges, about a quarter of them drawn, own start distance, some ink, some paper.
-- **Timing:** hit on tick 0, impact frame on ticks 1 and 2, then `screen_shockwave` or nothing. Together
+- **Lines:** ink where the brightness jumps by more than 0.16. Lower than that and every texel edge of the grass gets a line.
+- **Timing:** hit on tick 0, impact frame on ticks 1 and 2 (it stands for 2 ticks and up to one more, never less), then `screen_shockwave` or nothing. Together
   with hit-stop (`minecraft-game-feel`) it replaces a flash.
 - **Limits:** once per second at most, only for the caster and the target, off with "Hide Lightning Flashes".
 - **Without shader:** skip it and hold the hero sprite of the hit 2 ticks longer.

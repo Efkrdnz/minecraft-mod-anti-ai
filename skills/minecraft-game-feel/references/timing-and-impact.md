@@ -41,7 +41,7 @@ tiny, because the world keeps running for everyone else.
 | normal attack, slash, beam pulse | 0 (a held impact sprite frame is enough) |
 | crit, finisher, parry success | 1-2 |
 | ground slam, heavy charged hit | 2-3 |
-| anything | never > 3 |
+| anything | never > 3 seen live |
 
 How (details in `../minecraft-ability-vfx/references/motion-and-timing.md`):
 - **Server**: store the knockback vector, zero the target's motion now, apply it
@@ -50,6 +50,9 @@ How (details in `../minecraft-ability-vfx/references/motion-and-timing.md`):
   animation layer for N ticks (PlayerAnimator `SpeedModifier` at 0, or hold the
   current GeckoLib keyframe), hold the impact sprite's first frame for N ticks.
 - **Victim's client**: nothing special; the vanilla hurt flash already plays.
+
+Hit-stop holds the fighters, a freeze frame holds the picture, a speed ramp bends the time of the swing.
+All three, and all the rest, in one order: `heavy-hit.md`.
 
 ## 3. Knockback
 
@@ -94,6 +97,7 @@ Scale every nudge by `options.screenEffectScale().get()` and FOV by
 `getFovEffectScale()`), plus a mod config toggle. At 0, nothing moves.
 Vanilla's own hurt tilt (`GameRenderer#bobHurt`, Yarn `tiltViewWhenHurt`) already
 plays when the player is damaged; don't add a second shake on top for being hit.
+Larger values, for the heaviest hit only: `heavy-hit.md`.
 
 Hooks: Forge 1.20.1 / NeoForge 1.21.1 `ViewportEvent.ComputeCameraAngles` and
 `ComputeFovModifierEvent`; Fabric 1.21.1 a mixin into `Camera#setup` (Yarn

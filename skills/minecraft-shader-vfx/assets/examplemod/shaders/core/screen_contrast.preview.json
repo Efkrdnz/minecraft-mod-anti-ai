@@ -1,0 +1,10 @@
+{
+  "ticks": 3,
+  "uniforms": {
+    "Light": "step(1.5, t)",
+    "Zoom": "1 + 0.07 * step(1.5, t)",
+    "Clear": "38 - 12 * step(1.5, t)",
+    "Seed": "seed"
+  },
+  "still_tick": 0
+}

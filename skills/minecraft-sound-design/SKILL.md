@@ -98,7 +98,7 @@ honest placeholder. Say so to the user.
 |---|---|
 | `references/sounds-json.md` | Every `sounds.json` field, paths, subtitles, categories, playing sounds correctly |
 | `references/loader-registration.md` | SoundEvent, SoundType and music disc code for Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1 |
-| `references/audio-production.md` | Format, mono, loudness, envelope, EQ, layering, simple synthesis, ffmpeg recipes |
+| `references/audio-production.md` | Format, mono, loudness, envelope, EQ, layering, silence before a big hit, simple synthesis, ffmpeg recipes |
 | `references/style-sound-kits.md` | Ability sound kits for vanilla-faithful, rustic, arcane/runic, tech/industrial, nature/organic, dark/eldritch |
 | `references/ui-ambient-music.md` | UI clicks, block ambience, ambient loops, biome ambience, music discs, background music |
 | `references/licensing.md` | Where to get sounds you may ship, what to avoid, how to credit |

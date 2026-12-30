@@ -1,6 +1,6 @@
 # All terms
 
-779 terms in 10 areas, with a short meaning. The link opens the file with the
+781 terms in 10 areas, with a short meaning. The link opens the file with the
 full entry: what the term changes, a ready prompt line with numbers, the
 Minecraft side per loader, and when the term makes things worse.
 
@@ -11,7 +11,7 @@ Made by `tools/make_term_index.py` from the skills. Edit the entries, not this f
 - [Animation](#animation) (75)
 - [Models, light and rendering](#models-light-and-rendering) (71)
 - [GUI and HUD](#gui-and-hud) (67)
-- [Combat and game feel](#combat-and-game-feel) (71)
+- [Combat and game feel](#combat-and-game-feel) (73)
 - [Sound](#sound) (80)
 - [World generation and building](#world-generation-and-building) (106)
 - [Mobs and bosses](#mobs-and-bosses) (78)
@@ -446,6 +446,7 @@ Skill: [`minecraft-terms-combat-feel`](../skills/minecraft-terms-combat-feel/SKI
 | [Parry window](../skills/minecraft-terms-combat-feel/references/defense.md) | The few ticks in which a block turns into a parry. |
 | [Guard break](../skills/minecraft-terms-combat-feel/references/defense.md) | An attack or limit that beats blocking. |
 | [Hit-stop (hit pause, hitlag)](../skills/minecraft-terms-combat-feel/references/impact.md) | Attacker and target freeze for a moment when a strong hit lands. |
+| [Freeze frame (impact frame)](../skills/minecraft-terms-combat-feel/references/impact.md) | The picture on the attacker's screen stands still for a moment, often as a drawing in two tones. |
 | [Hit shake (damage vibration)](../skills/minecraft-terms-combat-feel/references/impact.md) | During hit-stop the target's model vibrates while its hurtbox stays put. |
 | [Hit reaction (flinch)](../skills/minecraft-terms-combat-feel/references/impact.md) | The target visibly changes pose because it was hit. |
 | [Hitstun](../skills/minecraft-terms-combat-feel/references/impact.md) | The time a target cannot act after being hit. |
@@ -486,6 +487,7 @@ Skill: [`minecraft-terms-combat-feel`](../skills/minecraft-terms-combat-feel/SKI
 | [Interpolation delay](../skills/minecraft-terms-combat-feel/references/netcode.md) | Other entities are drawn slightly in the past so they move smoothly. |
 | [Broadcast to trackers](../skills/minecraft-terms-combat-feel/references/netcode.md) | Sending an effect to every player who can see the entity. |
 | [Startup, active, recovery](../skills/minecraft-terms-combat-feel/references/timing.md) | The three parts of any attack: before it can hit, while it can hit, and after, when the attacker still cannot act. |
+| [Speed ramp (time remapping)](../skills/minecraft-terms-combat-feel/references/timing.md) | The swing does not run at one speed. |
 | [Telegraph (tell)](../skills/minecraft-terms-combat-feel/references/timing.md) | A clear signal that a specific attack is coming, and what kind. |
 | [Commitment](../skills/minecraft-terms-combat-feel/references/timing.md) | Once you start, you accept the risk until it ends. |
 | [Animation lock](../skills/minecraft-terms-combat-feel/references/timing.md) | The time a playing animation blocks other actions. |

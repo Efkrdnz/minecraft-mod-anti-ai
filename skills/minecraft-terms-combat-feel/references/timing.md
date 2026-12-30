@@ -4,7 +4,7 @@ Ticks are 50 ms. Fighting-game frame numbers divide by 3.
 Tags: `general` = game design word used everywhere, `minecraft` = vanilla or modding word.
 
 ## Contents
-Startup, active, recovery · Telegraph · Reaction window · Commitment · Animation lock ·
+Startup, active, recovery · Speed ramp · Telegraph · Reaction window · Commitment · Animation lock ·
 Cancel window · Hit confirm · Whiff and whiff punish · Combo string · Finisher ·
 Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
 
@@ -19,6 +19,15 @@ Delayed attack · Attack strength scale · Upswing · Cooldown vs recovery
   `minecraft-game-feel`. Epic Fight's `AttackAnimation` names the same phases `antic`,
   `preDelay`, `contact` and `recovery`, in seconds.
 - **Overuse:** On tiny utility actions (toggle a light, open a menu). Those should be instant.
+
+### Speed ramp (time remapping)
+`general`
+- **Meaning:** The swing does not run at one speed. It creeps, snaps, and creeps again.
+- **Changes:** The strike looks fast because what comes before it is slow. No clock is changed.
+- **Prompt:** `Speed ramp on the heavy swing: the wind-up covers most of its way in the first 2 of 6 ticks, then creeps. The cut hangs for a moment and covers the second half of its way in less than a tick.`
+- **In Minecraft:** A curve on the pose: `1 - (1 - x)^2.6` for the wind-up, `x^1.7` for the cut. The server's ticks and
+  the damage tick stay where they are. `/tick rate` slows everybody down, that is not this.
+- **Overuse:** On quick light attacks there are too few ticks to see it.
 
 ### Telegraph (tell)
 `general`

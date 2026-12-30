@@ -66,6 +66,7 @@ only rendering can (with partial ticks).
 | They say | Terms to use | Read |
 |---|---|---|
 | "It feels weak" | hit-stop, hit reaction, transient and tail, feedback hierarchy | `references/impact.md` |
+| "The finisher is still too weak" | freeze frame, speed ramp, all parts on one clock | `../minecraft-game-feel/references/heavy-hit.md` |
 | "Floaty" | knockback curve, launch angle, hang time, fast fall | `references/impact.md`, `references/movement.md` |
 | "Spammy" | recovery, commitment, whiff, attack strength scale | `references/timing.md` |
 | "Clunky, stuck" | cancel window, input buffer, animation lock | `references/timing.md`, `references/input.md` |
@@ -117,8 +118,8 @@ More pairs, with the reason for every term: `references/prompts.md`.
 
 ## References
 
-- `references/timing.md`: startup, active, recovery, telegraph, cancels, combos, whiff.
-- `references/impact.md`: hit-stop, reactions, knockback, launchers, sound layers, juice.
+- `references/timing.md`: startup, active, recovery, speed ramp, telegraph, cancels, combos, whiff.
+- `references/impact.md`: hit-stop, freeze frame, reactions, knockback, launchers, sound layers, juice.
 - `references/camera.md`: trauma, kick, recoil, FOV, falloff, comfort.
 - `references/input.md`: buffering, hold and release, charge, response time, aim help.
 - `references/defense.md`: hitbox, reach, i-frames, hurt immunity, poise, parry, time to kill.

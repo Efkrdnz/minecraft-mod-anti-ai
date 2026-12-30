@@ -1,0 +1,74 @@
+#version 150
+
+#moj_import <examplemod:drawn_shape.glsl>
+
+// What a heavy hit does to the finished picture, in one pass: a shock ring that bends it, streaks away from the hit, and
+// red and blue pulled apart along the blow. Everything moves by whole big pixels. Each part is off at 0.
+
+uniform sampler2D SceneSampler;
+uniform float PixelSize;
+uniform vec2 Center;              // the hit, 0..1
+uniform vec2 Way;                 // the blade's way on the screen, length 1
+uniform float Seed;
+uniform float Clear;              // big pixels around the hit that stay sharp
+uniform float Blur;               // big pixels a streak is long at the edge of the screen
+uniform float Split;              // big pixels between red and blue at the edge of the screen
+uniform float Radius;             // shock ring, big pixels
+uniform float Width;
+uniform float Push;
+
+in vec2 texCoord;
+out vec4 fragColor;
+
+vec3 pick(vec2 at, ivec2 size) {
+    return texelFetch(SceneSampler, clamp(ivec2(floor(at)), ivec2(0), size - 1), 0).rgb;
+}
+
+void main() {
+    ivec2 size = textureSize(SceneSampler, 0);
+    vec2 frag = texCoord * vec2(size), hit = Center * vec2(size) / PixelSize;
+    vec2 cell = floor(frag / PixelSize);
+    vec2 p = cell + 0.5 - hit;
+    float d = length(p), turn = asy_turn(p);
+    uint seed = uint(Seed);
+    float edge = 0.5 * float(size.x) / PixelSize;
+
+    // ---- shock ring: pieces of unequal reach, thicker along the blow
+    vec2 at = frag;
+    float shade = 1.0;
+    if (Push > 0.0) {
+        vec2 tile = (floor(cell / 3.0) + 0.5) * 3.0 - hit;
+        int k = int(asy_sector(asy_turn(tile), 17, 0.8, seed).x);
+        float lean = mix(0.8, 1.25, abs(dot(normalize(tile), Way)));
+        float behind = Radius * mix(0.82, 1.12, asy_rand(k, seed + 1u)) * lean - length(tile);
+        float w = Width * mix(0.7, 1.3, asy_rand(k, seed + 2u));
+        if (behind > 0.0 && behind < w && asy_rand(k, seed + 3u) > 0.09) {
+            float f = behind / w;
+            float push = f < 0.35 ? Push : Push * 0.5 * (1.0 - f);
+            at -= floor(normalize(tile) * push + 0.5) * PixelSize;
+            shade = f < 0.12 ? 1.3 : (f < 0.35 ? 1.1 : 0.86);
+        }
+    }
+
+    // ---- streaks: every wedge has its own length, so the edge of the blur is torn and not a circle
+    float reach = clamp((d - Clear) / max(edge - Clear, 1.0), 0.0, 1.0);
+    int s = int(asy_sector(turn, 47, 0.8, seed + 9u).x);
+    float blur = floor(Blur * reach * mix(0.45, 1.4, asy_rand(s, seed + 10u)) + 0.5);
+    float split = floor(Split * mix(0.35, 1.0, reach) + 0.5);
+    vec2 out1 = d > 0.0 ? p / d : vec2(0.0);
+    vec2 apart = floor(normalize(out1 * 0.6 * reach + Way * 0.7 + 1e-4) * split + 0.5) * PixelSize;
+    if (blur >= 1.0) at = (floor(at / PixelSize) + 0.5) * PixelSize;     // streaks are drawn in big pixels
+
+    vec3 sum = vec3(0.0);
+    float weight = 0.0;
+    int n = blur >= 1.0 ? 8 : 1;
+    for (int i = 0; i < n; i++) {
+        vec2 q = at - floor(out1 * blur * float(i) / 7.0 + 0.5) * PixelSize;
+        float w = 1.0 - 0.07 * float(i);
+        sum += w * vec3(pick(q - apart, size).r, pick(q, size).g, pick(q + apart, size).b);
+        weight += w;
+    }
+    vec3 c = sum / weight * shade;
+    if (blur >= 1.0) c = floor(c * 28.0 + 0.5) / 28.0;
+    fragColor = vec4(min(c, 1.0), 1.0);
+}

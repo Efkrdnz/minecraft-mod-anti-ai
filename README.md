@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  30 skills · 779 modding terms with ready prompt lines · 12 drawn art styles<br>
+  30 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
@@ -28,7 +28,7 @@ vanilla-style wording.
 
 ## See the difference
 
-Every image below is a mockup drawn from the skill's own assets: left or top is
+Every image below, except the heavy hit from the running game, is a mockup drawn from the skill's own assets: left or top is
 what AI usually makes, right or bottom is the same thing with the skill.
 
 ### 12 art styles, one kit
@@ -75,7 +75,7 @@ A few hand-drawn, frame-animated sprites instead of a 360-particle ring or a smo
 
 <img src="skills/minecraft-shader-vfx/preview/before_after.gif" alt="Shaders for abilities: before and after" width="100%">
 
-Pixelated, uneven, few colours, stepped in ticks: 46 core shaders for slashes, beams, shields, rifts, domains, screens, mobs and items, each with a drawn fallback for shader packs. Skill: [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) · [still](skills/minecraft-shader-vfx/preview/before_after.png) · [all of them](skills/minecraft-shader-vfx/preview/all_shaders.png)
+Pixelated, uneven, few colours, stepped in ticks: 48 core shaders for slashes, beams, shields, rifts, domains, screens, mobs and items, each with a drawn fallback for shader packs. Skill: [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) · [still](skills/minecraft-shader-vfx/preview/before_after.png) · [all of them](skills/minecraft-shader-vfx/preview/all_shaders.png)
 
 <p>
   <img src="skills/minecraft-shader-vfx/preview/scene_slash.gif" alt="slash" width="32%">
@@ -84,7 +84,10 @@ Pixelated, uneven, few colours, stepped in ticks: 46 core shaders for slashes, b
 </p>
 <img src="skills/minecraft-shader-vfx/preview/zone_effects.gif" alt="shield, aura, rift, void pool, danger zone, domain" width="100%">
 
-These pictures are drawn outside the game, in a small test scene. The effects of this and the next two skills also ran in the real game on
+<img src="skills/minecraft-shader-vfx/preview/heavy_hit.png" alt="A heavy hit in the running game: wind-up, two impact pages, hit-stop, release" width="100%">
+
+The last picture is from the running game: a heavy hit, made of wind-up, freeze frame, hit-stop, shake, follow-through and layered sound on one
+clock ([how](skills/minecraft-game-feel/references/heavy-hit.md)). The others are drawn outside the game, in a small test scene. The effects of this and the next two skills also ran in the real game on
 29 December 2026, in a test mod for NeoForge 1.21.1 and Forge 1.20.1. Not tried yet: Fabric, shader packs (Iris, Oculus), a real
 graphics card (the test used a software renderer) and multiplayer.
 
@@ -184,7 +187,7 @@ same thing. The word a professional would use, with a number behind it, gives a 
 Every entry has the meaning, what changes on screen, a prompt line to paste, the real class
 or JSON field per loader, and when the term makes things worse.
 Start with [the 50 terms that change the most](skills/minecraft-anti-ai-style/references/top-terms.md)
-or look through [all 779 terms](docs/TERMS.md). You can paste the lines into any AI, or
+or look through [all 781 terms](docs/TERMS.md). You can paste the lines into any AI, or
 let the skills rewrite your request for you.
 
 ## Install

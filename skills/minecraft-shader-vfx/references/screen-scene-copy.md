@@ -12,8 +12,8 @@ The full code is in `java/`. This file says why it is written that way.
 
 - **Fabric has no HUD event that fires early enough.** In 1.21.1 `HudRenderCallback` fires at the end of
   the HUD, so a full-screen pass there also bends the hotbar.
-- **F1.** `RenderGuiEvent.Pre` belongs to the HUD. On 1.20.1 the HUD may not be rendered at all while it
-  is hidden, and the effect disappears with it (verify). The mixin does not have this problem.
+- **F1.** `RenderGuiEvent.Pre` belongs to the HUD. On NeoForge 1.21.1 it still fires with the HUD hidden (seen in the game). On Forge
+  1.20.1 it may not, and the effect disappears with the HUD (verify). The mixin does not have this problem.
 - **Forge 1.20.1 trap.** At `AFTER_LEVEL` Forge passes the pose stack that was used to build the
   *projection*, not the camera pose. `getPoseStack()` from there puts quads in the wrong place. Remember
   the pose from `AFTER_WEATHER` and use it at `AFTER_LEVEL` (`java/forge-1.20.1/VfxShaderEvents.java`).
@@ -38,8 +38,9 @@ its own textures at every draw.
 
 `copy.copyDepthFrom(main)` is vanilla. Three things to know:
 
-1. **Do it before the hand.** The game clears depth right before it draws the hand. A depth read in the
-   screen stage returns 1.0 everywhere except on the hand.
+1. **Do it before the hand.** The game clears depth right before it draws the hand, and once more before the HUD. So at
+   `RenderGuiEvent.Pre` the depth is empty, without the hand too. Only right after the hand, where the Fabric mixin sits, does it hold
+   the hand and nothing else. To know what is hand, copy it there: `references/screen-heavy-hit.md`.
 2. **Formats must be equal.** On Forge and NeoForge another mod can call `enableStencil()` on the main
    target, which changes its depth format. Then the copy needs `enableStencil()` too.
 3. **`copyDepthFrom` leaves no target bound.** Bind main again.

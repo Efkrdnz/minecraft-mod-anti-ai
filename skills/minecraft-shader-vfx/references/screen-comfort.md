@@ -11,7 +11,8 @@
 | Large stripes with strong contrast can also be a trigger | Xbox |
 
 House limit, stricter so that two mods together stay safe: **one full-screen brightness change per second**
-(20 ticks), one impact frame per finisher, no strobing between normal and inverted.
+(20 ticks), one impact frame per finisher, no strobing between normal and inverted. The two pages of a heavy hit go dark, light and
+back to normal in 3 ticks. That is one event and uses up the whole second.
 
 At 20 ticks per second a picture that alternates every 2 ticks flashes 5 times per second. Hold it.
 
@@ -29,7 +30,8 @@ At 20 ticks per second a picture that alternates every 2 ticks flashes 5 times p
 - Every offset is multiplied by the vanilla slider. With the slider at 0, `Push` is 0 and the shockwave only
   leaves a thin shade line. If even that is unwanted, skip the effect at 0.
 - No constant wobble. Vanilla nausea is the only effect that bends the view for long, and it has the slider.
-- Do not add camera shake, FOV change and screen distortion to the same event. Pick one.
+- Do not add camera shake, FOV change and screen distortion to the same event. Pick one. The exception is the heavy hit
+  (`references/screen-heavy-hit.md`): all three for 7 ticks, each on its vanilla slider, on one hit in many.
 
 ## Vanilla settings to respect
 

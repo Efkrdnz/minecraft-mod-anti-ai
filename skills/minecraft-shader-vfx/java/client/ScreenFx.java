@@ -46,12 +46,25 @@ public final class ScreenFx {
         final Setup setup;
         final Corners corners;
         int age;
+        boolean fresh = true;
 
         Active(String shader, int life, Setup setup, Corners corners) {
             this.shader = shader;
             this.life = life;
             this.setup = setup;
             this.corners = corners;
+        }
+
+        /**
+         * The first tick after the start does not count. A packet starts an effect somewhere between two ticks, and a 2-tick frame
+         * would otherwise stand for anything from 1 tick to 2. So it stands for its whole life and up to 1 tick more.
+         */
+        boolean over() {
+            if (fresh) {
+                fresh = false;
+                return false;
+            }
+            return ++age >= life;
         }
     }
 
@@ -98,8 +111,8 @@ public final class ScreenFx {
         WORLD.clear();
     }
 
-    /** True at most once per second, and never when the player turned flashes off. */
-    private static boolean mayFlash() {
+    /** True at most once per second, and never when the player turned flashes off. Ask it once per hit, also for HeavyScreen's pages. */
+    public static boolean mayFlash() {
         if (!flashes || Minecraft.getInstance().options.hideLightningFlash().get()) return false;
         if (clock - lastFlash < FLASH_GAP) return false;
         lastFlash = clock;
@@ -136,8 +149,8 @@ public final class ScreenFx {
         }
         if (Minecraft.getInstance().isPaused()) return;
         clock++;
-        SCREEN.values().removeIf(a -> ++a.age >= a.life);
-        WORLD.removeIf(a -> ++a.age >= a.life);
+        SCREEN.values().removeIf(Active::over);
+        WORLD.removeIf(Active::over);
     }
 
     // ------------------------------------------------------------------ drawing

@@ -59,6 +59,19 @@ throughout. In game they are 2-3 times louder than vanilla next to them.
 Layers share one pitch randomization. If a layer can't be named ("whoosh
 layer 3"), remove it.
 
+### Silence just before a big hit
+
+A gap of 2 or 3 ticks before the contact makes the same hit sound louder. Two ways:
+
+1. **Leave room.** The wind-up sound ends early and has a short tail. Works everywhere and needs no code. Try this first.
+2. **Turn the listener down.** `soundManager.updateSourceVolume(SoundSource.MASTER, own * 0.06F)`, and back to `own` at the contact.
+   `own` is `options.getSoundSourceVolume(SoundSource.MASTER)`; the option itself is never written. Sounds that play go on and are
+   there again afterwards. Never pass 0: that stops every sound for good.
+
+For the second way, turn it back up on every way out: contact, a miss, pause, logout, another world. Only for the attacker, only when
+something stands in the way, and only for the heaviest hit. Code: `HeavyClock` in `minecraft-game-feel`. Heard in a recording of the
+running game, both loaders.
+
 ### Foley you can record with a phone
 
 | Effect | Record |

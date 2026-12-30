@@ -97,7 +97,7 @@ touching the game clock:
 
 Never: `Thread.sleep`, changing tick rate (`/tick` / `TickRateManager` in 1.20.3+)
 for a hit, slowing the whole client, or freezing other players. Keep ≤ 3 ticks; more
-feels like lag in multiplayer.
+feels like lag in multiplayer. The heaviest hit of a fight has its own clock: `../minecraft-game-feel/references/heavy-hit.md`.
 
 ## Screen shake: limits
 

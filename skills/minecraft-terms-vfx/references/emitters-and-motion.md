@@ -120,7 +120,7 @@ a push, drag, gravity, done.
 - **Meaning:** The effect uses the block that was hit: dirt gives dirt, planks give splinters.
 - **What it changes:** One of the cheapest ways to look native. Replaces gray dust on every surface.
 - **Prompt line:** `On block hit, 8 block particles from the hit block's state, plus that block's own hit sound at 0.6 volume.`
-- **In Minecraft:** `new BlockParticleOption(ParticleTypes.BLOCK, state)` in all three loaders, and `state.getSoundType()` for the sound. `dust_pillar` exists from 1.20.5, so not on Forge 1.20.1.
+- **In Minecraft:** `new BlockParticleOption(ParticleTypes.BLOCK, state)` in all three loaders, and `state.getSoundType()` for the sound. `dust_pillar` exists from 1.20.5, so not on Forge 1.20.1. The speed you pass is ignored: to throw the chips, make them with `particleEngine.createParticle` and call `setParticleSpeed`.
 - **Overuse:** Skip it when the ability never touches the ground.
 
 ## Particle budget

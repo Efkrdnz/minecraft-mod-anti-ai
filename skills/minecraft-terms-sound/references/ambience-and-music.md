@@ -55,6 +55,7 @@ music fade-out, music disc.
   to 20 minutes, and says the silence between plays helped.
 - **Prompt line**: "No music in the arena until the first hit. 3 s of nothing after the boss dies."
 - **In Minecraft**: the pale garden does this: empty music list and `music_volume` 0.0 (1.21.4).
+  In a fight: 2 or 3 quiet ticks before a heavy hit, `../minecraft-sound-design/references/audio-production.md`.
 - **Overuse**: silence where the player needs feedback reads as a bug.
 
 ### Diegetic and non-diegetic sound

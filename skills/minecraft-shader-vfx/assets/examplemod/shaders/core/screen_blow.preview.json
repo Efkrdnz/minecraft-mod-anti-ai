@@ -1,0 +1,12 @@
+{
+  "ticks": 6,
+  "uniforms": {
+    "Blur": "max(3, 38 - 8 * floor(t))",
+    "Split": "max(1, 10 - 2 * floor(t))",
+    "Radius": "16 + 38 * floor(t) - 2 * floor(t) * floor(t)",
+    "Width": 36,
+    "Push": "max(5, 17 - 2 * floor(t))",
+    "Seed": "seed"
+  },
+  "still_tick": 1
+}

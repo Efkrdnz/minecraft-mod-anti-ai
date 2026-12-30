@@ -15,6 +15,7 @@ Read on 2026-12-29. Ideas and API facts only: shaders, textures and Java here ar
 | every method of `ZoneRecipes`, 8 seeds, 100 ticks, both draw paths, on stand-in classes | data bytes 0 to 255, sheet coordinates inside the sheet, no missing file |
 | a test mod put together by following the steps of the three VFX skills | found ten gaps, fixed on 2026-12-29 |
 | **that mod in the real game**, NeoForge 21.1.269 (1.21.1) and Forge 47.4.0 (1.20.1) | builds, also against a recompiled Minecraft. All core programs load. 52 entries drawn with shaders and again with the sheets. Three more faults found and fixed: fog in hand and GUI, charge core inside the body, black screen on Forge during screen effects |
+| the heavy hit in the same mod, 2026-12-30, both loaders | filmed from three sides with the sound the game played. `HeavyScreen`, `screen_contrast` and `screen_blow` here are that code with other names. `HeavyBlow` and `HeavyClock` in `minecraft-game-feel` are cut down from it and ran on stand-in classes only |
 | Java for Fabric | no syntax or type error between our own classes. Names looked up in Fabric sources and mappings. Not built, not run |
 
 The game ran on a software renderer (Mesa llvmpipe), in one flat world at noon, fancy graphics, GUI scale 2, one player.
@@ -33,7 +34,7 @@ Known exceptions: `domain_floor` reads as mirrored because it fills its square; 
 4. GeckoLib: a dissolve and one overlay on a Gecko mob.
 5. `UV1` on quads with Sodium or Embeddium.
 6. `PostChain.process` and the rest of `screen-post-chain.md`: names from general knowledge, never built.
-7. `RenderGuiEvent.Pre` with the HUD hidden.
+7. `RenderGuiEvent.Pre` with the HUD hidden on Forge 1.20.1. On NeoForge 1.21.1 the screen effects were still drawn with F1.
 8. Cover passes on mobs (same model drawn twice) on real cards. Vanilla does the same for its own layers.
 9. The Fabric mixins and the access lines: written from mappings, not loaded. `register` of `CoreShaderRegistrationCallback` throws `IOException`, read in
    the 1.21.1 source.
