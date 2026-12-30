@@ -60,6 +60,9 @@ asked for one, or draw the poses at the end of `ImpactSettings` anew.
 **3. Build, then try it.** A crit: hit a mob with that weapon while you fall. The rest: `/impactframe heavy` swings at what stands in front of you, for 1 damage, with
 cheats on. It ignores what starts the effect and knows nothing of your poison or counts. `TEST_COMMAND = false` before a release.
 
+**Nothing happens?** The hit did no damage: vanilla lets a target that was hurt within the last 10 ticks take none from an equal or weaker hit. Or it was no crit: fall, full attack
+charge, no sprint. Or another weapon than in `CRIT_WEAPONS`. Poison does nothing to zombies, husks, skeletons and other undead: try it on a pig, or use wither.
+
 ## Change it
 
 Everything is in `ImpactSettings.java`. The fields hold the values of `HEAVY`. `LIGHT`, `SMALL` and `FINISHER` are made from them (`power *= 1.4f`), so a change to a
@@ -81,6 +84,7 @@ changed before, go on from what stands there.
 | no blur, no colour fringes, no ring | `blur`, `colorSplit`, `shockwave` = false |
 | no zoom | `fovKick = false`, `zoomLight = 1` |
 | do not stop my player | `hitstop = false`, and `freeze = false` for the picture |
+| `LIGHT` flashes in the accent colour | its blade is coloured for one tick: `freeze = false` in `LIGHT` |
 | no push, more push | `knockback` 0, 1.5 |
 | quieter, louder | `volume` 0.6, far too loud 0.35, louder 1.3. Vanilla's hit and crit sounds play on top and are not in it |
 | another sound on it | in the strength that gets it: `soundRing` and `volumeRing` (metal, one tick later) to add a colour, `soundBody` and `volumeBody` to change the thud. Any id, `""` for none. An anvil: `"minecraft:block.anvil.land"`, 0.5 |
@@ -111,10 +115,12 @@ If a request fits no field, read `references/how-it-works.md` first, then change
 
 ## What was tried
 
-The clock, poses, shaders and numbers of `HEAVY` come from a test mod that was filmed in the real game on NeoForge 21.1.269 and Forge
-47.4.0, with a software renderer and one player. New in this kit and only run on stand-in classes so far: the start on vanilla crits, `ImpactFrame.swing` with its own
-hit test, `LIGHT`, `SMALL`, `FINISHER`, the left hand, the nod of vanilla mobs' heads, the coloured blade without pages, `onTargetsScreen`, the installer's result in the game. Never tried: a real graphics card, a shader pack, a dedicated
-server, two players, night.
+**Seen in the real game on 2026-12-30**, NeoForge 21.1.269 (1.21.1) and Forge 47.4.0 (1.20.1), in two small mods that the installer had set up: both compile and load the shaders.
+A vanilla crit with one weapon only, a kill, a right-click `swing` with its own damage and poison, every third hit, all four strengths, no pages under Hide Lightning
+Flashes, left-handed, the nod of a mob's head, and six settings changed one after the other. A dedicated server starts with it.
+
+**Not tried:** a real graphics card (it ran on a software renderer), a shader pack, a second player or anyone joined to a dedicated server, night, `onTargetsScreen`, a real MCreator workspace. One
+later change, a swing that lands together with the red of the hurt target and not up to a tick after it, was seen on Forge only. Tell the user what applies to them.
 
 **Fabric 1.21.1 has no ready wiring and nothing was tried there.** `kit/common` should fit; camera, FOV, hand and bodies need mixins: `references/how-it-works.md`.
 

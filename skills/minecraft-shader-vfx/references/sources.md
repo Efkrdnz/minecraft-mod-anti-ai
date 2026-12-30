@@ -15,7 +15,7 @@ Read on 2026-12-29. Ideas and API facts only: shaders, textures and Java here ar
 | every method of `ZoneRecipes`, 8 seeds, 100 ticks, both draw paths, on stand-in classes | data bytes 0 to 255, sheet coordinates inside the sheet, no missing file |
 | a test mod put together by following the steps of the three VFX skills | found ten gaps, fixed on 2026-12-29 |
 | **that mod in the real game**, NeoForge 21.1.269 (1.21.1) and Forge 47.4.0 (1.20.1) | builds, also against a recompiled Minecraft. All core programs load. 52 entries drawn with shaders and again with the sheets. Three more faults found and fixed: fog in hand and GUI, charge core inside the body, black screen on Forge during screen effects |
-| the heavy hit in the same mod, 2026-12-30, both loaders | filmed from three sides with the sound the game played. `minecraft-impact-frame` is made from that code. What is new in it ran on stand-in classes only |
+| the heavy hit in the same mod, 2026-12-30, both loaders | filmed from three sides with the sound the game played. `minecraft-impact-frame` is made from that code. That kit then ran in the game too: see its "What was tried" |
 | Java for Fabric | no syntax or type error between our own classes. Names looked up in Fabric sources and mappings. Not built, not run |
 
 The game ran on a software renderer (Mesa llvmpipe), in one flat world at noon, fancy graphics, GUI scale 2, one player.

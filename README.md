@@ -92,7 +92,7 @@ graphics card (the test used a software renderer) and multiplayer.
 
 <img src="skills/minecraft-impact-frame/preview/impact_frame.png" alt="An impact frame in the running game: wind-up, dark page, light page, hit-stop, release" width="100%">
 
-From the running game. Wind-up, silence, freeze frame with two contrast pages, hit-stop, shake, follow-through and layered sound on one clock. One script puts it into a Forge 1.20.1 or NeoForge 1.21.1 mod, one file holds every number. Ask for "an impact frame on my sword's crits", then for "harder", "red" or "no flash". Skill: [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md)
+From the running game. Wind-up, silence, freeze frame with two contrast pages, hit-stop, shake, follow-through and layered sound on one clock. One script puts it into a Forge 1.20.1 or NeoForge 1.21.1 mod, one file holds every number. Ask for "an impact frame on my sword's crits", then for "harder", "red" or "no flash". Seen in the real game on both loaders on 30 December 2026, one player, software renderer; not tried with a real graphics card, a shader pack, a second player or on Fabric, which has no ready wiring. The orange slash in the picture is not part of it. Skill: [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md)
 
 #### Weapon slashes
 

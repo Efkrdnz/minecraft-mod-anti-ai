@@ -52,6 +52,7 @@ behind the pages, the shake follows the blade and is scaled by Distortion Effect
 - Vanilla crits: the crit event only marks the hit, the damage event a moment later starts it. A crit that does no damage starts nothing.
 - The attacker's client starts on the packet, not on the click, so the contact comes 8 ticks after the wind-up for everyone. If the hit is more
   than 1.5 ticks late, the swing goes on as a miss.
+- After the release the target visibly moves about 2 ticks later, because the client eases what the server says. Seen in the game, it looks right; a ping comes on top.
 - In PvP the target cannot act for 6 ticks, and a third player gets a free hit. Consider `LIGHT` there.
 
 ## The pages

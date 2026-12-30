@@ -145,7 +145,8 @@ public final class ImpactClock {
         b.at = p.at();
         b.way = p.way();
         b.told = true;
-        if (b.t() >= b.s.contact() - 0.05) land(b);
+        // The swing began between two ticks, so its last tick may not be full yet. Waiting for the next one would show the red of the hurt target first.
+        if (b.t() >= b.s.contact() - 1) land(b);
     }
 
     private static void begin(Blow b) {
