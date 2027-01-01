@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft ability kits"
+  short_description: "Add a finished beam, dash, charge or domain to a mod and tune it in one file"
+  default_prompt: "Use $minecraft-ability-kits to add a blue beam ability to my staff."

@@ -1,6 +1,6 @@
 ---
 name: minecraft-entity-design
-description: "Minecraft mobs, creatures, bosses, mounts and pets: Blockbench model, texture and UV, proportions, hitbox, keyframe or GeckoLib animations, emissive eyes, boss bar, phases, attack telegraphs, spawn egg, hurt and death feedback, renderer registration."
+description: "Minecraft mobs, creatures, bosses, mounts and pets: Blockbench model, texture and UV, proportions, hitbox, keyframe or GeckoLib animations, emissive eyes, attack telegraphs, spawn egg, renderer."
 ---
 
 # Mobs and bosses that look hand-made
@@ -146,5 +146,6 @@ python ../minecraft-pixel-art/scripts/texture_lint.py examples/png --strict
 
 ## See also
 
+- `minecraft-boss-kit`: the fight of a boss, ready to install: attacks, ground warnings, phases, health bar, arena, reset. This skill is for its body.
 - `minecraft-shader-vfx`: dissolve, hit flash, frost and burning in the mob's own texels.
 - `minecraft-terms-mobs-bosses`, `minecraft-terms-animation` and `minecraft-terms-models-rendering`: exact words for behaviour, fights, motion and form.

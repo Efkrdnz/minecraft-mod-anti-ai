@@ -1,6 +1,6 @@
 ---
 name: minecraft-content-voice
-description: "Player-facing text for a Minecraft mod: item, block, mob, effect and ability names, en_us.json and other lang entries, tooltips, lore, advancements, chat, action bar and title messages, config comments, CurseForge and Modrinth pages. Plain vanilla wording."
+description: "Player-facing text for a Minecraft mod: item, block, mob and ability names, lang files, tooltips, lore, advancements, chat and title messages, config comments, CurseForge and Modrinth pages."
 ---
 
 # Player-facing text that doesn't read as AI

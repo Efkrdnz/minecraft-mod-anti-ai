@@ -1,0 +1,21 @@
+{
+  "ability.boom": {"subtitle": "subtitles.examplemod.ability.boom", "sounds": ["examplemod:ability/boom1", "examplemod:ability/boom2"]},
+  "ability.hit": {"subtitle": "subtitles.examplemod.ability.hit", "sounds": ["examplemod:ability/hit1", "examplemod:ability/hit2", "examplemod:ability/hit3"]},
+  "ability.beam.gather": {"subtitle": "subtitles.examplemod.ability.beam.gather", "sounds": ["examplemod:ability/beam_gather1", "examplemod:ability/beam_gather2"]},
+  "ability.beam.release": {"subtitle": "subtitles.examplemod.ability.beam.release", "sounds": ["examplemod:ability/beam_release1", "examplemod:ability/beam_release2"]},
+  "ability.beam.loop": {"subtitle": "subtitles.examplemod.ability.beam.loop", "sounds": ["examplemod:ability/beam_loop"]},
+  "ability.beam.end": {"subtitle": "subtitles.examplemod.ability.beam.end", "sounds": ["examplemod:ability/beam_end"]},
+  "ability.dash.crouch": {"subtitle": "subtitles.examplemod.ability.dash.crouch", "sounds": ["examplemod:ability/dash_crouch"]},
+  "ability.dash.leap": {"subtitle": "subtitles.examplemod.ability.dash.leap", "sounds": ["examplemod:ability/dash_leap1", "examplemod:ability/dash_leap2"]},
+  "ability.dash.stop": {"subtitle": "subtitles.examplemod.ability.dash.stop", "sounds": ["examplemod:ability/dash_stop1", "examplemod:ability/dash_stop2"]},
+  "ability.dash.cut": {"subtitle": "subtitles.examplemod.ability.dash.cut", "sounds": ["examplemod:ability/dash_cut1", "examplemod:ability/dash_cut2"]},
+  "ability.charge.loop": {"subtitle": "subtitles.examplemod.ability.charge.loop", "sounds": ["examplemod:ability/charge_loop"]},
+  "ability.charge.stage": {"subtitle": "subtitles.examplemod.ability.charge.stage", "sounds": ["examplemod:ability/charge_stage"]},
+  "ability.charge.blow": {"subtitle": "subtitles.examplemod.ability.charge.blow", "sounds": ["examplemod:ability/charge_blow1", "examplemod:ability/charge_blow2"]},
+  "ability.domain.pose": {"subtitle": "subtitles.examplemod.ability.domain.pose", "sounds": ["examplemod:ability/domain_pose"]},
+  "ability.domain.spread": {"subtitle": "subtitles.examplemod.ability.domain.spread", "sounds": ["examplemod:ability/domain_spread"]},
+  "ability.domain.shut": {"subtitle": "subtitles.examplemod.ability.domain.shut", "sounds": ["examplemod:ability/domain_shut"]},
+  "ability.domain.loop": {"subtitle": "subtitles.examplemod.ability.domain.loop", "sounds": ["examplemod:ability/domain_loop"]},
+  "ability.domain.strike": {"subtitle": "subtitles.examplemod.ability.domain.strike", "sounds": ["examplemod:ability/domain_strike1", "examplemod:ability/domain_strike2"]},
+  "ability.domain.break": {"subtitle": "subtitles.examplemod.ability.domain.break", "sounds": ["examplemod:ability/domain_break"]}
+}

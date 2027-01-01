@@ -1,0 +1,77 @@
+    /** NAME. Write here in one sentence what this fight teaches. All of this block is yours to replace. */
+    public static final BossSettings CONSTANT = add("NAME", new BossSettings() {{
+        health = 300;
+PHASES
+        arenaRadius = 16;
+        wall = "";                                  // "minecraft:cobblestone": closes the arena while the fight lasts
+        pillar = "";
+        pattern = "cracks";
+        bar = "stone";
+
+        attack("sweep", new Attack() {{             // near and in front: step back, or behind it
+            shape = Shape.ARC;
+            size = 5.5f;
+            degrees = 140;
+            aim = 8;
+            warn = 16;
+            recover = 22;
+            cooldown = 50;
+            maxRange = 5;
+            damage = 8;
+            knockback = 1.5f;
+            pose = "sweep";
+            soundWarn = "minecraft:entity.iron_golem.attack";
+            pieces = "";
+            soundHit = "minecraft:entity.player.attack.sweep";
+            pitchHit = 0.5f;
+        }});
+        attack("slam", new Attack() {{              // the heavy one: get out, then hit back while it is stuck
+            at = At.AHEAD;
+            ahead = 3.5f;
+            size = 4.5f;
+            aim = 10;
+            warn = 22;
+            recover = 40;
+            cooldown = 90;
+            maxRange = 7;
+            damage = 13;
+            lift = 0.45f;
+            pose = "raise";
+            piecesMany = 0.6f;
+        }});
+        attack("rocks", new Attack() {{             // far away, and on a tower too: keep moving
+            at = At.PLAYERS;
+            size = 1.9f;
+            count = 4;
+            every = 5;
+            height = 16;
+            aim = 6;
+            warn = 26;
+            recover = 20;
+            cooldown = 160;
+            minRange = 4;
+            maxRange = 24;
+            damage = 8;
+            knockback = 0.4f;
+            pose = "throw";
+            thrown = "minecraft:cobblestone";
+            soundWarn = "minecraft:entity.ravager.celebrate";
+        }});
+        attack("charge", new Attack() {{            // from phase 2 on: step aside
+            shape = Shape.LINE;
+            move = Move.CHARGE;
+            size = 16;
+            width = 3.2f;
+            aim = 12;
+            warn = 20;
+            recover = 36;
+            cooldown = 180;
+            minRange = 5;
+            maxRange = 20;
+            phases = new int[]{LATE};
+            damage = 12;
+            knockback = 2;
+            pose = "charge";
+            soundWarn = "minecraft:entity.ravager.roar";
+        }});
+    }});

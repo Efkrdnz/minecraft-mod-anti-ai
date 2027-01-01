@@ -1,6 +1,6 @@
 ---
 name: minecraft-sound-design
-description: "Any sound in a Minecraft mod: sounds.json, SoundEvent registration, ability, spell, block, item, mob and UI sounds, ambient loops, biome ambience, music discs, subtitles, picking, recording or synthesizing audio. Short, varied, mono, vanilla-loud."
+description: "Any sound in a Minecraft mod: sounds.json, SoundEvent registration, ability, block, item, mob and UI sounds, ambient loops, music discs, subtitles, recording or synthesizing audio. Short, varied, vanilla-loud."
 ---
 
 # Sounds that fit Minecraft

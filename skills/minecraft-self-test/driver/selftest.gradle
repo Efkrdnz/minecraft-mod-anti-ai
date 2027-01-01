@@ -1,0 +1,16 @@
+// Given to Gradle with -I. Adds the test driver to the mod for this one start and lets the game run in its own folder.
+// The project's own files are not touched, and a build without this script has no driver in it.
+def mod = System.getenv('SELFTEST_MOD'), code = System.getenv('SELFTEST_SRC'), game = System.getenv('SELFTEST_GAME')
+
+if (mod) gradle.allprojects { p ->
+    p.afterEvaluate {
+        if (p.projectDir.canonicalFile != new File(mod).canonicalFile) return
+        p.sourceSets.main.java.srcDir(new File(code))
+        p.tasks.matching { it.name in ['runClient', 'runServer'] }.configureEach { t ->
+            t.doFirst {
+                if (t.hasProperty('gameDirectory')) t.gameDirectory.set(new File(game))
+                t.workingDir = new File(game)
+            }
+        }
+    }
+}

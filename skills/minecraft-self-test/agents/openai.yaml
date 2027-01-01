@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft self-test"
+  short_description: "Build a mod, play it unattended, find and fix what is broken"
+  default_prompt: "Use $minecraft-self-test to test my mod in the game and fix what is broken."

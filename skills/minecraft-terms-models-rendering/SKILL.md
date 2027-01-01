@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-models-rendering
-description: "Vocabulary for Minecraft models, UV, light and rendering: silhouette, texel density, pivot, inflate, cullface, cutout, emissive, BER, shaders. Use to prompt or fix a block, item or mob model that looks AI-made, stretched, flickering or dark."
+description: "Vocabulary for Minecraft models, UV, light and rendering: silhouette, texel density, pivot, cutout, emissive, BER. Use to prompt or fix a block, item or mob model that looks AI-made, stretched, flickering or dark."
 ---
 
 # Terms for models, light and rendering

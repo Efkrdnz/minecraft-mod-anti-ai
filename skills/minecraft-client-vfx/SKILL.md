@@ -1,6 +1,6 @@
 ---
 name: minecraft-client-vfx
-description: "Client-side VFX code for Minecraft mods: textured quads, billboards, trails, beams, ground decals, effect manager, packets, seeds, FPS. Use when drawing an effect in the world by code, or when it desyncs, lags or vanishes."
+description: "Client-side VFX code for Minecraft mods: textured quads, billboards, trails, decals, effect manager, packets, FPS. Use when drawing an effect in the world by code, or when it desyncs, lags or vanishes."
 ---
 
 # Client-side effects on quads
@@ -89,6 +89,7 @@ checks of step 7.
 
 ## See also
 
+- `minecraft-ability-kits`, `minecraft-boss-kit`, `minecraft-impact-frame`: finished kits with their own sync. They do not use this skill's manager and can stand beside it.
 - `minecraft-shader-vfx`: pixelated core shaders that run on these quads.
 - `minecraft-slash-vfx`: a finished weapon slash on this manager, with its server side.
 - `minecraft-ability-vfx`: the rules for effects, and sprite particles.

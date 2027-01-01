@@ -1,0 +1,25 @@
+{
+ "_": "A plain figure to start from, not to ship. Change the big shapes first: one thing on one side that no other mob has. See references/model.md",
+ "name": "NAME",
+ "texture": [128, 128],
+ "materials": {
+  "skin":  {"tile": "stone", "ramp": ["#35363f", "#4d5058", "#6b6f73", "#8d918d", "#b4b6a8"]},
+  "cloth": {"tile": "cloth", "ramp": ["#2e2230", "#48323f", "#684749", "#8a6152", "#ab8264"]}
+ },
+ "colors": {"e": "#e0b24a", "k": "#26262f"},
+ "bones": [
+  {"name": "body", "pivot": [0, 20, 1], "cubes": [
+    {"name": "belly", "from": [-7, 19, -4], "size": [14, 10, 9], "mat": "skin"},
+    {"name": "chest", "from": [-10, 28, -6], "size": [20, 12, 12], "mat": "skin"}
+  ]},
+  {"name": "head", "parent": "body", "pivot": [0, 39, -4], "cubes": [
+    {"name": "head", "from": [-6, 37, -14], "size": [12, 11, 11], "mat": "skin", "paint": {"front": {"at": [2, 4], "rows": ["kkk.kkk.", "ke...ek.", "........", "..kkkk.."]}}}
+  ]},
+  {"name": "right_arm", "parent": "body", "pivot": [-13, 38, 0], "cubes": [{"name": "right_arm", "from": [-17, 12, -4], "size": [7, 28, 8], "mat": "skin"}]},
+  {"name": "left_arm", "parent": "body", "pivot": [12, 38, 0], "cubes": [{"name": "left_arm", "from": [10, 14, -3], "size": [6, 26, 7], "mat": "skin"}]},
+  {"name": "right_leg", "pivot": [-5, 20, 1], "cubes": [{"name": "right_leg", "from": [-8, 0, -3], "size": [7, 20, 8], "mat": "cloth"}]},
+  {"name": "left_leg", "pivot": [5, 20, 1], "cubes": [{"name": "left_leg", "from": [1, 0, -3], "size": [7, 20, 8], "mat": "cloth"}]}
+ ],
+ "phases": {},
+ "glow": {}
+}

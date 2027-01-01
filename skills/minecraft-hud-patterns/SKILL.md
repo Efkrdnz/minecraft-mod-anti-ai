@@ -1,6 +1,6 @@
 ---
 name: minecraft-hud-patterns
-description: "Library of Minecraft HUD elements: mana, stamina, rage, heat or soul displays, cooldown and ability slots, charge and combo counters, radial wheels, crosshair indicators, markers above mobs or blocks, status icons, placement beside vanilla HUD, GUI scale."
+description: "Library of Minecraft HUD elements: mana, stamina, rage, heat or soul displays, cooldown and ability slots, combo counters, radial wheels, crosshair indicators, markers above mobs, status icons, placement."
 ---
 
 # HUD patterns: many shapes, not one bar
@@ -128,4 +128,5 @@ Render one: `python ../minecraft-pixel-art/scripts/pixelgrid.py examples/grids/v
 
 ## See also
 
+- `minecraft-boss-kit`: a drawn health bar for a boss, in the place of vanilla's.
 - `minecraft-terms-gui-hud`: exact words with pixels and ticks for a HUD prompt.

@@ -1,6 +1,6 @@
 ---
 name: minecraft-books-tooltips
-description: "Minecraft mod text screens: item tooltips, shift-for-more lines, Patchouli, Modonomicon, GuideME or Lavender guide books, scroll, journal and codex screens, advancement trees, JEI/EMI/REI info pages, skill-tree and ability menus for RPG and anime mods."
+description: "Minecraft mod text screens: item tooltips, shift-for-more lines, Patchouli, Modonomicon or GuideME books, scrolls, journals, codex, advancement trees, JEI/EMI/REI info pages, skill trees."
 ---
 
 # Books, guides, tooltips and skill trees that don't read as AI

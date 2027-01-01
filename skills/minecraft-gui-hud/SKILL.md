@@ -1,6 +1,6 @@
 ---
 name: minecraft-gui-hud
-description: "Build or restyle a Minecraft mod Screen, menu, config screen, HUD overlay, resource bar (mana, stamina, energy, rage), cooldown indicator, ability wheel or toast. Textured nine-slice vanilla-style pixel UI instead of a dark box with a colored border."
+description: "Build or restyle a Minecraft mod Screen, menu, config screen, HUD overlay, resource bar (mana, stamina, energy) or toast. Textured nine-slice vanilla-style pixel UI, not a dark box with a colored border."
 ---
 
 # Hand-made GUIs and HUD overlays

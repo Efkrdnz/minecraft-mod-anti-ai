@@ -1,0 +1,23 @@
+{
+  "blend": {"func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha"},
+  "vertex": "examplemod:ability_screen",
+  "fragment": "examplemod:ability_blow",
+  "attributes": ["Position"],
+  "samplers": [{"name": "SceneSampler"}],
+  "uniforms": [
+    {"name": "PixelSize", "type": "float", "count": 1, "values": [3.0]},
+    {"name": "Center", "type": "float", "count": 2, "values": [0.5, 0.5]},
+    {"name": "Way", "type": "float", "count": 2, "values": [-1.0, 0.0]},
+    {"name": "Seed", "type": "float", "count": 1, "values": [7.0]},
+    {"name": "Clear", "type": "float", "count": 1, "values": [26.0]},
+    {"name": "Blur", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Split", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Radius", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Width", "type": "float", "count": 1, "values": [24.0]},
+    {"name": "Push", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Dim", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Open", "type": "float", "count": 1, "values": [40.0]},
+    {"name": "Rush", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Line", "type": "float", "count": 3, "values": [1.0, 1.0, 1.0]}
+  ]
+}

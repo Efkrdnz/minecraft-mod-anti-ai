@@ -1,6 +1,6 @@
 ---
 name: minecraft-vfx-style-kits
-description: "Finished Minecraft ability effects by look: vanilla, rustic, arcane, tech, nature, eldritch; by element: fire, ice, lightning, void, holy, blood; or anime style: slashes, domains, dashes, shadow summons, charge-ups, beams."
+description: "Recipes and particle sheets for Minecraft ability effects by look (vanilla, rustic, arcane, tech, nature, eldritch), element (fire, ice, lightning, void, holy, blood) or anime style."
 ---
 
 # VFX style kits
@@ -164,5 +164,6 @@ The sound hints here use vanilla `SoundEvents`; for custom `.ogg` work see
 
 ## See also
 
+- `minecraft-ability-kits`: a beam, dash, charge or domain that is ready to install. The recipes here are for the look of everything else, and for particle versions.
 - `minecraft-client-vfx` and `minecraft-shader-vfx`: code for effects on quads, and pixelated shaders that take these shapes and ramps.
 - `minecraft-terms-vfx`: exact words with ticks and counts for an effect prompt.

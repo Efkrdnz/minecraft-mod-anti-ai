@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft effect editor"
+  short_description: "Tune effects with sliders in the game, and draw your own sword slash"
+  default_prompt: "Use $minecraft-effect-editor to let me tune my effects with sliders in the game."

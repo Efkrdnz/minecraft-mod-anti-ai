@@ -1,0 +1,56 @@
+# Plays the mod in the real game on GitHub's machine and puts the pictures and the report on the branch BRANCH_NAME-results.
+# Private repositories: each round uses some of the account's free Actions minutes (about 4 to 8, the first one more).
+name: selftest
+on:
+  push:
+    branches: [BRANCH_NAME]
+  workflow_dispatch:
+    inputs:
+      args:
+        description: More words for selftest.py run, for example --only "scene:dash"
+        default: ''
+
+permissions:
+  contents: write          # for the branch with the results
+
+concurrency:               # a newer push replaces a round that still runs
+  group: BRANCH_NAME
+  cancel-in-progress: true
+
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            21
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: false      # or every round downloads and prepares Minecraft again
+      - name: screen and film tools
+        timeout-minutes: 6
+        run: |          # the package servers hang now and then
+          get() { sudo timeout 150 sh -c "apt-get update -q && apt-get install -y -q --no-install-recommends xvfb xauth libgl1 libgl1-mesa-dri ffmpeg"; }
+          get || { sudo dpkg --configure -a; get; }
+      - name: play
+        env:
+          ARGS: ${{ inputs.args }}
+        run: |
+          if [ -f selftest-args.txt ]; then ARGS="$(cat selftest-args.txt)"; fi       # a pushed file can choose, too
+          eval "python3 .github/selftest/scripts/selftest.py run 'MOD_FOLDER' --ci --minutes 25 $ARGS" || [ $? -eq 1 ]
+      - name: results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "MOD_FOLDER/build/selftest/round-01" && rm -rf film
+          git init -q -b BRANCH_NAME-results
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A && git commit -qm "Round of run $GITHUB_RUN_ID"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" BRANCH_NAME-results

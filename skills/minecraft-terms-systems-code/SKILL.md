@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-systems-code
-description: "Vocabulary for Minecraft mod progression, balance, economy, content design, architecture and code quality. Use to plan features, tune stats or recipes, clean up mod code, or when a request is vague (make a magic mod)."
+description: "Vocabulary for Minecraft mod progression, balance, economy, architecture and code quality. Use to plan features, tune stats or recipes, clean up mod code, or when a request is vague (make a magic mod)."
 ---
 
 # Terms for mod systems and code

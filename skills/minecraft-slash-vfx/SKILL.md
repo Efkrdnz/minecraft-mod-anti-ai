@@ -120,6 +120,7 @@ check list at the end of `references/hookup.md`.
 
 ## See also
 
+- `minecraft-effect-editor`: players draw the slash of their own sword in the game. On one weapon take that or this skill, not both, or it cuts twice.
 - `minecraft-impact-frame`: impact frame, hit-stop and sound for the crit or the last swing of a combo.
 - `minecraft-game-feel`: wind-up, hit-stop, shake and input buffering for the same swing.
 - `minecraft-sound-design`: the swing on tick 0, the hit on the tick of the impact line.

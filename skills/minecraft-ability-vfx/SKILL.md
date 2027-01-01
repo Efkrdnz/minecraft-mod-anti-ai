@@ -1,6 +1,6 @@
 ---
 name: minecraft-ability-vfx
-description: "Rules for Minecraft mod visual effects: abilities, spells, magic, attacks, projectiles, beams, auras, explosions, impacts, status visuals, screen overlays. Use before reaching for particles, a custom renderer or a shader."
+description: "Rules for Minecraft mod visual effects: spells, magic, attacks, projectiles, auras, explosions, impacts, screen overlays. Use before reaching for particles, a custom renderer or a shader."
 ---
 
 # Hand-made ability and spell effects
@@ -133,6 +133,7 @@ a smooth, polished glow.
 
 ## See also
 
+- `minecraft-ability-kits`: a finished beam, dash, charged blow or domain, with damage, sound and sync. Take it before you build one from parts.
 - `minecraft-impact-frame`: the impact frame of the heaviest hit, ready to install.
 - `minecraft-slash-vfx`: the layered weapon slash, crits and claws, with damage on the tick the edge arrives.
 - `minecraft-client-vfx`: code for quads, ribbons, decals, the effect manager and packets.

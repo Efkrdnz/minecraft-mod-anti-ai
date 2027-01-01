@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  31 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
+  36 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
@@ -28,8 +28,8 @@ vanilla-style wording.
 
 ## See the difference
 
-Every image below, except the impact frame from the running game, is a mockup drawn from the skill's own assets: left or top is
-what AI usually makes, right or bottom is the same thing with the skill.
+The pictures under [Ready kits and tools](#ready-kits-and-tools) are from the running game. The others are mockups drawn from the skill's own
+assets: left or top is what AI usually makes, right or bottom is the same thing with the skill.
 
 ### 12 art styles, one kit
 
@@ -88,12 +88,6 @@ These pictures are drawn outside the game, in a small test scene. The effects of
 29 December 2026, in a test mod for NeoForge 1.21.1 and Forge 1.20.1. Not tried yet: Fabric, shader packs (Iris, Oculus), a real
 graphics card (the test used a software renderer) and multiplayer.
 
-#### Impact frame
-
-<img src="skills/minecraft-impact-frame/preview/impact_frame.png" alt="An impact frame in the running game: wind-up, dark page, light page, hit-stop, release" width="100%">
-
-From the running game. Wind-up, silence, freeze frame with two contrast pages, hit-stop, shake, follow-through and layered sound on one clock. One script puts it into a Forge 1.20.1 or NeoForge 1.21.1 mod, one file holds every number. Ask for "an impact frame on my sword's crits", then for "harder", "red" or "no flash". Seen in the real game on both loaders on 30 December 2026, one player, software renderer; not tried with a real graphics card, a shader pack, a second player or on Fabric, which has no ready wiring. The orange slash in the picture is not part of it. Skill: [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md)
-
 #### Weapon slashes
 
 <img src="skills/minecraft-slash-vfx/preview/slash.gif" alt="Layered slash, crit and claw, from outside and in first person" width="100%">
@@ -123,6 +117,50 @@ Wind-up, hit-stop, knockback and camera timing, so an attack lands instead of ju
 <img src="skills/minecraft-sound-design/preview/compare.png" alt="Sound: before and after" width="100%">
 
 Short layered sounds that fit the game, not trailer whooshes. Skill: [`minecraft-sound-design`](skills/minecraft-sound-design/SKILL.md) · [listen to the before and after](skills/minecraft-sound-design/preview/listen/)
+
+### Ready kits and tools
+
+A script puts a kit into a Forge 1.20.1 or NeoForge 1.21.1 mod, and one file holds its numbers. You ask in plain words, for the first time or for a change.
+All of it ran in the real game at the end of December 2026 and on 1 January 2027, on GitHub's machines. Not tried with any of them: a real graphics card (the
+test used a software renderer), a shader pack, several people playing on one server, a real MCreator workspace. Each kit ran in a mod of its own; all four in one mod
+were only checked on files. Fabric has no ready wiring.
+
+#### Impact frame
+
+<img src="skills/minecraft-impact-frame/preview/impact_frame.png" alt="An impact frame in the running game: wind-up, dark page, light page, hit-stop, release" width="100%">
+
+From the running game. Wind-up, silence, freeze frame with two contrast pages, hit-stop, shake, follow-through and layered sound on one clock. One script puts it into a Forge 1.20.1 or NeoForge 1.21.1 mod, one file holds every number. Ask for "an impact frame on my sword's crits", then for "harder", "red" or "no flash". Seen in the real game on both loaders on 30 December 2026, one player, software renderer; not tried with a real graphics card, a shader pack, a second player or on Fabric, which has no ready wiring. The orange slash in the picture is not part of it. Skill: [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md)
+
+#### Abilities
+
+<img src="skills/minecraft-ability-kits/preview/abilities.png" alt="Beam, dash, charged blow and domain in the running game" width="100%">
+
+Beam, dash, charged blow, domain. Each with wind-up, release and aftermath, damage and cooldown on the server, its own sounds, and a drawn version for shader packs. One colour is enough, the other shades are made from it. Ask for "a blue beam on my staff", then for "longer", "red" or "less shaking". Skill: [`minecraft-ability-kits`](skills/minecraft-ability-kits/SKILL.md)
+
+#### Boss fights
+
+<img src="skills/minecraft-boss-kit/preview/boss_kit.png" alt="A boss fight in the running game: ground mark, spikes, ring, arena" width="100%">
+
+Phases, attack choice, stun, health bar, an arena that gives its blocks back, reset and saving. The area painted on the ground is exactly the area that hurts. You say what the boss is, and choose its body, attacks and numbers. Vanilla or GeckoLib model. The frost giant in the picture is the example, not the boss every mod should have. Skill: [`minecraft-boss-kit`](skills/minecraft-boss-kit/SKILL.md)
+
+#### Effect editor
+
+<img src="skills/minecraft-effect-editor/preview/effect_editor.png" alt="Sliders for an effect in the running game, and the effect in its new colour" width="100%">
+<img src="skills/minecraft-effect-editor/preview/slash_drawing.png" alt="A slash drawn by hand, and a sword that cuts with it" width="100%">
+
+Sliders in the game for every number and colour of an effect, with replay, and a Save that writes into the Java file. And a screen where players draw the slash of their own sword. Skill: [`minecraft-effect-editor`](skills/minecraft-effect-editor/SKILL.md)
+
+#### Self-test
+
+<img src="skills/minecraft-self-test/preview/before-after.jpg" alt="Bugs found by playing the mod, and the same scenes after the fix" width="100%">
+
+"Test my mod": builds it, starts the real game, tries every item, block, mob and key, films it, reads the log, looks at the pictures, fixes what is wrong and plays again. In two test mods with 24 planted bugs it found all of them. It has not run on a Windows PC yet. Skill: [`minecraft-self-test`](skills/minecraft-self-test/SKILL.md)
+
+#### Port from Forge 1.20.1 to NeoForge 1.21.1
+
+<img src="skills/minecraft-port-1201-1211/preview/port.png" alt="The same scenes in the old mod and in its port" width="70%">
+
+Scripts change what is certain, guides cover the rest. Then the content of both versions is listed inside the game and compared: numbers, drops, recipes, tags. Tried on four mods of our own, not on a large one. Skill: [`minecraft-port-1201-1211`](skills/minecraft-port-1201-1211/SKILL.md)
 
 ### Textures and models
 
@@ -254,7 +292,7 @@ descriptions, so it can miss a skill that fits. Do one of these:
   omit_skill_descriptions = false
   ```
 
-Checked on 29 December 2026: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 31
+Checked on 1 January 2027: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 36
 skills from these folders.
 
 Sources: [Codex skills](https://learn.chatgpt.com/docs/build-skills),
@@ -287,6 +325,9 @@ mod's look). The rest load by themselves when the work matches.
 | [`minecraft-shader-vfx`](skills/minecraft-shader-vfx/SKILL.md) | Pixelated, uneven core shaders for attacks, zones, screens, mobs, items and icons, with fallback sheets, a preview tool and a style lint. | [preview](skills/minecraft-shader-vfx/preview/before_after.png), [gif](skills/minecraft-shader-vfx/preview/before_after.gif) |
 | [`minecraft-slash-vfx`](skills/minecraft-slash-vfx/SKILL.md) | Weapon slashes, combos, crits and claws in layers: sweep, erosion, hot edge, wind, sparks, impact line, with the server hit test. | [gif](skills/minecraft-slash-vfx/preview/slash.gif), [layers](skills/minecraft-slash-vfx/preview/layers.png) |
 | [`minecraft-impact-frame`](skills/minecraft-impact-frame/SKILL.md) | Impact frame for a heavy hit, crit or finisher, ready to install in Forge 1.20.1 and NeoForge 1.21.1, tuned in one file. | [picture](skills/minecraft-impact-frame/preview/impact_frame.png) |
+| [`minecraft-ability-kits`](skills/minecraft-ability-kits/SKILL.md) | Beam, dash, charged blow and domain as finished abilities, ready to install in Forge 1.20.1 and NeoForge 1.21.1. | [picture](skills/minecraft-ability-kits/preview/abilities.png) |
+| [`minecraft-boss-kit`](skills/minecraft-boss-kit/SKILL.md) | A boss fight, ready to install: attacks with honest ground marks, phases, health bar, arena, reset. | [picture](skills/minecraft-boss-kit/preview/boss_kit.png) |
+| [`minecraft-effect-editor`](skills/minecraft-effect-editor/SKILL.md) | Sliders in the game for your effects, and a screen where players draw their own slash. | [sliders](skills/minecraft-effect-editor/preview/effect_editor.png), [drawing](skills/minecraft-effect-editor/preview/slash_drawing.png) |
 | [`minecraft-vfx-style-kits`](skills/minecraft-vfx-style-kits/SKILL.md) | Finished effects per style, element (fire, ice, lightning, void, holy, blood) and anime ability, with particle sheets. | [preview](skills/minecraft-vfx-style-kits/examples/before-after.png) |
 | [`minecraft-game-feel`](skills/minecraft-game-feel/SKILL.md) | Wind-up, hit-stop, knockback, camera shake and FOV, player animations, cooldown feel. | [preview](skills/minecraft-game-feel/preview/slam_before_after_keyframes.png), [gif](skills/minecraft-game-feel/preview/slam_before_after.gif) |
 | [`minecraft-sound-design`](skills/minecraft-sound-design/SKILL.md) | sounds.json, ability, block, mob and UI sounds, subtitles, layering vanilla sounds. | [preview](skills/minecraft-sound-design/preview/compare.png), [listen](skills/minecraft-sound-design/preview/listen/) |
@@ -297,6 +338,13 @@ mod's look). The rest load by themselves when the work matches.
 | [`minecraft-worldgen-structures`](skills/minecraft-worldgen-structures/SKILL.md) | Structures, jigsaw, ores and features, biome modifiers, biomes, dimensions, loot. | [preview](skills/minecraft-worldgen-structures/preview/before_after.png) |
 | [`minecraft-content-voice`](skills/minecraft-content-voice/SKILL.md) | Names, lang files, tooltips, lore, chat/action bar, mod pages. | [preview](skills/minecraft-content-voice/preview/before_after.png) |
 | [`minecraft-ai-tells-audit`](skills/minecraft-ai-tells-audit/SKILL.md) | Review pass before calling a feature done. Grep script + checklist. | [preview](skills/minecraft-ai-tells-audit/preview/before_after.png) |
+
+### Testing and porting
+
+| Skill | Use it for | Picture |
+|---|---|---|
+| [`minecraft-self-test`](skills/minecraft-self-test/SKILL.md) | Playing the mod in the real game, finding what is broken, fixing it, until a round is clean. Forge 1.20.1 and NeoForge 1.21.1. | [picture](skills/minecraft-self-test/preview/before-after.jpg) |
+| [`minecraft-port-1201-1211`](skills/minecraft-port-1201-1211/SKILL.md) | Moving a mod from Forge 1.20.1 to NeoForge 1.21.1 and comparing both in the game. | [picture](skills/minecraft-port-1201-1211/preview/port.png) |
 
 ### Finding the words
 
@@ -337,11 +385,17 @@ mod's look). The rest load by themselves when the work matches.
   `shader_preview.py` draws them to PNG and GIF, `style_lint.py` flags smooth gradients, missing texel snap,
   too many colours and computed symmetry. These three also need numpy and moderngl.
 
+- `scripts/install.py` in `minecraft-impact-frame`, `minecraft-ability-kits`, `minecraft-boss-kit` and `minecraft-effect-editor`: put the kit into a mod.
+  They keep your settings files, so they can run again after an update.
+- `skills/minecraft-self-test/scripts/selftest.py`: plays a mod and writes the report.
+- `skills/minecraft-port-1201-1211/scripts/port.py`: writes the port into a new folder, with notes for what is left.
+
 - `tools/check_skills.py`: checks every skill against the shared Agent Skills format
   (names, descriptions, links, sizes), for anyone who edits or adds a skill.
 - `tools/make_term_index.py`: rebuilds [docs/TERMS.md](docs/TERMS.md) from the term entries.
 
-The image scripts need Pillow: `python -m pip install pillow`.
+The image scripts need Pillow, the boss model script also numpy: `python -m pip install pillow numpy`. The installers, the self-test and the port
+need nothing but Python 3.8.
 
 ## Version facts
 

@@ -68,13 +68,13 @@ void main() {
     uint seed = uint(Seed);
     float edge = 0.5 * float(size.x) / PixelSize;
 
-    // ---- shock ring: pieces of unequal reach, thicker along the blow
+    // ---- shock ring: pieces of unequal reach, further out on the side the blow goes to
     vec2 at = frag;
     float shade = 1.0;
     if (Push > 0.0) {
         vec2 tile = (floor(cell / 3.0) + 0.5) * 3.0 - hit;
         int k = int(asy_sector(asy_turn(tile), 17, 0.8, seed).x);
-        float lean = mix(0.8, 1.25, abs(dot(normalize(tile), Way)));
+        float lean = mix(0.78, 1.3, 0.5 + 0.5 * dot(normalize(tile), Way));
         float behind = Radius * mix(0.82, 1.12, asy_rand(k, seed + 1u)) * lean - length(tile);
         float w = Width * mix(0.7, 1.3, asy_rand(k, seed + 2u));
         if (behind > 0.0 && behind < w && asy_rand(k, seed + 3u) > 0.09) {

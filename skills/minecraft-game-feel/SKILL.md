@@ -1,6 +1,6 @@
 ---
 name: minecraft-game-feel
-description: "Make a Minecraft mod ability, attack, weapon, dash or leap feel weighty: wind-up, recovery, hit-stop, knockback, camera shake, FOV, player animations, cooldown and charge feedback, keybinds, input buffering, client/server sync."
+description: "Make a Minecraft mod attack, weapon, leap or ability of your own feel weighty: wind-up, recovery, hit-stop, knockback, camera shake, FOV, player animations, cooldown feedback, keybinds, input buffer, sync."
 ---
 
 # Game feel: timing, impact, animation and sync
@@ -48,7 +48,7 @@ ping as in single player.
 - **Impact comes from layering, not strength.** One leading channel per beat:
   sound + sprite on every hit, add 2-3 ticks of hit-stop on heavy hits, add a
   small camera nudge only on the heaviest. HUD changes only when state changes.
-- **For the one heaviest hit, install `minecraft-impact-frame`**: freeze frame, hit-stop, shake, FOV, sound and follow-through on one clock, tuned in one file. Do not pile those parts on the hit tick yourself.
+- **For the one heaviest hit, install `minecraft-impact-frame`**: freeze frame, hit-stop, shake, FOV, sound and follow-through on one clock, tuned in one file. Do not pile those parts on the hit tick yourself. A beam, dash, charge or domain built the same way: `minecraft-ability-kits`.
 - **Knockback is one impulse**, mostly horizontal, through `LivingEntity.knockback`
   (respects knockback resistance), with `hurtMarked = true` so players receive it.
 - **Camera is borrowed, never taken.** Nudges ≤ 1.5°, ≤ 6 ticks, stepped decay,
@@ -117,7 +117,7 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 - [ ] Caster hears their own sound once (server sound excludes the caster).
 - [ ] Knockback through `knockback()`, mostly horizontal, reaches players.
 - [ ] Hit-stop only on heavy hits, ≤ 3 ticks seen live, nothing global.
-- [ ] Camera nudge only for big events, ≤ 1.5° (more only in `minecraft-impact-frame`), stepped, scaled by the vanilla slider, 0 = off.
+- [ ] Camera nudge only for big events, ≤ 1.5° (more only in `minecraft-impact-frame` and `minecraft-ability-kits`), stepped, scaled by the vanilla slider, 0 = off.
 - [ ] Cooldown readable without chat; a "ready" cue exists; held item does not bob.
 - [ ] Press during recovery is buffered, not lost; charge releases on key up.
 - [ ] Default keys don't collide with vanilla; `IN_GAME` context; own category.
@@ -144,6 +144,7 @@ movement or defensive skills. Exact tick-by-tick versions: `examples/ability-tim
 
 ## See also
 
+- `minecraft-effect-editor`: move the numbers of an effect with sliders while the game runs.
 - `minecraft-slash-vfx`: a weapon slash whose damage lands on the tick the edge arrives.
 - `minecraft-impact-frame`: the heaviest hit of a fight as a finished kit.
 - `minecraft-shader-vfx` and `minecraft-client-vfx`: slashes, impacts and afterimages for the same ticks.

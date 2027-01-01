@@ -91,6 +91,12 @@ Seen in the running game on 2026-12-30, NeoForge 21.1.269 and Forge 47.4.0, soft
 | S8 | The depth buffer is empty at `RenderGuiEvent.Pre`, the hand is not in it either | minecraft-shader-vfx/references/screen-scene-copy.md |
 | S9 | `ParticleTypes.BLOCK` ignores the speed it is given; `setParticleSpeed` on the created particle works | minecraft-impact-frame/references/how-it-works.md |
 | S10 | `updateSourceVolume(MASTER, ...)` turns everything down for some ticks and back, without touching the options | minecraft-sound-design/references/audio-production.md |
+| S11 | 1.21.1: code in `LivingDamageEvent.Post` runs before the knockback of the same hit, so a pull set there is partly undone | minecraft-port-1201-1211/references/enchantments.md |
+| S12 | A player gets a push from the server one tick late and already braked, so a pull needs more than distance divided by ticks | minecraft-boss-kit (`BossFight`) |
+| S13 | 1.21.1: a tool or armor that is not in its `minecraft:` item tag takes no enchantment, and nothing says so | minecraft-port-1201-1211/references/items.md |
+| S14 | 1.20.1 project with the plugin `legacyforge`: the build can stop at `net.minecraftforge:fmlcore`; Forge's own maven in `repositories` mends it (one day, 2027-01-01) | minecraft-self-test, minecraft-port-1201-1211 |
+
+The port skill keeps its own list of sources in `references/sources.md`.
 
 ## Still unconfirmed (verify notes kept)
 

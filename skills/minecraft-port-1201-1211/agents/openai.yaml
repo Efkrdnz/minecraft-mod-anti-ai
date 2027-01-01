@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft port to NeoForge 1.21.1"
+  short_description: "Port a Forge 1.20.1 mod to NeoForge 1.21.1 and check it in the game"
+  default_prompt: "Use $minecraft-port-1201-1211 to port this Forge 1.20.1 mod to NeoForge 1.21.1."

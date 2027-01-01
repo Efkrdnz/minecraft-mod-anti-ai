@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-mobs-bosses
-description: "Mob and boss vocabulary for Minecraft mods: telegraph, punish window, phases, adds, leash, attack tokens, goals or brain, spawn rules, silhouette. Use to prompt, plan or review a mob's design, AI, attacks or boss fight."
+description: "Mob and boss vocabulary for Minecraft mods: telegraph, punish window, phases, adds, leash, attack tokens, goals or brain, spawn rules. Use to prompt, plan or review a mob's design, AI or attacks."
 ---
 
 # Mob and boss terms
@@ -67,7 +67,7 @@ Vague words hide a decision. Swap them:
 | "natural" | niche, ambient behaviour, neutral mob, predator and prey |
 | "unique" | hook, silhouette read, "no reskin" |
 | "balanced" | named gear level, hits to kill both ways, difficulty curve |
-| "a boss" | skill check, 2 phases, attack table, arena, reset |
+| "a boss" | skill check, 2 phases, attack table, arena, reset. Then build it with `minecraft-boss-kit` |
 
 Then fill this frame. Leave a line out if it does not apply.
 

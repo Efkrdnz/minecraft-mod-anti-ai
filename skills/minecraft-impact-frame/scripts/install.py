@@ -136,6 +136,12 @@ def main():
             said.append("kept " + str(target.relative_to(a.mod)) + ", it holds your numbers")
         else:
             put(target, own(read(source)))
+    setup = next(iter(java.rglob("editor/EditorSetup.java")), None)     # minecraft-effect-editor came first: let its drawn slash wait in our hit-stop
+    if setup:
+        code = read(setup)
+        linked = re.sub(r"return false;(\s*// impact frame)", rf"return {package}.impact.ImpactClock.holdsEffects();\1", code)
+        if linked != code:
+            put(setup, linked.encode("utf-8"), ", the drawn slash now waits in the hit-stop")
     for source in sorted((KIT / "assets" / OLD_ID).rglob("*")):
         if source.is_dir() or source.name == "sounds.json" or source.name.endswith(".preview.json"):
             continue

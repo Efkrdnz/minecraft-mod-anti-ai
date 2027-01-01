@@ -1,6 +1,6 @@
 ---
 name: minecraft-anti-ai-style
-description: "Read first for ANY Minecraft mod work (Forge, NeoForge, Fabric, Quilt, MCreator) that changes what the player sees, hears or reads: GUI, HUD, abilities, particles, textures, mobs, names, tooltips, chat. House style against the AI-made look; routes to the other skills."
+description: "Read first for ANY Minecraft mod work (Forge, NeoForge, Fabric, MCreator) that changes what the player sees, hears or reads: GUI, abilities, particles, textures, mobs, names. House style against the AI-made look; routes to the other skills."
 ---
 
 # Minecraft anti-AI style (read first)
@@ -20,6 +20,9 @@ choices and what a human modder does instead. The other skills in this set go de
 | Effects drawn in the world by code: quads, trails, decals, packets, FPS | `minecraft-client-vfx` |
 | A weapon slash, combo, crit or claw attack | `minecraft-slash-vfx` |
 | An impact frame, a hit that should feel heavy, a finisher; or changing one | `minecraft-impact-frame` |
+| A finished beam, dash, charged blow or domain on an item or key; or changing one | `minecraft-ability-kits` |
+| A boss fight: attacks, ground warnings, phases, health bar, arena; or changing one | `minecraft-boss-kit` |
+| Tuning effects in the game with sliders, or players drawing their own slash | `minecraft-effect-editor` |
 | Custom shaders: beam, shield, rift, dissolve, screen effects | `minecraft-shader-vfx` |
 | A finished effect in a given style, element or anime look | `minecraft-vfx-style-kits` |
 | Timing, hit-stop, knockback, camera, animation of an action | `minecraft-game-feel` |
@@ -31,6 +34,8 @@ choices and what a human modder does instead. The other skills in this set go de
 | Structures, ores, features, biomes, dimensions, loot | `minecraft-worldgen-structures` |
 | Names, lang files, lore, chat/action bar messages | `minecraft-content-voice` |
 | Reviewing a finished feature or a whole mod | `minecraft-ai-tells-audit` |
+| Does it work? Playing the mod in the real game, finding and fixing errors | `minecraft-self-test` |
+| Moving a mod from Forge 1.20.1 to NeoForge 1.21.1 | `minecraft-port-1201-1211` |
 
 ## Turn vague words into exact terms
 

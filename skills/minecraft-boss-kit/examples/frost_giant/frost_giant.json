@@ -1,0 +1,87 @@
+{
+ "name": "frost_giant",
+ "texture": [256, 128],
+ "materials": {
+  "skin":  {"tile": "skin",  "ramp": ["#3b4a63", "#546a82", "#7188a0", "#93a9b8", "#b9c8c9"]},
+  "fur":   {"tile": "fur",   "ramp": ["#2c2530", "#4a3c40", "#6d5a55", "#94806f", "#bba98d"]},
+  "ice":   {"tile": "ice",   "ramp": ["#24457a", "#3f77b2", "#6fadd8", "#a9dbee", "#e6f8f6"]},
+  "bone":  {"tile": "bone",  "ramp": ["#5d4f4c", "#8a7a69", "#b5a588", "#d6c9a6", "#eee6c8"]},
+  "cloth": {"tile": "cloth", "ramp": ["#33202c", "#52303a", "#744345", "#935c50", "#b17c62"]}
+ },
+ "colors": {
+  "e": "#f2a63a", "E": "#ffd98a", "k": "#2a3247", "K": "#1d2236", "s": "#546a82", "l": "#a7bbc4", "w": "#e6f8f6", "b": "#a9dbee", "B": "#6fadd8", "d": "#3f77b2",
+  "c": "#d8f6ff", "C": "#7fd4f5", "o": "#5d4f4c", "m": "#8a7a69", "r": "#3a2a30", "g": "#c79a4e", "G": "#7c5a34"
+ },
+ "bones": [
+  {"name": "body", "pivot": [0, 22, 1], "cubes": [
+    {"name": "belly", "from": [-8, 22, -5], "size": [16, 10, 10], "mat": "skin", "paint": {"front": {"at": [8, 3], "rows": ["..kk.", "...k.", "....."]}}},
+    {"name": "chest", "from": [-12, 31, -7], "size": [23, 12, 13], "mat": "skin", "paint": {"front": {"at": [3, 5], "rows": ["...............ss...", ".s............s.....", "..ss.........s......", "....sss....ss.......", ".........ss........."]}}},
+    {"name": "belt", "from": [-9, 21, -6], "size": [18, 4, 13], "mat": "cloth", "shade": -1, "paint": {"front": {"at": [12, 0], "rows": ["GggG", "grrg", "grrg", "GggG"]}}}
+  ]},
+  {"name": "flap", "parent": "body", "pivot": [1, 22, -6], "rot": [-6, 0, 2], "cubes": [
+    {"name": "flap", "from": [-5, 10, -6], "size": [11, 12, 1], "mat": "cloth", "fringe": 3}
+  ]},
+  {"name": "mantle", "parent": "body", "pivot": [0, 40, 0], "rot": [7, 0, -5], "cubes": [
+    {"name": "mantle", "from": [-15, 37, -9], "size": [29, 8, 17], "mat": "fur", "fringe": 3},
+    {"name": "hump", "from": [-12, 44, -3], "size": [16, 5, 10], "mat": "fur", "shade": 1}
+  ]},
+  {"name": "head", "parent": "body", "pivot": [-1, 40, -7], "cubes": [
+    {"name": "skull", "from": [-7, 35, -19], "size": [12, 12, 12], "mat": "skin", "paint": {"front": {"at": [1, 3], "rows": [
+       "kkkk..kkkkk", ".kkkkkkkkk.", ".KeE..KeEK.", "..KK.l.KK..", ".....ll....", "....sllk...", "....kkkk..."]}}},
+    {"name": "beard", "from": [-6, 28, -20], "size": [10, 10, 6], "mat": "ice", "fringe": 6, "paint": {"front": {"at": [0, 0], "rows": [".kkkkkkk.."]}}},
+    {"name": "brow", "from": [-8, 45, -20], "size": [14, 4, 6], "mat": "fur"}
+  ]},
+  {"name": "horn", "parent": "head", "pivot": [-7, 46, -13], "rot": [0, 0, -14], "cubes": [
+    {"name": "horn", "from": [-14, 44, -15], "size": [8, 4, 4], "mat": "bone"},
+    {"name": "horn_up", "from": [-15, 46, -14.5], "size": [4, 9, 3], "mat": "bone", "shade": 0},
+    {"name": "horn_tip", "from": [-14, 55, -14], "size": [2, 5, 2], "mat": "bone", "shade": 1}
+  ]},
+  {"name": "stump", "parent": "head", "pivot": [5, 46, -13], "rot": [0, 0, 18], "cubes": [
+    {"name": "stump", "from": [4, 44, -15], "size": [6, 4, 4], "mat": "bone", "shade": -1, "paint": {"left": {"at": [0, 0], "rows": [".oo.", "omko", "okmo", ".oo."]}}}
+  ]},
+  {"name": "right_arm", "parent": "body", "pivot": [-15, 40, 0], "cubes": [
+    {"name": "right_upper", "from": [-20, 26, -4], "size": [7, 17, 8], "mat": "skin"},
+    {"name": "right_fist", "from": [-26, 6, -8], "size": [14, 20, 14], "mat": "ice"},
+    {"name": "spike_a", "from": [-30, 17, -3], "size": [4, 8, 4], "mat": "ice", "shade": 1},
+    {"name": "spike_b", "from": [-21, 10, -12], "size": [5, 8, 4], "mat": "ice", "shade": 1},
+    {"name": "spike_c", "from": [-25, 26, 1], "size": [5, 7, 5], "mat": "ice"}
+  ]},
+  {"name": "left_arm", "parent": "body", "pivot": [14, 40, 0], "cubes": [
+    {"name": "left_upper", "from": [13, 25, -3], "size": [6, 18, 7], "mat": "skin"},
+    {"name": "left_wrap", "from": [12, 16, -4], "size": [8, 9, 9], "mat": "fur"},
+    {"name": "left_hand", "from": [13, 10, -3], "size": [6, 7, 7], "mat": "skin", "shade": -1}
+  ]},
+  {"name": "right_leg", "pivot": [-5, 22, 1], "cubes": [
+    {"name": "right_leg", "from": [-9, 7, -3], "size": [7, 15, 8], "mat": "skin", "shade": -1},
+    {"name": "right_boot", "from": [-11, 0, -6], "size": [9, 7, 11], "mat": "fur"}
+  ]},
+  {"name": "left_leg", "pivot": [5, 22, 1], "cubes": [
+    {"name": "left_leg", "from": [2, 7, -3], "size": [7, 15, 8], "mat": "skin", "shade": -1},
+    {"name": "left_boot", "from": [2, 0, -6], "size": [9, 7, 11], "mat": "fur"}
+  ]}
+ ],
+ "phases": {
+  "2": [
+    {"cube": "right_upper", "mat": "ice", "cover": 0.75, "from": "bottom"},
+    {"cube": "chest", "mat": "ice", "cover": 0.42, "from": "right"},
+    {"cube": "mantle", "mat": "ice", "cover": 0.36, "from": "right"},
+    {"cube": "hump", "mat": "ice", "cover": 0.3, "from": "right"},
+    {"cube": "right_leg", "mat": "ice", "cover": 0.4, "from": "right"},
+    {"cube": "right_fist", "paint": {
+       "front": {"at": [2, 2], "rows": ["..c......", "..Cc.....", "...c.....", "...cC....", "....cc...", ".....C.c.", ".....cc..", "....C....", "....c...."]},
+       "right": {"at": [3, 1], "rows": ["....c...", "...cC...", "...c....", "..cc.C..", ".C..cc..", "......c.", "......C."]}}}
+  ],
+  "3": [
+    {"cube": "chest", "mat": "ice", "cover": 0.72, "from": "right"},
+    {"cube": "belly", "mat": "ice", "cover": 0.5, "from": "right"},
+    {"cube": "mantle", "mat": "ice", "cover": 0.62, "from": "right"},
+    {"cube": "skull", "mat": "ice", "cover": 0.34, "from": "right"},
+    {"cube": "left_upper", "mat": "ice", "cover": 0.4, "from": "top"},
+    {"cube": "left_leg", "mat": "ice", "cover": 0.35, "from": "right"},
+    {"cube": "chest", "paint": {"front": {"at": [2, 2], "rows": [
+       "...c...............", "...Cc....C.........", ".....c..cc.........", ".....cCcc...C......", "......c...ccc......", ".....C....C..c.....", "....cc...c....C....", "....c....C........."]}}},
+    {"cube": "right_fist", "paint": {"front": {"at": [0, 11], "rows": ["......cC.....", "...ccc..cc...", "..C.......c..", ".c........Cc."]}, "back": {"at": [2, 3], "rows": [".....c..", "....Cc..", "...cc...", "...c....", "..cC....", "...cc..."]}}}
+  ]
+ },
+ "glow": {"2": "cC", "3": "eE"}
+}

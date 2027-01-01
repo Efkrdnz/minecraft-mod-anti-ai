@@ -1,6 +1,6 @@
 ---
 name: minecraft-pixel-art
-description: "Draw any PNG for a Minecraft mod: item, block, entity, armor, GUI sprite, HUD icon, particle or animation frames. Use before generating a texture with code. Deliberate pixel grids with a small hue-shifted palette, a renderer script and a lint script."
+description: "Draw any PNG for a Minecraft mod: item, block, entity, armor, GUI sprite, HUD icon, particle or animation frames. Use before generating a texture with code. Pixel grids, small palette, lint scripts."
 ---
 
 # Pixel art for mods, the hand-made way

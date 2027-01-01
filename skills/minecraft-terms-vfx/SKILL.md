@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-vfx
-description: "VFX vocabulary for Minecraft mods: particles, projectiles, beams, trails, auras, impacts, telegraphs, screen effects. Use when an effect request is vague (cool, epic, better) or an effect looks AI-made, to rewrite it with exact terms."
+description: "VFX vocabulary for Minecraft mods: particles, projectiles, beams, trails, auras, impacts, telegraphs. Use when an effect request is vague (cool, epic, better) or an effect looks AI-made, to rewrite it in exact terms."
 ---
 
 # Minecraft VFX vocabulary

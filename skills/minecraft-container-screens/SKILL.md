@@ -1,6 +1,6 @@
 ---
 name: minecraft-container-screens
-description: "Minecraft container and machine screens (AbstractContainerScreen, HandledScreen): chests, furnaces, crafting stations, backpacks. 18px slot grid, nine-slice frames, progress arrows, fluid and energy gauges, tabs, buttons, side configuration, JEI/EMI/REI."
+description: "Minecraft container and machine screens (AbstractContainerScreen, HandledScreen): chests, furnaces, crafting stations, backpacks. 18px slot grid, progress arrows, fluid and energy gauges, tabs, JEI/EMI/REI."
 ---
 
 # Container and machine screens, the hand-made way

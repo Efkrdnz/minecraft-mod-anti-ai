@@ -1,0 +1,27 @@
+{
+  "blend": {"func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha"},
+  "vertex": "examplemod:ability_quad",
+  "fragment": "examplemod:ability_ghost",
+  "attributes": ["Position", "UV0", "Color"],
+  "samplers": [{"name": "Sampler0"}, {"name": "Sampler2"}],
+  "uniforms": [
+    {"name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]},
+    {"name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]},
+    {"name": "ColorModulator", "type": "float", "count": 4, "values": [1.0, 1.0, 1.0, 1.0]},
+    {"name": "FogStart", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "FogEnd", "type": "float", "count": 1, "values": [1.0]},
+    {"name": "FogColor", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+    {"name": "Age", "type": "float", "count": 1, "values": [1.0]},
+    {"name": "Life", "type": "float", "count": 1, "values": [10.0]},
+    {"name": "Seed", "type": "float", "count": 1, "values": [7.0]},
+    {"name": "Size", "type": "float", "count": 2, "values": [48.0, 48.0]},
+    {"name": "Knob", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Indexed", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "LightAt", "type": "float", "count": 2, "values": [0.0, 15.0]},
+    {"name": "Ramp0", "type": "float", "count": 3, "values": [0.1, 0.06, 0.16]},
+    {"name": "Ramp1", "type": "float", "count": 3, "values": [0.16, 0.26, 0.62]},
+    {"name": "Ramp2", "type": "float", "count": 3, "values": [0.24, 0.48, 1.0]},
+    {"name": "Ramp3", "type": "float", "count": 3, "values": [0.55, 0.86, 1.0]},
+    {"name": "Ramp4", "type": "float", "count": 3, "values": [0.93, 1.0, 1.0]}
+  ]
+}

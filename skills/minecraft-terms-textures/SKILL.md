@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-textures
-description: "Pixel art vocabulary for Minecraft textures: hue shifting, clusters, selout, pillow shading, material read, tiling, variants, trims, .mcmeta. Use to prompt or review item, block, ore or armor textures that look noisy, flat or AI-made."
+description: "Pixel art vocabulary for Minecraft textures: hue shifting, clusters, selout, pillow shading, material read, tiling, variants, trims. Use to prompt or review textures that look noisy, flat or AI-made."
 ---
 
 # Texture and pixel art terms

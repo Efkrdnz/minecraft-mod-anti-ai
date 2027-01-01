@@ -108,7 +108,7 @@ def main():
     d.text((60, top - 30), "BEFORE: every AI mod", fill=(255, 140, 60), font=font(FONT, 20))
     img.alpha_composite(ai_card((255, 140, 30, 255)), (60, top + 10))
     d.text((60, top + ch + 26), "box + border + flat fill", fill=(150, 150, 160), font=font(FONT_R, 18))
-    d.text((60, H - 112), "31 skills", fill=(240, 240, 240), font=font(FONT, 30))
+    d.text((60, H - 112), "36 skills", fill=(240, 240, 240), font=font(FONT, 30))
     d.text((60, H - 74), "12 art styles", fill=(240, 240, 240), font=font(FONT, 22))
     d.text((60, H - 44), "Forge · NeoForge · Fabric · MCreator", fill=(150, 150, 160), font=font(FONT_R, 16))
     # arrow

@@ -68,7 +68,7 @@ step 4. The HUD stays readable in both. Details and reasons: `references/screen-
 - **Never fade a full-screen effect in or out with alpha.** Grow it from the edge, spread it as a broken
   front, or cut. Three strength steps look better than a slider.
 - **Flat tones.** At most 5 ramp colours for a palette, 3 for an impact frame. No blur, bloom, chromatic
-  aberration, film grain, scan lines or lens dirt. One exception: `minecraft-impact-frame`, for 7 ticks after a heavy hit.
+  aberration, film grain, scan lines or lens dirt. Two exceptions, for some ticks after a heavy hit: `minecraft-impact-frame` and `minecraft-ability-kits`.
 - **Dither off by default.** A screen-locked dither crawls over the world when the camera moves. If the
   steps are too hard, use 0.25, not 1.
 - **Leave the middle alone.** Edge effects stay out of the middle 60 percent of the screen.

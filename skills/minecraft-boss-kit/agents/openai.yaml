@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft boss kit"
+  short_description: "A boss fight, ready to install: phases, honest warnings, health bar, arena"
+  default_prompt: "Use $minecraft-boss-kit to add a boss to my mod"

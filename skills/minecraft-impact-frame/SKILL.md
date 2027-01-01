@@ -1,6 +1,6 @@
 ---
 name: minecraft-impact-frame
-description: "Ready impact frame for Minecraft mods: heavy hit, crit or finisher with contrast pages, freeze frame, hit-stop, shake, sound. Use to add one, or to make it harder, shorter, another color, less shaky, only on crits."
+description: "Ready impact frame for Minecraft mods: heavy hit, crit or finisher with contrast pages, freeze frame, hit-stop, shake, sound. Use to add one, or to make it harder, shorter, red, less shaky, only on crits."
 ---
 
 # Impact frame
@@ -120,7 +120,7 @@ A vanilla crit with one weapon only, a kill, a right-click `swing` with its own 
 Flashes, left-handed, the nod of a mob's head, and six settings changed one after the other. A dedicated server starts with it.
 
 **Not tried:** a real graphics card (it ran on a software renderer), a shader pack, a second player or anyone joined to a dedicated server, night, `onTargetsScreen`, a real MCreator workspace. One
-later change, a swing that lands together with the red of the hurt target and not up to a tick after it, was seen on Forge only. Tell the user what applies to them.
+later change, a swing that lands together with the red of the hurt target and not up to a tick after it, was seen on Forge only. The shock ring leans to the side the blow goes to since 2027-01-01; that one line ran in the game in `minecraft-ability-kits`, not here. Tell the user what applies to them.
 
 **Fabric 1.21.1 has no ready wiring and nothing was tried there.** `kit/common` should fit; camera, FOV, hand and bodies need mixins: `references/how-it-works.md`.
 
@@ -131,5 +131,6 @@ later change, a swing that lands together with the red of the hurt target and no
 
 ## See also
 
+- `minecraft-effect-editor`: a window in the game with a slider for every field of `ImpactSettings`. `minecraft-ability-kits`: a beam, dash, charge or domain with the same kind of release. Do not start both from one hit.
 - `minecraft-slash-vfx`: the slash that belongs to the swing. `minecraft-game-feel`: timing of all the other hits.
 - `minecraft-shader-vfx`: other screen effects, among them a smaller impact accent. `minecraft-terms-combat-feel`: the words for each part.

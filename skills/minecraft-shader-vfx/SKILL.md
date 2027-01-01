@@ -1,6 +1,6 @@
 ---
 name: minecraft-shader-vfx
-description: "GLSL shaders for Minecraft mods in pixelated vanilla style: beam, shield, aura, rift, domain, screen effects, dissolve, glint. Use when an effect needs or has a custom shader, or a shader looks smooth, symmetric or AI-made."
+description: "GLSL shaders for Minecraft mods in pixelated vanilla style: shield, aura, rift, beam, screen effects, dissolve, glint. Use when an effect needs or has a custom shader, or a shader looks smooth, symmetric or AI-made."
 ---
 
 # Pixelated shaders for abilities
@@ -44,6 +44,7 @@ Targets: Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1. Later versions need chang
 | Wanted | Read | Programs |
 |---|---|---|
 | The main swing of a weapon, a combo, a crit, a claw | the skill `minecraft-slash-vfx` | `slash_stroke`, `slash_wind`, there |
+| A whole beam, dash, charge or domain ability, working at once | the skill `minecraft-ability-kits` | its own, installed by script |
 | Small one-quad slash, draw-cut, projectile and trail, beam, lightning, dash, impact, ground slam | `references/attack.md`, then the `attack-` file | `slash_arc`, `cut_line`, `orb_core`, `trail`, `beam`, `bolt`, `dash_streaks`, `afterimage`, `impact_burst`, `ground_crack`, `slam_wave` |
 | Shield, aura, rift, void pool, magic circle, danger zone, domain, charge-up, summon | `references/zone.md`, then the `zone-` file | `ward_plate`, `ward_dome`, `aura_flame`, `void_rift`, `void_pool`, `ground_sigil`, `zone_rim`, `zone_wall`, `domain_shell`, `domain_sky`, `domain_floor`, `charge_core`, `summon_curtain` |
 | Shockwave, small impact accent, palette shift, frost edge, low resolution, bent space | `references/screen.md` | `screen_shockwave`, `screen_impact`, `screen_palette`, `screen_edge`, `screen_lowres`, `world_ripple`, `world_rift` |
@@ -72,7 +73,7 @@ python scripts/shader_preview.py src/main/resources/assets/<modid>/shaders/core/
 ```
 
 6. **Bake the fallback sheet** from the finished shader (`references/zone.md`, `references/attack.md`, `references/model.md` name the script).
-7. **Check in the game**: day, night, water in front, first person, a second client, F3+T, and a shader pack. If you cannot run the
+7. **Check in the game** (`minecraft-self-test` plays and films it): day, night, water in front, first person, a second client, F3+T, and a shader pack. If you cannot run the
    game, say so and give the user that list.
 
 ## 5. Java
@@ -132,6 +133,7 @@ server, night, uneven ground, frame time. Say that to the user when you use it. 
 
 ## See also
 
+- `minecraft-ability-kits`: beam, dash, charged blow and domain as finished abilities. This skill is for single effects and for what those four do not cover.
 - `minecraft-slash-vfx`: a layered weapon slash built on this skill.
 - `minecraft-client-vfx`: the effect manager, quads, packets and performance this skill builds on.
 - `minecraft-ability-vfx`: the rules, and drawn sprite effects, which are still the first choice.

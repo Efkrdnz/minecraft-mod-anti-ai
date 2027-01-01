@@ -1,6 +1,6 @@
 ---
 name: minecraft-ai-tells-audit
-description: "Review pass for a Minecraft mod before calling a feature done, when asked to review, polish or make it look less AI, or when inheriting an AI-written mod. Checks code, textures and text for AI-look patterns, then fixes them."
+description: "Review pass for a Minecraft mod: before calling a feature done, to polish it or make it look less AI, or when inheriting one. Checks code, textures and text for AI-look patterns, fixes them."
 ---
 
 # Audit: does this mod look AI-made?
@@ -43,6 +43,7 @@ Count fails in `checklist.md`:
 
 ## See also
 
+- `minecraft-self-test`: whether it works. It plays the mod in the real game and gives you pictures of every item, mob and effect to look at.
 - Each finding points to the skill that fixes it. For HUD, screens, books, effects, feel, sound, textures, mobs, armor and world generation, also check `minecraft-hud-patterns`, `minecraft-container-screens`, `minecraft-books-tooltips`, `minecraft-vfx-style-kits`, `minecraft-game-feel`, `minecraft-sound-design`, `minecraft-item-block-textures`, `minecraft-entity-design`, `minecraft-armor-wearables` and `minecraft-worldgen-structures`; most of them end with their own "tells" list.
 - `minecraft-art-styles`: check that every asset follows the one style the mod chose.
 - The fault tables in `minecraft-terms-textures`, `minecraft-terms-vfx` and the other `minecraft-terms-` skills give each finding its proper name.

@@ -1,6 +1,6 @@
 ---
 name: minecraft-art-styles
-description: "Pick a Minecraft mod's theme, look or art direction before drawing GUIs, HUD, icons, items or particles. 12 hand-made pixel styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes and assets."
+description: "Pick a Minecraft mod's theme, look or art direction before drawing. 12 pixel styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes and assets."
 ---
 
 # Art styles: pick one look and follow it everywhere

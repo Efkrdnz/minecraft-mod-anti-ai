@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-animation
-description: "Animation vocabulary for Minecraft mods: anticipation, overlap, holds, arcs, easing, idle, walk cycle, blending, Molang, GeckoLib, PlayerAnimator, vanilla keyframes. Use to prompt, make or fix an animation that looks stiff, floaty or robotic."
+description: "Animation vocabulary for Minecraft mods: anticipation, overlap, holds, arcs, easing, walk cycle, blending, Molang, GeckoLib. Use to prompt, make or fix an animation that looks stiff, floaty or robotic."
 ---
 
 # Animation words that change the result

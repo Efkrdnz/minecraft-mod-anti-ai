@@ -1,6 +1,6 @@
 ---
 name: minecraft-worldgen-structures
-description: "Minecraft mod world generation: structures (jigsaw, template pools, processors, NBT), ores, configured and placed features, decorations, biome modifiers, custom biomes, dimensions, chest and archaeology loot."
+description: "Minecraft mod world generation: structures (jigsaw, template pools, processors, NBT), ores, features, decorations, biome modifiers, custom biomes, dimensions, chest and archaeology loot."
 ---
 
 # World generation that looks like it belongs

@@ -1,6 +1,6 @@
 ---
 name: minecraft-item-block-textures
-description: "Minecraft item and block textures and their model or blockstate JSON: ingots, gems, tools, weapons, armor icons, food, ores, stone, planks, bricks, machines, crystals, animated or glowing blocks. Material recipes, tiers, seamless tiling, .mcmeta."
+description: "Minecraft item and block textures with model and blockstate JSON: ingots, gems, tools, weapons, food, ores, stone, planks, machines, crystals, animated or glowing blocks. Tiers, tiling, .mcmeta."
 ---
 
 # Item and block textures, the hand-made way

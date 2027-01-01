@@ -1,5 +1,8 @@
 # Bosses: bars, phases, telegraphs, arenas
 
+For Forge 1.20.1 and NeoForge 1.21.1 the whole fight is a finished kit: `minecraft-boss-kit`. This page is for its look, for other
+loaders, and for bosses you build yourself.
+
 ## 1. The AI boss
 
 A big model made of random cubes, 500 HP, a purple boss bar, a chat line

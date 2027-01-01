@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-gui-hud
-description: "GUI and HUD vocabulary for Minecraft mods: nine-slice, bevel, pips, damage ghost, cooldown sweep, diegetic UI, widget states, tooltips. Use to turn a vague request for a screen, HUD, menu or tooltip into exact terms with pixel and tick values."
+description: "GUI and HUD vocabulary for Minecraft mods: nine-slice, bevel, pips, damage ghost, cooldown sweep, widget states. Use to turn a vague request for a screen, HUD, menu or tooltip into exact terms and values."
 ---
 
 # GUI and HUD terms

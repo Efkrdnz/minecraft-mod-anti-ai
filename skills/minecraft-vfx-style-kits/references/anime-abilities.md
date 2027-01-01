@@ -8,6 +8,9 @@ bloom shader, a perfect particle circle for every "domain".
 Draw generic shapes. Don't copy a show's character art, logos or signature symbols;
 evoke the move (a cross cut, a shadow army) in your own sprites.
 
+A beam, dash, charged blow or domain as a finished ability with damage and sound: `minecraft-ability-kits`.
+The recipes below are the sprite versions.
+
 Pick colors from an element kit (`element-kits.md`): Solo Leveling-style shadows use
 the void ramp, cursed energy usually reads as void or a sick blue/black, flame
 techniques use fire.
