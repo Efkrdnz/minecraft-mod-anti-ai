@@ -1,9 +1,11 @@
 ---
 name: minecraft-container-screens
-description: "Minecraft container and machine screens (AbstractContainerScreen, HandledScreen): chests, furnaces, crafting stations, backpacks. 18px slot grid, progress arrows, fluid and energy gauges, tabs, JEI/EMI/REI."
+description: "Slots and code of Minecraft container screens: chests, furnaces, machines, crafting stations, backpacks. Slot grid, progress, fluid and energy gauges, tabs, JEI/EMI/REI. Look: minecraft-gui-art."
 ---
 
 # Container and machine screens, the hand-made way
+
+**For how the screen looks, go to `minecraft-gui-art` first.** There the chest or machine becomes a drawn thing with its slots in it, in variants. This skill holds what must be right under any art (slot positions, menus, quick move, syncing, gauges, recipe viewers), and the quick way to a plain vanilla-like panel (`references/style-variants.md`, `scripts/compose_screen.py`). Where a rule below speaks of the bevel, the grey panel, x=8 or 176x166, it means that vanilla-like panel.
 
 A container screen is the one GUI every player opens a hundred times. Players have
 the vanilla furnace and chest burned into their eyes, so any screen that ignores the

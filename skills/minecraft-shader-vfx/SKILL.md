@@ -139,5 +139,6 @@ server, night, uneven ground, frame time. Say that to the user when you use it. 
 - `minecraft-ability-vfx`: the rules, and drawn sprite effects, which are still the first choice.
 - `minecraft-vfx-style-kits`: shapes, ramps and beats per style and element.
 - `minecraft-impact-frame`: the impact frame of a heavy hit, ready to install. Use it for "add an impact frame", not `screen_impact`.
+- `minecraft-overlay-art`: drawn full-screen layers (rage, domain, damage). `EdgeOverlay` here is only the plain edge; a screen shader lies under such a drawing.
 - `minecraft-game-feel`: wind-up, hit-stop and shake for the same attack.
 - `minecraft-pixel-art`: drawing the masks and ramps.

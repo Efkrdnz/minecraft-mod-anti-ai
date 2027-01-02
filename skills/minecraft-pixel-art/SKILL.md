@@ -1,6 +1,6 @@
 ---
 name: minecraft-pixel-art
-description: "Draw any PNG for a Minecraft mod: item, block, entity, armor, GUI sprite, HUD icon, particle or animation frames. Use before generating a texture with code. Pixel grids, small palette, lint scripts."
+description: "Draw any PNG for a Minecraft mod: item, block, entity, armor, GUI sprite, icon, particle or animation frames. Use before generating a texture with code. Pixel grids, small palette, lint scripts."
 ---
 
 # Pixel art for mods, the hand-made way
@@ -72,6 +72,7 @@ Darks lean blue/purple, lights lean yellow. Pick at most two ramps per item plus
 one accent pixel.
 
 ## GUI sprites
+A whole screen, HUD or boss bar is drawn in `minecraft-gui-art`, with its own script. Here: single small sprites and plain panels.
 - Panels: draw one small panel (for example 32x32 or 64x32) with corners and edges
   you care about, declare it nine-slice (`../minecraft-gui-hud/references/loader-apis.md`).
 - Bevel: light top-left 1-2px, dark bottom-right 1-2px, outermost outline dark.

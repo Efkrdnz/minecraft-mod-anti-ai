@@ -1,6 +1,6 @@
 ---
 name: minecraft-client-vfx
-description: "Client-side VFX code for Minecraft mods: textured quads, billboards, trails, decals, effect manager, packets, FPS. Use when drawing an effect in the world by code, or when it desyncs, lags or vanishes."
+description: "Client-side VFX code for Minecraft mods: textured quads, billboards, trails, decals, effect manager, packets, FPS. Use to draw an effect in the world by code, or when it desyncs, lags or vanishes."
 ---
 
 # Client-side effects on quads

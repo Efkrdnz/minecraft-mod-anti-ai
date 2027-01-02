@@ -1,6 +1,6 @@
 ---
 name: minecraft-impact-frame
-description: "Ready impact frame for Minecraft mods: heavy hit, crit or finisher with contrast pages, freeze frame, hit-stop, shake, sound. Use to add one, or to make it harder, shorter, red, less shaky, only on crits."
+description: "Ready impact frame for Minecraft mods: heavy hit, crit or finisher with contrast pages, freeze frame, hit-stop, shake, sound. Use to add one, or make it harder, shorter, red, less shaky."
 ---
 
 # Impact frame

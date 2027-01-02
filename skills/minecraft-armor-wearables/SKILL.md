@@ -1,6 +1,6 @@
 ---
 name: minecraft-armor-wearables
-description: "Minecraft mod armor and anything worn: armor layer textures, 3D GeckoLib or Blockbench armor, trims, dyes, helmets, hats, capes, backpacks, rings, amulets, Curios, Trinkets, Accessories, icons, tiers."
+description: "Minecraft mod armor and anything worn: armor layer textures, 3D GeckoLib or Blockbench armor, trims, dyes, helmets, hats, capes, backpacks, rings, amulets, Curios, Trinkets, icons, tiers."
 ---
 
 # Armor and wearables, the hand-made way

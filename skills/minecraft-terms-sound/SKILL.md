@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-sound
-description: "Sound vocabulary for Minecraft mods: transient, tail, foley, variation, attenuation, ambient bed, stinger, mix. Use when a sound request is vague (epic, magical, better) or to specify effects, ambience and music."
+description: "Sound vocabulary for Minecraft mods: transient, tail, foley, variation, attenuation, ambient bed, stinger, mix. Use when a sound request is vague (epic, better) or to specify effects, ambience, music."
 ---
 
 # Sound terms that change the result

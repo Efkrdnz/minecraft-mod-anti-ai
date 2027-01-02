@@ -1,6 +1,6 @@
 ---
 name: minecraft-game-feel
-description: "Make a Minecraft mod attack, weapon, leap or ability of your own feel weighty: wind-up, recovery, hit-stop, knockback, camera shake, FOV, player animations, cooldown feedback, keybinds, input buffer, sync."
+description: "Make a Minecraft mod attack, weapon, leap or ability feel weighty: wind-up, recovery, hit-stop, knockback, camera shake, FOV, player animations, cooldown feedback, keybinds, input buffer, sync."
 ---
 
 # Game feel: timing, impact, animation and sync

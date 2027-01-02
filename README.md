@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.png" alt="minecraft-mod-anti-ai: the generic AI HUD next to the same HUD drawn in six styles" width="100%">
+  <img src="docs/banner.png" alt="minecraft-mod-anti-ai: the generic AI HUD next to a burning boss banner, a katana and a serpent as mana HUDs and a kiln beast as a machine screen" width="100%">
 </p>
 
 <p align="center">
   <b>Claude Code and Codex skills that stop AI-made Minecraft mods from looking AI-made.</b><br>
-  36 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
+  38 skills · 781 modding terms with ready prompt lines · 12 drawn art styles<br>
   Forge · NeoForge · Fabric · MCreator · 1.20.1, 1.21.x and others
 </p>
 
@@ -22,7 +22,7 @@ Ask an AI for a mana bar and you get a black box with an orange border and an
 orange fill. Ask for a spell and you get 1,000 dust particles in a perfect ring,
 or a bloom shader that looks like a different game. Ask for an item and you get
 "✦ Ethereal Blade of the Void ✦". These skills teach the model what hand-made
-mods do instead: textured, nine-slice, vanilla-consistent UI; frame-animated
+mods do instead: GUIs and overlays drawn for one mod instead of a box with a bar; frame-animated
 sprite particles; pixelated, uneven shaders; small hue-shifted pixel art; real timing and sound; plain
 vanilla-style wording.
 
@@ -39,19 +39,27 @@ Recoloring the AI panel is not a style. Each style has its own ramps, frames, ga
 
 ### GUI and HUD
 
-#### HUD elements
+#### GUIs, HUDs and overlays that belong to one mod
+
+<img src="skills/minecraft-gui-art/preview/for_people.png" alt="Six requests, each with the safe answer and three different drawn directions" width="100%">
+
+Ask for a GUI, a HUD or an overlay and you first get three quick sketches of really different ideas. You pick one, and only that one is drawn in full, with its states and the code for Forge 1.20.1 or NeoForge 1.21.1. The pictures show what can come out; they are not presets. Drawn outside the game at real GUI size. The code has not run in the game yet, so try it in a test world first. Skills: [`minecraft-gui-art`](skills/minecraft-gui-art/SKILL.md), [`minecraft-overlay-art`](skills/minecraft-overlay-art/SKILL.md)
+
+The three below keep the vanilla look, for mods that should feel like part of the base game.
+
+#### Vanilla-look HUD elements
 
 <img src="skills/minecraft-hud-patterns/examples/preview/before_after.png" alt="HUD elements: before and after" width="100%">
 
 Orb rows, cell gauges, cooldown slots, wheels and in-world markers, placed where vanilla leaves room. Skill: [`minecraft-hud-patterns`](skills/minecraft-hud-patterns/SKILL.md)
 
-#### Screens and HUD basics
+#### Vanilla-look screens, and the code under every GUI
 
 <img src="skills/minecraft-gui-hud/preview/before_after.png" alt="Screens and HUD basics: before and after" width="100%">
 
 Nine-slice sprites, the vanilla GUI palette and HUD registration for each loader. Skill: [`minecraft-gui-hud`](skills/minecraft-gui-hud/SKILL.md)
 
-#### Container screens
+#### Vanilla-look container screens
 
 <img src="skills/minecraft-container-screens/examples/preview/before_after.png" alt="Container screens: before and after" width="100%">
 
@@ -292,8 +300,9 @@ descriptions, so it can miss a skill that fits. Do one of these:
   omit_skill_descriptions = false
   ```
 
-Checked on 1 January 2027: Codex CLI 0.180.0 and Claude Code 2.1.358 both list all 36
-skills from these folders.
+Checked on 1 January 2027: Codex CLI 0.180.0 and Claude Code 2.1.358 both listed the
+36 skills of that day from these folders. `minecraft-gui-art` and `minecraft-overlay-art` came
+after that, in the same format.
 
 Sources: [Codex skills](https://learn.chatgpt.com/docs/build-skills),
 [Claude Code skills](https://code.claude.com/docs/en/skills).
@@ -316,9 +325,11 @@ mod's look). The rest load by themselves when the work matches.
 |---|---|---|
 | [`minecraft-anti-ai-style`](skills/minecraft-anti-ai-style/SKILL.md) | Always-on house style and the 10 main tells. Routes to the others. | [preview](skills/minecraft-anti-ai-style/preview/before_after.png) |
 | [`minecraft-art-styles`](skills/minecraft-art-styles/SKILL.md) | 12 drawn styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes, frames, gauges, icons and particles, and how to pick one. | [preview](skills/minecraft-art-styles/preview/before_after.png), [gallery](skills/minecraft-art-styles/gallery.png) |
-| [`minecraft-gui-hud`](skills/minecraft-gui-hud/SKILL.md) | Screens and HUD basics: vanilla palette, nine-slice, HUD registration per loader. | [preview](skills/minecraft-gui-hud/preview/before_after.png) |
-| [`minecraft-hud-patterns`](skills/minecraft-hud-patterns/SKILL.md) | HUD element library: orb rows, cell gauges, cooldown slots, radial wheels, crosshair and in-world markers, placement. | [preview](skills/minecraft-hud-patterns/examples/preview/before_after.png) |
-| [`minecraft-container-screens`](skills/minecraft-container-screens/SKILL.md) | Chests, machines, crafting stations: 18 px slot grid, progress arrows, fluid and energy gauges, tabs. | [preview](skills/minecraft-container-screens/examples/preview/before_after.png) |
+| [`minecraft-gui-art`](skills/minecraft-gui-art/SKILL.md) | Any GUI, menu or HUD with its own look: three sketches first, then the picked one drawn in full with states and loader code. | [picture](skills/minecraft-gui-art/preview/for_people.png) |
+| [`minecraft-overlay-art`](skills/minecraft-overlay-art/SKILL.md) | Full-screen layers: rage, curse, domain, low health, charge. Uses the edges, keeps the view free. | [picture](skills/minecraft-gui-art/preview/for_people.png) |
+| [`minecraft-gui-hud`](skills/minecraft-gui-hud/SKILL.md) | Vanilla-look screens, and the code under every GUI: vanilla palette, nine-slice, HUD registration per loader. | [preview](skills/minecraft-gui-hud/preview/before_after.png) |
+| [`minecraft-hud-patterns`](skills/minecraft-hud-patterns/SKILL.md) | Vanilla-look HUD elements, and where they fit: orb rows, cell gauges, cooldown slots, radial wheels, crosshair and in-world markers, placement. | [preview](skills/minecraft-hud-patterns/examples/preview/before_after.png) |
+| [`minecraft-container-screens`](skills/minecraft-container-screens/SKILL.md) | Vanilla-look chests, machines, crafting stations: 18 px slot grid, progress arrows, fluid and energy gauges, tabs. | [preview](skills/minecraft-container-screens/examples/preview/before_after.png) |
 | [`minecraft-books-tooltips`](skills/minecraft-books-tooltips/SKILL.md) | Tooltips, Patchouli-style guide books, scrolls, codex and advancement screens. | [preview](skills/minecraft-books-tooltips/examples/before_after/before_after_mockup.png) |
 | [`minecraft-ability-vfx`](skills/minecraft-ability-vfx/SKILL.md) | Effect rules: sprite particles instead of math loops and smooth glow, when a shader is right, effect archetypes, motion and timing. | [preview](skills/minecraft-ability-vfx/preview/before_after.png), [gif](skills/minecraft-ability-vfx/preview/before_after.gif) |
 | [`minecraft-client-vfx`](skills/minecraft-client-vfx/SKILL.md) | Effects drawn in the world by code: quads, billboards, trails, beams, decals, effect manager, packets, performance, libraries. Java for Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1. | [preview](skills/minecraft-client-vfx/preview/before_after.png), [gif](skills/minecraft-client-vfx/preview/ground_slam.gif) |
@@ -369,6 +380,10 @@ mod's look). The rest load by themselves when the work matches.
   colors, gradients, soft alpha, pure-black outlines, or the flat "AI panel".
 - `skills/minecraft-art-styles/scripts/render_gallery.py`: renders the style assets
   to PNGs, lints them and draws the gallery.
+- `skills/minecraft-gui-art/scripts/`: `paint.py` and `lettering.py` draw shapes, materials and
+  titles at GUI pixels, `scene.py` shows them over a stand-in world in five window shapes,
+  `export.py` writes the sprites, `check.py` tests size, slots and reading, `install.py` puts the
+  Java into a mod. The drawing scripts need numpy and Pillow.
 - `skills/minecraft-container-screens/scripts/compose_screen.py`: builds a container
   screen texture from drawn .grid parts placed by a small JSON layout.
 - `skills/minecraft-item-block-textures/scripts/ramp_check.py` and `tile_check.py`:

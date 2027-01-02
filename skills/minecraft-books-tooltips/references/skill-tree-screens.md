@@ -1,5 +1,8 @@
 # Skill trees and ability menus (RPG and anime mods)
 
+A skill tree is a screen that players show to others: design it with `minecraft-gui-art`. This page holds the
+plain, advancement-like window and what is true for every tree: states, wording, data, unlocking on the server.
+
 ## What the AI version looks like
 - A full-screen translucent black overlay with a title bar ("SKILL TREE" in gold
   bold caps), a grid of rounded dark cards, each with a colored left stripe, an

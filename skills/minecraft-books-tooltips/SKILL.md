@@ -1,6 +1,6 @@
 ---
 name: minecraft-books-tooltips
-description: "Minecraft mod text screens: item tooltips, shift-for-more lines, Patchouli, Modonomicon or GuideME books, scrolls, journals, codex, advancement trees, JEI/EMI/REI info pages, skill trees."
+description: "Minecraft mod text screens: item tooltips, shift-for-more lines, Patchouli, Modonomicon or GuideME books, scrolls, journals, codex, advancement trees, JEI/EMI/REI info pages."
 ---
 
 # Books, guides, tooltips and skill trees that don't read as AI
@@ -17,8 +17,8 @@ that hold the text.
 | Item tooltips, shift-for-more, tooltip colors and borders | `references/tooltips.md` |
 | Patchouli / other guide-book mods, custom book, scroll, journal or codex screens, illustrations, unlocks | `references/guide-books.md` |
 | Advancement trees, JEI / EMI / REI info pages | `references/advancements-and-recipe-viewers.md` |
-| Skill trees, ability menus, "system" windows for RPG and anime mods | `references/skill-tree-screens.md` |
-| The same things per art style (vanilla, rustic, arcane, tech, nature, eldritch) | `references/style-variants.md` |
+| Skill trees and ability menus: their look comes from `minecraft-gui-art`. Data, wording, unlocking and a plain vanilla-like window | `references/skill-tree-screens.md` |
+| A quick look per art style (vanilla, rustic, arcane, tech, nature, eldritch). For a book or screen with a design of its own: `minecraft-gui-art` | `references/style-variants.md` |
 | Event names and signatures per loader | `references/loader-notes.md` |
 | Side-by-side bad and good text | `examples/before-after.md` |
 

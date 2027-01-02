@@ -1,6 +1,6 @@
 ---
 name: minecraft-entity-design
-description: "Minecraft mobs, creatures, bosses, mounts and pets: Blockbench model, texture and UV, proportions, hitbox, keyframe or GeckoLib animations, emissive eyes, attack telegraphs, spawn egg, renderer."
+description: "Minecraft mobs, creatures, bosses, mounts and pets: Blockbench model, texture, UV, proportions, hitbox, keyframe or GeckoLib animations, emissive eyes, attack telegraphs, spawn egg, renderer."
 ---
 
 # Mobs and bosses that look hand-made

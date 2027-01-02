@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-combat-feel
-description: "Combat vocabulary for Minecraft mods: hit-stop, startup, recovery, cancel window, input buffer, i-frames, poise, knockback, parry. Use to prompt or build attacks, or when a hit feels weak, floaty or laggy."
+description: "Combat vocabulary for Minecraft mods: hit-stop, startup, recovery, cancel window, input buffer, i-frames, poise, knockback, parry. Use to prompt attacks, or when a hit feels weak, floaty or laggy."
 ---
 
 # Combat feel terms

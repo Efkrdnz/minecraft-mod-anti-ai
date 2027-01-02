@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Overlay Art"
+  short_description: "Draw full-screen ability and damage layers as pixel art"
+  default_prompt: "Use $minecraft-overlay-art to draw a full-screen overlay for my ability."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft GUI & HUD Art"
+  short_description: "Invent and draw GUIs and HUDs that no other mod has"
+  default_prompt: "Use $minecraft-gui-art to invent and draw a screen or HUD for my mod."

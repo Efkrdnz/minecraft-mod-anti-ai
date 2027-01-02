@@ -1,9 +1,13 @@
 ---
 name: minecraft-gui-hud
-description: "Build or restyle a Minecraft mod Screen, menu, config screen, HUD overlay, resource bar (mana, stamina, energy) or toast. Textured nine-slice vanilla-style pixel UI, not a dark box with a colored border."
+description: "Vanilla-look UI and GUI code for Minecraft mods: config screens, widgets, toasts, nine-slice, GUI palette, HUD registration per loader. To design a GUI or HUD use minecraft-gui-art."
 ---
 
-# Hand-made GUIs and HUD overlays
+# Vanilla-look UI, and the code under every GUI
+
+**Asked to make, design or restyle a GUI, HUD, menu, bar or boss bar? Go to `minecraft-gui-art` first** (full-screen layers: `minecraft-overlay-art`). It invents and draws a screen of the mod's own, in variants. Following only this page gives a correct grey panel or icon row, the same in every mod.
+
+Stay here for three things: the user wants it to **look like vanilla**; a **config or settings screen**, where vanilla widgets are right; and the **code**: nine-slice, sprites, widgets, HUD registration (`references/loader-apis.md`), which art from `minecraft-gui-art` also uses.
 
 ## Why AI UIs all look the same
 
@@ -23,22 +27,24 @@ the XP bar, the boss bar), and every screen is a textured background.
 
 ## Rules
 
+Rules marked (vanilla look) hold when the screen shall look like the game's own. The others always hold.
+
 ### Must
 - **Draw UI from textures.** Backgrounds, frames, bars, icons, slots: all PNGs.
   `fill()` is only for 1px separators, hover highlights (`0x80FFFFFF` over a slot,
   like vanilla) and debug.
-- **Use nine-slice for anything that resizes** (panels, buttons, tooltips, bars),
+- **Use nine-slice for plain panels that resize** (panels, buttons, tooltips, bars),
   so corners and edges stay crisp at any size. See `references/loader-apis.md`.
-- **Match the vanilla GUI palette** for anything that sits in an inventory-style
+- (vanilla look) **Match the vanilla GUI palette** for anything that sits in an inventory-style
   screen. See `references/vanilla-gui-palette.md`. Bevel = light top-left edge,
   dark bottom-right edge, never a flat 1px colored outline.
-- **Prefer vanilla widgets** (`Button`, `EditBox`, `Checkbox`, `AbstractSliderButton`,
+- (vanilla look, config screens) **Prefer vanilla widgets** (`Button`, `EditBox`, `Checkbox`, `AbstractSliderButton`,
   `ObjectSelectionList`) over custom-drawn ones. They already look right and handle
   narration, focus and keyboard.
 - **Stay on the pixel grid.** Integer GUI coordinates only. Texture sizes and
   offsets in whole pixels. No `pose().scale(0.75f)` on text or sprites, no
   fractional positions from `lerp`.
-- **Resource bars as icons or bar sprites**, the vanilla way:
+- (vanilla look) **Resource bars as icons or bar sprites**, the vanilla way:
   - icon row: 9x9 icons spaced 8px, like hearts/hunger/air (full, half, empty
     sprites), placed in the vanilla HUD rows (see "Where HUD things go");
   - or a bar: empty-bar sprite plus a filled-bar sprite cropped by width, like the
@@ -46,8 +52,8 @@ the XP bar, the boss bar), and every screen is a textured background.
     a flat color.
 - **Show numbers only when the player needs them.** Vanilla shows the XP level,
   not "1234/2000 XP". Hearts, not "17.5/20 HP".
-- **Text: vanilla font, vanilla colors.** Container labels `0x404040` without shadow.
-  HUD text white with shadow. No custom TTF fonts unless the user asks.
+- **Text: the game's font.** (vanilla look) Container labels `0x404040` without shadow.
+  HUD text white with shadow. No TTF fonts unless the user asks; a title in drawn letters is fine.
 
 ### Must not
 - No translucent black panel with a colored border as the default container.
@@ -63,9 +69,9 @@ the XP bar, the boss bar), and every screen is a textured background.
 - No centered floating HUD box in the middle of the screen. No text-only cooldowns
   like "Fireball: 3.2s".
 
-## Where HUD things go
+## Where vanilla-look HUD things go
 
-Vanilla has a layout, and good mods fit into it:
+Vanilla has a layout:
 
 - **Hotbar**: bottom center, 182x22.
 - **Left above hotbar**: health, then armor above it.
@@ -82,16 +88,16 @@ Vanilla has a layout, and good mods fit into it:
 
 ## Screens
 
-- Size the background texture to the slot grid: slots are 18x18 on an 18px pitch,
-  inventory rows start at x=8. A 176x166 background is the standard container.
-- The title sits at (8, 6), "Inventory" label at (8, imageHeight - 94), both
+- Slots are 18x18 on an 18px pitch. (vanilla look) Inventory rows start at x=8, and
+  176x166 is the usual background.
+- (vanilla look) The title sits at (8, 6), "Inventory" label at (8, imageHeight - 94), both
   `0x404040`, no shadow.
 - Tabs, scroll bars, arrows, progress arrows (furnace), flames: all sprites, with
   "hover" and "disabled" variants as separate sprites.
 - Animated parts (a progress arrow, a bubbling bottle) fill by cropping the
   sprite, in whole pixels.
-- For non-container screens (ability trees, codex/book, map), build them around a
-  drawn frame texture, the way the advancements screen and the book screen do.
+- Ability trees, maps, shops and the like: `minecraft-gui-art`. (vanilla look) A drawn
+  frame texture, the way the advancements screen and the book screen do it.
 
 ## Procedure
 
@@ -140,6 +146,7 @@ shape, placement and behaviour.
 
 ## See also
 
+- `minecraft-gui-art`: a GUI or HUD with a design of its own. `minecraft-overlay-art`: full-screen layers.
 - `minecraft-art-styles`: pick the look (palette, frame, gauge form) before drawing any panel.
 - `minecraft-hud-patterns`: the full library of HUD element shapes (orb rows, cells, wheels, in-world markers) and where to place them.
 - `minecraft-container-screens`: chests, machines and other slot screens (18 px grid, progress arrows, fluid gauges).

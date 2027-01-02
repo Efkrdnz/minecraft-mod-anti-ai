@@ -150,4 +150,5 @@ without a client, tests on both loaders check damage, cooldown, distance, a tap,
 
 - `minecraft-effect-editor`: a window in the game with sliders for these settings files. `minecraft-self-test`: films the abilities in the running game. `minecraft-boss-kit`: a boss can cast them, `Ability.cast(boss, ...)` in `onStart` of an attack. Not played together yet: fit `warn` and the mark to the wind-up and length of the ability.
 - `minecraft-impact-frame`: one heavy melee hit. `minecraft-slash-vfx`: sword slashes. `minecraft-shader-vfx`: single effects to build something else from.
+- `minecraft-overlay-art`: what the caster sees on the whole screen while a domain or charge lasts.
 - `minecraft-game-feel`, `minecraft-sound-design`: the rules behind the timing and the sounds.

@@ -1,6 +1,6 @@
 ---
 name: minecraft-terms-gui-hud
-description: "GUI and HUD vocabulary for Minecraft mods: nine-slice, bevel, pips, damage ghost, cooldown sweep, widget states. Use to turn a vague request for a screen, HUD, menu or tooltip into exact terms and values."
+description: "GUI and HUD vocabulary for Minecraft mods: nine-slice, bevel, pips, damage ghost, cooldown sweep, widget states. Use to turn a vague wish for a screen or HUD into exact terms."
 ---
 
 # GUI and HUD terms
@@ -10,7 +10,8 @@ stack, full/half/empty sprites, contextual, 3-tick blink" gets a HUD element tha
 like it shipped with the game. The words do the work, so pick them before the code.
 
 This skill supplies the **words and values**. The procedure lives elsewhere:
-`minecraft-gui-hud` (rendering and palette), `minecraft-hud-patterns` (which HUD shape),
+`minecraft-gui-art` (inventing and drawing a GUI or HUD: start there when one is to be made),
+`minecraft-overlay-art` (full-screen layers), `minecraft-gui-hud` (vanilla look, code), `minecraft-hud-patterns` (which HUD shape),
 `minecraft-container-screens` (slot screens), `minecraft-books-tooltips` (text screens),
 `minecraft-art-styles` (the look), `minecraft-ai-tells-audit` (final check).
 
@@ -107,8 +108,8 @@ reached: check it in the workspace first.
 
 One line here, the detail there. Combat feedback (hit marker, damage numbers, screen
 shake): `minecraft-terms-combat-feel`. UI sounds and mixing: `minecraft-terms-sound`.
-Dithering, hue shift, ramps for items: `minecraft-terms-textures`. Screen overlays drawn
-as effects: `minecraft-terms-vfx`. Menu sync and packets: `minecraft-terms-systems-code`.
+Dithering, hue shift, ramps for items: `minecraft-terms-textures`. Full-screen
+overlays: `minecraft-overlay-art`. Menu sync and packets: `minecraft-terms-systems-code`.
 
 ## Check before saying it is done
 

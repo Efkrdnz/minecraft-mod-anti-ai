@@ -11,10 +11,12 @@ choices and what a human modder does instead. The other skills in this set go de
 
 | Working on | Load |
 |---|---|
-| Choosing the mod's look (palette, frames, gauges, particle shapes) | `minecraft-art-styles` (do this first) |
-| Screens, menus, nine-slice, GUI palette, HUD registration per loader | `minecraft-gui-hud` |
-| HUD elements: resource orbs and cells, cooldown slots, wheels, in-world markers | `minecraft-hud-patterns` |
-| Chests, machines and other slot screens | `minecraft-container-screens` |
+| Choosing the mod's look (palette, particle shapes, plain frames and gauges) | `minecraft-art-styles` (do this first for a new mod) |
+| **Any GUI, HUD, menu, bar, boss bar, skill tree or shop that is to be made or look better** | `minecraft-gui-art` (first, and it says when it needs the next three) |
+| A full-screen layer: rage, domain, charge, damage, finisher | `minecraft-overlay-art` |
+| Vanilla-look UI, config screens, nine-slice, widgets, HUD registration per loader | `minecraft-gui-hud` |
+| How HUD parts behave: cooldown slots, combos, wheels, in-world markers | `minecraft-hud-patterns` |
+| Slots, menus and syncing of chests and machines | `minecraft-container-screens` |
 | Tooltips, guide books, scrolls, codex and advancement screens | `minecraft-books-tooltips` |
 | Abilities, spells, particles, projectiles, beams (the rules, sprite effects) | `minecraft-ability-vfx` |
 | Effects drawn in the world by code: quads, trails, decals, packets, FPS | `minecraft-client-vfx` |
@@ -93,19 +95,21 @@ like a drawn texture: `minecraft-shader-vfx`.
    of...", gray italic lore on every item, ✦ ⚡ ★ symbols.
 9. **Chat spam feedback**: `§6[ModName]§r Ability activated!`, "Cooldown: 3.2s".
 10. **Centered, symmetric, evenly padded layouts** with round-number sizes
-    (200x150, padding 10) that ignore the 9-slice and slot grid vanilla uses.
+    (200x150, padding 10). A rectangle with content in it, however well drawn, is still this.
 
 ## What to do instead (summary)
 
 - Pick one style from `minecraft-art-styles` and keep every asset in it.
-- Draw a PNG. Use nine-slice GUI sprites, vanilla widgets, and the vanilla GUI palette
+- A GUI or HUD is a drawn thing of the mod's world, in variants to pick from (see
+  `minecraft-gui-art`). Vanilla widgets and nine-slice panels for config screens
   (see `minecraft-gui-hud`).
 - Make effects out of a few hand-drawn, frame-animated sprite particles, plus one
   sound and maybe a short screen texture (see `minecraft-ability-vfx`). When that is not
   enough, a pixelated, uneven shader with a fallback sheet (see `minecraft-shader-vfx`).
 - When you, the AI, must produce the art, write it as an explicit pixel grid with a
   small palette using `pixelgrid.py` from `minecraft-pixel-art`, never generate it with noise or
-  gradients. If it should really be drawn by the user, ship a clearly marked
+  gradients. (Large GUI and overlay art: `paint.py` from `minecraft-gui-art`, whose fields only
+  shade shapes that you drew.) If it should really be drawn by the user, ship a clearly marked
   placeholder and say so (see `minecraft-pixel-art`).
 - Keep words plain and short, like vanilla (see `minecraft-content-voice`).
 - Before saying a feature is done, run the audit (`minecraft-ai-tells-audit`).

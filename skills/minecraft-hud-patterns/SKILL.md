@@ -1,12 +1,15 @@
 ---
 name: minecraft-hud-patterns
-description: "Library of Minecraft HUD elements: mana, stamina, rage, heat or soul displays, cooldown and ability slots, combo counters, radial wheels, crosshair indicators, markers above mobs, status icons, placement."
+description: "How Minecraft HUD parts behave and where they go: cooldown slots, combo counters, radial wheels, crosshair marks, markers above mobs, status icons. Look: minecraft-gui-art."
 ---
 
 # HUD patterns: many shapes, not one bar
 
-`minecraft-gui-hud` says *how* to draw HUD art (textures, nine-slice, vanilla
-palette). This skill says *which shape* to use. The AI habit is to answer every
+**What a HUD element looks like is decided in `minecraft-gui-art`: go there first** when
+the user wants a mana bar, a boss bar or any HUD. This skill says *how it behaves and where
+it may stand*: what fits which kind of value, cooldowns, combos, wheels, markers, when to hide.
+The shapes below are the quick, vanilla-like way; take their behaviour, not their looks,
+when the HUD has a design of its own. The AI habit is to answer every
 HUD request with the same thing: one horizontal bar in a dark box in a corner. A
 hand-made mod picks a shape that matches what the value *is* and where the
 player's eyes already are.

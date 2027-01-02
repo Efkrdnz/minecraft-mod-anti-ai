@@ -1,6 +1,6 @@
 ---
 name: minecraft-ability-vfx
-description: "Rules for Minecraft mod visual effects: spells, magic, attacks, projectiles, auras, explosions, impacts, screen overlays. Use before reaching for particles, a custom renderer or a shader."
+description: "Rules for Minecraft mod visual effects: spells, magic, attacks, projectiles, auras, explosions, impacts. Use before reaching for particles, a custom renderer or a shader."
 ---
 
 # Hand-made ability and spell effects
@@ -52,7 +52,7 @@ Vanilla does neither. Look at what Mojang shipped:
   particles. Not a stream of 50 dust particles per tick.
 - **Beams are textured quads** with a scrolling or frame-animated texture, like the
   beacon beam and guardian beam.
-- **Full-screen effects are textures** by default, like the pumpkin blur, powder snow
+- **Full-screen effects are drawn** (`minecraft-overlay-art`) and textures by default, like the pumpkin blur, powder snow
   frost and portal overlays: one PNG blitted over the screen, maybe 2-4 frames. A screen
   shader only when the picture itself must change (`minecraft-shader-vfx`).
 - **Emissive is a light level, not a glow shader.** Return full brightness from the

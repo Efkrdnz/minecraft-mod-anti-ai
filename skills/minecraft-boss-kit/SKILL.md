@@ -91,7 +91,7 @@ First look which boss and which attack is meant. Fields of an attack stand insid
 | players run away and come back, it is healed | that is `resetTicks`: 10 seconds with nobody alive in the arena |
 | stronger with friends | `healthPerPlayer` |
 | no shaking | `shake = 0` |
-| another health bar | `bar` = stone, frost or ember. A new one: copy `scripts/art/stone.bar` into the mod's `boss_models/`, draw, and `scripts/draw_bar.py` makes the picture; its head says how. A new pattern: `scripts/draw_patterns.py` |
+| another health bar | One of its own, like the boss itself as the bar: draw it with `minecraft-gui-art`. Quick: `bar` = stone, frost or ember. A new one: copy `scripts/art/stone.bar` into the mod's `boss_models/`, draw, and `scripts/draw_bar.py` makes the picture; its head says how. A new pattern: `scripts/draw_patterns.py` |
 | other sounds | `soundWarn`, `soundHit` of the attack, `soundWake` ... of the boss. Any id |
 | it should do something of its own | `onStart`, `onStrike`, `onHit` of the attack: your server code. `onHit = (boss, target) -> target.setTicksFrozen(200)`, `onStrike = (boss, place) -> ...` |
 

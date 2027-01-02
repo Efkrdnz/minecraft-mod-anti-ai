@@ -1,6 +1,6 @@
 ---
 name: minecraft-art-styles
-description: "Pick a Minecraft mod's theme, look or art direction before drawing. 12 pixel styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes and assets."
+description: "Pick a Minecraft mod's theme, look or art direction. 12 pixel styles (vanilla, rustic, arcane, tech, nature, eldritch, infernal, frost, celestial, steampunk, system, cozy) with palettes and assets."
 ---
 
 # Art styles: pick one look and follow it everywhere
@@ -49,6 +49,8 @@ See them side by side: [`gallery.png`](gallery.png) and
   `styles/<id>.md`. Copy its `assets/<id>/*.grid` files as starting points and
   edit them with `minecraft-pixel-art`'s `pixelgrid.py`, instead of drawing
   from scratch.
+- A GUI, HUD or boss bar that the user asks for: `minecraft-gui-art`, with this style's
+  ramps. The panels and gauges here are the quick way for small, plain parts.
 - Panels and frames: nine-slice with border 8 (`minecraft-gui-hud`).
 - HUD: use the style's default gauge (orbs, cells, tube, vine, spine...) from
   its "Gauges and HUD language" section, placed with `minecraft-hud-patterns`.
